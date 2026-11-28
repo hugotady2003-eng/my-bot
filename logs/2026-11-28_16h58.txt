@@ -1,0 +1,161 @@
+
+[16:52] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  💾 Décryptage réutilisé (déjà généré aujourd'hui, 0 coût)
+  ⚠️ Fetch image: HTTP Error 400: Bad Request
+  🖼️ 1 image(s) trouvée(s) mais aucune n'a pu être téléchargée
+  🖼️ pas de miniature RSS fournie par le flux
+  🖼️ Aucune vraie photo exploitable pour cet article
+  ⚠️ Décryptage reporté (aucune image) — le run continue.
+  📋 Modèles de vecteurs du compte : gemini-embedding-001
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  ⚠️ gemini-2.5-flash-image indisponible (quota image épuisé)
+  ⚠️ gemini-3.1-flash-image indisponible (quota image épuisé)
+  🗓️ Aucun modèle d'image disponible → génération suspendue jusqu'à demain
+  🖼️ Image libre trouvée sur Commons « Viking king »
+  ❌ Post X échoué : 402 Payment Required
+credits depleted
+  ❌ Sondage X échoué : 402 Payment Required
+credits depleted
+  ❌ Post Facebook échoué : HTTP Error 400: Bad Request | détail : {"error":{"message":"Error validating access token: Session has expired on Tuesday, 21-Jul-26 10:00:00 PDT. The current time is Saturday, 28-Nov-26 07:53:48 PST.","type":"OAuthException","code":190,"error_subcode":463,"fbtrace_id":"AsmNbqK-30Q2eI-JVaWDs2o"}}
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : #ãã¹ãã¢ã¼ãã£ã¹ã2026, #GMMTVStarlympics2026, #SixTONESANN, #TVåãªã¼ãºã³è¦ã¦ã¦ã­, #Ø§ÙÙÙØ§Ù_Ø§ÙØ§ØªÙØ§Ù
+  🌍 « GMMTVStarlympics2026 » : aucune reprise en français, source internationale retenue
+  🔎 « Brentford » : 1 article(s) frais, le plus récent il y a 7.0 h (Sport.fr)
+  ⏭️  « Brentford » écarté : trop secondaire (4/10)
+  🕐 16h (Paris) — rythme journée (25-45 min · 0 publié(s), 16 restant(s) sur 8.0 h) : 25-45 min
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  📖 3/4 articles lus en 2.1s (18 déjà en cache)
+  📄 4/22 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Ouest-France · Sciences et Avenir · CoinDesk · Blockworks
+  🧠 22 vecteurs calculés en 1 appel(s)
+  🧩 22 articles → 14 événement(s), dont 1 suivi(s) par 3 médias ou plus
+  🚨 Sujet chaud (breaking, 1 médias) : Banquet du Canon français à Biarritz : huit polici
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 44.5/100 = gravité 7/10 → 32 + frais 1.6h +8 + primeur +5
+  → Sujet chaud pas assez fort (score 44) → suivant
+  🚨 Sujet chaud (breaking, 1 médias) : Cinq euros par jour de prison… Le Sénat veut taxer
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 24.5/100 = gravité 7/10 → 32 + frais 1.4h +8 + primeur +5 + fait local -20 + sous la barre des faits locaux (66)
+  → Sujet chaud pas assez fort (score 24) → suivant
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : Allemagne : le parti de gauche radicale BSW valide u
+  🚨 Sujet chaud (breaking, 2 médias) : Mort de Lina : deux hommes seront jugés en 2027 po
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 68.0/100 = gravité 8/10 → 36 + 2 médias +4 + frais 0.6h +13 + thème porteur +10 + primeur +5
+  🔍 3 chiffre(s) confirmé(s) par plusieurs médias
+  🧩 8 affirmation(s) : 6 partagée(s) · 1 divergente(s) · 2 exclusive(s)
+      [2m] Deux hommes seront jugés en 2027 devant la cour criminelle du Bas-Rhin pour le
+      [2m] La plainte initiale pour viol déposée par Lina avait été classée sans suite en
+      [2m] Les faits reprochés aux deux hommes se sont déroulés le 4 mai 2022.
+      [2m] Les deux mis en cause reconnaissent les rapports sexuels mais affirment qu'ils
+      [2m] Lina a décrit un trou noir et s'être réveillée nue aux côtés des deux hommes.
+      [2m] Lina et une amie se sont rendues chez Tom F. où elles ont consommé de l'alcool
+         ↳ La Dépêche : Lina devait attendre sa mère avec une amie avant son cours de bo
+         motif : Détails contextuels supplémentaires sur l'emploi du temps de la victim
+      [1m] ⚡exclusif La plainte a été classée sans suite pour infraction insuffisamment caractérisé
+      [1m] ⚡exclusif Le corps de Lina a été découvert en octobre 2024 dans la Nièvre.
+  🕒 Âge de l'article : 1.1h (frais ✅)
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : sobre:0
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 1 médias) : Afghanistan explosion kills 10 students and injure
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 44.5/100 = gravité 7/10 → 32 + frais 1.8h +8 + primeur +5
+  → Sujet chaud pas assez fort (score 44) → suivant
+  ⚽ API football-data : 40 match(s) sur 48h, dont France : 0
+  → 22 articles à analyser...
+  ♻️ 9/10 [world] (déjà analysé, cache) : Guerre en Ukraine : Kiev assume l’extension du con
+  ♻️ 7/10 [world] (déjà analysé, cache) : Banquet du Canon français à Biarritz : huit polici
+  ♻️ 7/10 [world] (déjà analysé, cache) : Cinq euros par jour de prison… Le Sénat veut taxer
+  ♻️ 7/10 [world] (déjà analysé, cache) : Allemagne : le parti de gauche radicale BSW valide
+  ♻️ 8/10 [world] (déjà analysé, cache) : Mort de Lina : deux hommes seront jugés en 2027 po
+  ♻️ 6/10 [science] (déjà analysé, cache) : Avec le recul de la vaccination, des maladies oubl
+  ♻️ 8/10 [tech] (déjà analysé, cache) : Google, Facebook, Netflix, PayPal : une fuite mass
+  ♻️ 8/10 [world] (déjà analysé, cache) : Two staff killed in Israeli strike on Gaza medical
+  ♻️ 7/10 [world] (déjà analysé, cache) : Afghanistan explosion kills 10 students and injure
+  ♻️ 8/10 [crypto] (déjà analysé, cache) : Trump-linked crypto token WLFI plunges 50% to reco
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Justin Sun calls for Trump family-linked WLFI toke
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : ASEAN+3 agrees on initiative to explore crypto pay
+  ♻️ 6/10 [ai] (déjà analysé, cache) : OpenAI Turns the Tables on Apple With Its Own Trad
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Venezuela’s sanctions are stablecoins’ proof of co
+  ♻️ 8/10 [ai] (déjà analysé, cache) : Introducing Gemini 4 Neon
+  ♻️ 7/10 [tech] (déjà analysé, cache) : Nvidia hits pause on chip shipments to Southeast A
+  ♻️ 7/10 [business] (déjà analysé, cache) : Intel faced a choice: Give Trump 10% or face the c
+  ♻️ 6/10 [tech] (déjà analysé, cache) : Telegram issues security warning to iPhone users r
+  🧠 Batch analyse de 4 articles...
+  📉 5/10: Il préside un empire financier de 1.200 milliards de do
+  🌍 7/10 sans portée internationale : Une note de la dette maintenue pour la France, mai
+  📉 2/10: Chants, danses, orchestre… un millier de manifestants r
+  📉 4/10: Affaire Lina : un an avant sa disparition, l’adolescent
+  🏁 Classement final (score · médias · âge) :
+     10/10 · 2 média(s) · 1.2h — Mort de Lina : deux hommes seront jugés en 2
+     9/10 · 1 média(s) · 0.9h — Google, Facebook, Netflix, PayPal : une fuit
+     8/10 · 1 média(s) · 0.3h — Allemagne : le parti de gauche radicale BSW 
+     9/10 · 2 média(s) · 2.5h — Justin Sun calls for Trump family-linked WLF
+     10/10 · 2 média(s) · 10.9h — Guerre en Ukraine : Kiev assume l’extension 
+  ✂️ Éphéméride resserré (195 → 183 car.)
+  ⚠️ Histoire échouée : 'histoire'
+  → 1 sélectionné(s) [world]
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : sobre:1
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  🕒 Âge de l'article à la publication : 1.2h (frais ✅)
+  📤 Upload vidéo sur X...
+  ✅ Vidéo uploadée
+  ❌ Post X échoué : 402 Payment Required
+credits depleted
+  ⚠️ Vidéo FB échouée : HTTP Error 400: Bad Request → fallback photo
+  ❌ Post Facebook échoué : HTTP Error 400: Bad Request | détail : {"error":{"message":"Error validating access token: Session has expired on Tuesday, 21-Jul-26 10:00:00 PDT. The current time is Saturday, 28-Nov-26 07:58:04 PST.","type":"OAuthException","code":190,"error_subcode":463,"fbtrace_id":"AQE5wnYJgeVcbMo-f-0I-_w"}}
+  ⏸️ Instagram en pause (anti-blocage : min 90 min entre posts)
+  ⚠️ Aucune plateforme n'a publié — sujet NON consommé, réessai au prochain run : Mort de Lina : deux hommes seront jugés en 2027 pour le
+
+  ── Bilan du cycle (339 s) ──
+     écartés : 1 sujet banal · 1 sans portée internationale
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         3. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         4. clé 1 × gemini-3.6-flash             🚫 quota
+         5. clé 1 × gemini-3-flash               ⛔ inexistant
+         6. clé 2 × gemini-3.5-flash-lite        🚫 quota
+         7. clé 2 × gemini-3.1-flash-lite        ✅
+         8. clé 2 × gemini-3.1-flash-lite        ✅
+         9. clé 2 × gemini-3.1-flash-lite        ✅
+        10. clé 1 × gemini-embedding-001         🚫 quota
+        11. clé 2 × gemini-embedding-001         🚫 quota
+        12. clé 3 × gemini-embedding-001         ✅
+        13. clé 2 × gemini-3.1-flash-lite        ✅
+        14. clé 2 × gemini-3.1-flash-lite        ✅
+        15. clé 2 × gemini-3.1-flash-lite        ✅
+        16. clé 2 × gemini-3.1-flash-lite        ✅
+        17. clé 2 × gemini-3.1-flash-lite        ✅
+        18. clé 2 × gemini-3.1-flash-lite        ✅
+        19. clé 2 × gemini-3.1-flash-lite        ✅
+        20. clé 2 × gemini-3.1-flash-lite        ✅
+        21. clé 2 × gemini-3.1-flash-lite        🚫 quota
+        22. clé 2 × gemini-3.6-flash             🚫 quota
+        23. clé 3 × gemini-3.5-flash-lite        ✅
+        24. clé 3 × gemini-3.5-flash-lite        ✅
+     jamais essayé ce cycle : clé 2 × gemini-3-flash · clé 2 × gemini-2.5-flash-lite · clé 3 × gemini-3.6-flash · clé 3 × gemini-3-flash · clé 3 × gemini-2.5-flash-lite · clé 3 × gemini-3.1-flash-lite · clé 4 × gemini-3.6-flash · clé 4 × gemini-3-flash (+10)
+     clés Gemini : 5/5 disponible(s)
+     texte : 9/15 couple(s) clé+modèle disponible(s)
+        prochain : clé 3 × gemini-3.5-flash-lite
+     vecteurs : 3/5 couple(s) clé+modèle disponible(s)
+        prochain : clé 3 × gemini-embedding-001
+     vecteurs restants : gemini 001 0
+     modèles écartés (inexistants) : gemini-2.5-flash-lite, gemini-3-flash
+     jetons Gemini : 30,138 entrée · 1,863 sortie
+     ✅ aucun appel payant
