@@ -1,0 +1,185 @@
+
+[16:16] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  💾 Décryptage réutilisé (déjà généré aujourd'hui, 0 coût)
+  ⚠️ Fetch image: HTTP Error 400: Bad Request
+  🖼️ 1 image(s) trouvée(s) mais aucune n'a pu être téléchargée
+  🖼️ pas de miniature RSS fournie par le flux
+  🖼️ Aucune vraie photo exploitable pour cet article
+  ⚠️ Décryptage reporté (aucune image) — le run continue.
+  ⏭️  Le Saviez-vous : « L'origine du mot Jacuzzi » n'explique pas vraiment → on ne publie pas
+  📋 Modèles de vecteurs du compte : gemini-embedding-001
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🔎 Gemini 503 — This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.
+  ⚠️ gemini-3.6-flash (clé 1) : 503 Server Error: Service Unavailable for url: https://gener → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  ❌ Sondage X échoué : 402 Payment Required
+credits depleted
+  📵 Meta ignoré (réservé aux rendez-vous : decryptage, recap, saviez)
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : #ãã¹ãã¢ã¼ãã£ã¹ã2026, #GMMTVStarlympics2026, #TVåãªã¼ãºã³è¦ã¦ã¦ã­, #Venue101, #timelesz_ã»ããã¨TVåæ«é²
+  🌍 « GMMTVStarlympics2026 » : aucune reprise en français, source internationale retenue
+  🕐 16h (Paris) — rythme journée (25-45 min · 0 publié(s), 16 restant(s) sur 8.0 h) : 25-45 min
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  📖 2/3 articles lus en 0.3s (23 déjà en cache)
+  📄 8/27 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Libération · Ouest-France · Sciences et Avenir · CoinDesk · The Block · Blockworks
+  🧠 26 vecteurs calculés en 1 appel(s)
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  🧩 27 articles → 11 événement(s), dont 3 suivi(s) par 3 médias ou plus
+  🚨 Sujet chaud (breaking, 4 médias) : Banquet du Canon français à Biarritz : huit polici
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧠 4 article(s) sur un autre sujet, écartés du dossier : BBC, Libération, Ouest-France
+  🧮 Score 51.5/100 = gravité 7/10 → 32 + 4 médias +7 + frais 0.8h +13
+  🕒 Âge de l'article : 1.0h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✂️ Tweet resserré localement (165 → 110 car.)
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 1 médias) : Cinq euros par jour de prison… Le Sénat veut taxer
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 32.5/100 = gravité 7/10 → 32 + frais 0.8h +13 + primeur absolue +8 + fait local -20 + sous la barre des faits locaux (66)
+  → Sujet chaud pas assez fort (score 32) → suivant
+  🚨 Sujet chaud (breaking, 7 médias) : Afghanistan : dix élèves tués et 110 blessés dans 
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧠 7 article(s) sur un autre sujet, écartés du dossier : BBC, La Dépêche, Le Monde, Melty, Ouest-France
+  🧮 Score 84.5/100 = gravité 9/10 → 40 + 7 médias +11 + frais 0.8h +13 + thème porteur +10 + portée internationale +10
+  🕒 Âge de l'article : 0.3h (frais ✅)
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✂️ Tweet resserré localement (185 → 151 car.)
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ miniature RSS trop petite, écartée
+  🖼️ Aucune vraie photo exploitable pour cet article
+  ⚠️ gemini-2.5-flash-image indisponible (quota image épuisé)
+  ⚠️ gemini-3.1-flash-image indisponible (quota image épuisé)
+  🗓️ Aucun modèle d'image disponible → génération suspendue jusqu'à demain
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ miniature RSS trop petite, écartée
+  🖼️ Aucune vraie photo exploitable pour cet article
+  🖼️🤝 Image récupérée chez un média jumeau (France Bleu) — même sujet
+  ⚠️ Page article illisible pour vidéo (HTTP Error 403: Forbidden)
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 5 médias) : Trump-linked crypto token WLFI plunges 50% to reco
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧠 4 article(s) sur un autre sujet, écartés du dossier : Ars Technica, Blockworks, CoinDesk, Cointelegraph
+  🧮 Score 59.0/100 = gravité 8/10 → 36 + 5 médias +11 + frais 5.8h +2 + portée internationale +10
+  🕒 Âge de l'article : 5.8h (frais ✅)
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  ⚪ Écarté (-1, pénalisé par « \b(?:téléréalité ») : Birmanie : une frappe aérienne sur un lieu de récept
+  🚨 Sujet chaud (breaking, 7 médias) : Mort de Lina : deux hommes seront jugés en 2027 po
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 80.0/100 = gravité 8/10 → 36 + 7 médias +11 + frais 0.8h +13 + thème porteur +10 + portée internationale +10
+  🕒 Âge de l'article : 0.5h (frais ✅)
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : tension:0
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  ⚽ API football-data : 40 match(s) sur 48h, dont France : 0
+  → 27 articles à analyser...
+  ♻️ 9/10 [world] (déjà analysé, cache) : Guerre en Ukraine : Kiev assume l’extension du con
+  ♻️ 9/10 [world] (déjà analysé, cache) : Deux employés de Médecins sans frontières tués par
+  ♻️ 7/10 [world] (déjà analysé, cache) : Birmanie : une frappe aérienne sur un lieu de réce
+  ♻️ 7/10 [world] (déjà analysé, cache) : Banquet du Canon français à Biarritz : huit polici
+  ♻️ 7/10 [world] (déjà analysé, cache) : Cinq euros par jour de prison… Le Sénat veut taxer
+  ♻️ 9/10 [breaking] (déjà analysé, cache) : Afghanistan : dix élèves tués et 110 blessés dans 
+  ♻️ 9/10 [world] (déjà analysé, cache) : Employés de MSF tués à Gaza : justifications d’Isr
+  ♻️ 8/10 [world] (déjà analysé, cache) : Mort de Lina : deux hommes seront jugés en 2027 po
+  ♻️ 7/10 [world] (déjà analysé, cache) : Banquet du Canon français à Biarritz : heurts à l'
+  ♻️ 6/10 [science] (déjà analysé, cache) : Avec le recul de la vaccination, des maladies oubl
+  ♻️ 8/10 [tech] (déjà analysé, cache) : Google, Facebook, Netflix, PayPal : une fuite mass
+  ♻️ 8/10 [world] (déjà analysé, cache) : Two staff killed in Israeli strike on Gaza medical
+  ♻️ 7/10 [world] (déjà analysé, cache) : Afghanistan explosion kills 10 students and injure
+  ♻️ 7/10 [world] (déjà analysé, cache) : Iran points to Europe’s war role after Italians ki
+  ♻️ 8/10 [crypto] (déjà analysé, cache) : Trump-linked crypto token WLFI plunges 50% to reco
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Justin Sun calls for Trump family-linked WLFI toke
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : ASEAN+3 agrees on initiative to explore crypto pay
+  ♻️ 6/10 [ai] (déjà analysé, cache) : OpenAI Turns the Tables on Apple With Its Own Trad
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Venezuela’s sanctions are stablecoins’ proof of co
+  ♻️ 8/10 [ai] (déjà analysé, cache) : Introducing Gemini 4 Neon
+  ♻️ 7/10 [tech] (déjà analysé, cache) : Nvidia hits pause on chip shipments to Southeast A
+  ♻️ 7/10 [business] (déjà analysé, cache) : Intel faced a choice: Give Trump 10% or face the c
+  ♻️ 6/10 [tech] (déjà analysé, cache) : Telegram issues security warning to iPhone users r
+  🧠 Batch analyse de 4 articles...
+  📉 3/10: GTA 6 sur PC, Superintelligence et hypothèse de Riemann
+  ⏩ Doublon: GTA 6 sur PC, Superintelligence et hypothèse de Riemann
+  🌍 7/10 sans portée internationale : CZ says Netflix’s ‘The Altruists’ is ‘basically de
+  📉 4/10: Kodak’s ultra-cute Charmera keychain camera is on sale 
+  🏁 Classement final (score · médias · âge) :
+     10/10 · 2 média(s) · 0.4h — Deux employés de Médecins sans frontières tu
+     10/10 · 3 média(s) · 0.3h — Afghanistan : dix élèves tués et 110 blessés
+     10/10 · 2 média(s) · 0.6h — Employés de MSF tués à Gaza : justifications
+     9/10 · 1 média(s) · 0.3h — Google, Facebook, Netflix, PayPal : une fuit
+     10/10 · 3 média(s) · 1.1h — Banquet du Canon français à Biarritz : huit 
+  ⚠️ Histoire échouée : 'histoire'
+  → 1 sélectionné(s) [world]
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ pas de miniature RSS fournie par le flux
+  🖼️ Aucune vraie photo exploitable pour cet article
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ pas de miniature RSS fournie par le flux
+  🖼️ Aucune vraie photo exploitable pour cet article
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ miniature RSS trop petite, écartée
+  🖼️ Aucune vraie photo exploitable pour cet article
+  🚫 Aucune vraie photo → publication SANS image (texte seul)
+  🕒 Âge de l'article à la publication : 0.4h (frais ✅)
+  ❌ Post X échoué : 402 Payment Required
+credits depleted
+  📵 Meta ignoré (réservé aux rendez-vous : decryptage, recap, saviez)
+  ⏸️ Instagram sauté pour ce post (pas d'image, texte seul)
+  ⚠️ Aucune plateforme n'a publié — sujet NON consommé, réessai au prochain run : Deux employés de Médecins sans frontières tués par l’ar
+
+  ── Bilan du cycle (166 s) ──
+     écartés : 1 sujet banal · 1 sans portée internationale
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        ✅
+         2. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         3. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         4. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         5. clé 1 × gemini-3.6-flash             ⚠️ 503 Server Error: Serv
+         6. clé 1 × gemini-3-flash               ⛔ inexistant
+         7. clé 2 × gemini-3.5-flash-lite        ✅
+         8. clé 1 × gemini-embedding-001         🚫 quota
+         9. clé 2 × gemini-embedding-001         🚫 quota
+        10. clé 3 × gemini-embedding-001         ✅
+        11. clé 1 × gemini-3.6-flash             🚫 quota
+        12. clé 2 × gemini-3.5-flash-lite        ✅
+        13. clé 2 × gemini-3.5-flash-lite        ✅
+        14. clé 2 × gemini-3.5-flash-lite        ✅
+        15. clé 2 × gemini-3.5-flash-lite        ✅
+        16. clé 2 × gemini-3.5-flash-lite        ✅
+        17. clé 2 × gemini-3.5-flash-lite        ✅
+        18. clé 2 × gemini-3.5-flash-lite        ✅
+        19. clé 2 × gemini-3.5-flash-lite        ✅
+        20. clé 2 × gemini-3.5-flash-lite        ✅
+        21. clé 2 × gemini-3.5-flash-lite        ✅
+        22. clé 2 × gemini-3.5-flash-lite        ✅
+        23. clé 2 × gemini-3.5-flash-lite        ✅
+        24. clé 2 × gemini-3.5-flash-lite        ✅
+        25. clé 2 × gemini-3.5-flash-lite        ✅
+        26. clé 2 × gemini-3.5-flash-lite        ✅
+        27. clé 2 × gemini-3.5-flash-lite        ✅
+        28. clé 2 × gemini-3.5-flash-lite        ✅
+     jamais essayé ce cycle : clé 2 × gemini-3-flash · clé 2 × gemini-3.1-flash-lite · clé 2 × gemini-2.5-flash-lite · clé 2 × gemini-3.6-flash · clé 3 × gemini-3-flash · clé 3 × gemini-3.1-flash-lite · clé 3 × gemini-3.5-flash-lite · clé 3 × gemini-2.5-flash-lite (+13)
+     clés Gemini : 5/5 disponible(s)
+     texte : 12/15 couple(s) clé+modèle disponible(s)
+        prochain : clé 2 × gemini-3.5-flash-lite
+     vecteurs : 3/5 couple(s) clé+modèle disponible(s)
+        prochain : clé 3 × gemini-embedding-001
+     vecteurs restants : gemini 001 0
+     modèles écartés (inexistants) : gemini-2.5-flash-lite, gemini-3-flash
+     jetons Gemini : 61,703 entrée · 1,511 sortie
+     ✅ aucun appel payant
