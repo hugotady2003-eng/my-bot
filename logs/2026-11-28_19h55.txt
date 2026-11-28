@@ -1,0 +1,164 @@
+
+[19:52] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  💾 Décryptage réutilisé (déjà généré aujourd'hui, 0 coût)
+  ⚠️ Fetch image: HTTP Error 400: Bad Request
+  🖼️ 1 image(s) trouvée(s) mais aucune n'a pu être téléchargée
+  🖼️ pas de miniature RSS fournie par le flux
+  🖼️ Aucune vraie photo exploitable pour cet article
+  ⚠️ Décryptage reporté (aucune image) — le run continue.
+  📋 Modèles de vecteurs du compte : gemini-embedding-001
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  ⚠️ gemini-2.5-flash-image indisponible (quota image épuisé)
+  ⚠️ gemini-3.1-flash-image indisponible (quota image épuisé)
+  🗓️ Aucun modèle d'image disponible → génération suspendue jusqu'à demain
+  🖼️ Image libre trouvée sur Commons « keyboard raised bumps f j keys »
+  ❌ Post X échoué : 402 Payment Required
+credits depleted
+  ❌ Sondage X échoué : 402 Payment Required
+credits depleted
+  ❌ Post Facebook échoué : HTTP Error 400: Bad Request | détail : {"error":{"message":"Error validating access token: Session has expired on Tuesday, 21-Jul-26 10:00:00 PDT. The current time is Saturday, 28-Nov-26 10:52:43 PST.","type":"OAuthException","code":190,"error_subcode":463,"fbtrace_id":"AVtrigkWPxVuI4JOXQtxZ7v"}}
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : Manchester United, #GMMTVStarlympics2026, Brentford, #MUNBRE, Man U
+  🌍 « GMMTVStarlympics2026 » : aucune reprise en français, source internationale retenue
+  🔎 « Brentford » : 1 article(s) frais, le plus récent il y a 1.8 h (L'Équipe)
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  ⏭️  « Brentford » écarté : trop secondaire (5/10)
+  🌍 « MUNBRE » : aucune reprise en français, source internationale retenue
+  🔎 « Pochettino » : 1 article(s) frais, le plus récent il y a 2.0 h (Foot Mercato)
+  ⏭️  « Pochettino » écarté : trop secondaire (4/10)
+  🔎 « Old Trafford » : 1 article(s) frais, le plus récent il y a 1.9 h (SO FOOT.com)
+  ⏭️  « Old Trafford » écarté : trop secondaire (4/10)
+  🔎 « Carrick » : 1 article(s) frais, le plus récent il y a 1.3 h (Sudinfo)
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  ⏭️  « Carrick » écarté : trop secondaire (4/10)
+  📈 1 sujet(s) en tendance trouvé(s) dans l'actualité du jour : #ManchesterUnited
+  🕐 19h (Paris) — rythme journée (25-45 min · 0 publié(s), 16 restant(s) sur 5.0 h) : 25-45 min
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  📖 0/1 articles lus en 0.3s (15 déjà en cache)
+  📄 4/16 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Libération · Ouest-France · Sciences et Avenir · Blockworks
+  🧠 16 vecteurs calculés en 1 appel(s)
+  🧩 16 articles → 8 événement(s), dont 1 suivi(s) par 3 médias ou plus
+  🚨 Sujet chaud (breaking, 8 médias) : Banquet du Canon français à Biarritz : sept polici
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧠 7 article(s) sur un autre sujet, écartés du dossier : Ars Technica, Cointelegraph, France Bleu, La Dépêche, Libération
+  🧮 Score 89.0/100 = gravité 7/10 → 32 + 8 médias +15 + frais 1.6h +8 + portée internationale +10 + ⚡ crise institutionnelle → plancher 89
+  🕒 Âge de l'article : 1.3h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✂️ Tweet resserré localement (177 → 128 car.)
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 8 médias) : Guerre en Ukraine : les ponts et infrastructures d
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 89.0/100 = gravité 7/10 → 32 + 8 médias +15 + frais 1.6h +8 + portée internationale +10 + ⚡ crise institutionnelle → plancher 89
+  🕒 Âge de l'article : 1.1h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✂️ Tweet resserré localement (162 → 122 car.)
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : tension:1
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 8 médias) : 5 euros par jour de prison : le Sénat vote pour ta
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 89.0/100 = gravité 8/10 → 36 + 8 médias +15 + frais 1.6h +8 + portée internationale +10 + ⚡ crise institutionnelle → plancher 89
+  🕒 Âge de l'article : 1.0h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✂️ Tweet resserré localement (166 → 127 car.)
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ pas de miniature RSS fournie par le flux
+  🖼️ Aucune vraie photo exploitable pour cet article
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ pas de miniature RSS fournie par le flux
+  🖼️ Aucune vraie photo exploitable pour cet article
+  🚫 Aucune vraie photo → breaking SANS image (texte seul)
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  ⚪ Écarté (2, aucun signal d'actualité majeure) : Manchester United. « C’est plus difficile que ce à q
+  ⚽ API football-data : 40 match(s) sur 48h, dont France : 0
+  → 16 articles à analyser...
+  ♻️ 8/10 [business] (déjà analysé, cache) : 5 euros par jour de prison : le Sénat vote pour ta
+  ♻️ 7/10 [world] (déjà analysé, cache) : Banquet du Canon français à Biarritz : sept polici
+  ♻️ 7/10 [world] (déjà analysé, cache) : Guerre en Ukraine : les ponts et infrastructures d
+  ♻️ 8/10 [world] (déjà analysé, cache) : Guerre en Ukraine : "De nombreuses victimes", les 
+  ♻️ 6/10 [science] (déjà analysé, cache) : Avec le recul de la vaccination, des maladies oubl
+  ♻️ 8/10 [world] (déjà analysé, cache) : Two staff killed in Israeli strike on Gaza medical
+  ♻️ 7/10 [world] (déjà analysé, cache) : Russia and Ukraine strike energy infrastructure, a
+  ♻️ 9/10 [world] (déjà analysé, cache) : Dozens reported killed in series of Myanmar air at
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Justin Sun calls for Trump family-linked WLFI toke
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : ASEAN+3 agrees on initiative to explore crypto pay
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Bank of Japan Explores Bringing Stablecoins and To
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Venezuela’s sanctions are stablecoins’ proof of co
+  ♻️ 8/10 [ai] (déjà analysé, cache) : Introducing Gemini 4 Neon
+  ♻️ 7/10 [ai] (déjà analysé, cache) : OpenAI’s new countersuit accuses Apple of ‘unlawfu
+  ♻️ 7/10 [business] (déjà analysé, cache) : Intel faced a choice: Give Trump 10% or face the c
+  🧠 Batch analyse de 1 articles...
+  📉 3/10: Manchester United. « C’est plus difficile que ce à quoi
+  🏁 Classement final (score · médias · âge) :
+     10/10 · 2 média(s) · 1.9h — Guerre en Ukraine : "De nombreuses victimes"
+     10/10 · 1 média(s) · 1.4h — Dozens reported killed in series of Myanmar 
+     9/10 · 1 média(s) · 1.0h — 5 euros par jour de prison : le Sénat vote p
+     9/10 · 2 média(s) · 1.1h — Guerre en Ukraine : les ponts et infrastruct
+     8/10 · 1 média(s) · 0.8h — Russia and Ukraine strike energy infrastruct
+  ⚠️ Histoire échouée : 'histoire'
+  → 1 sélectionné(s) [world]
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  🕒 Âge de l'article à la publication : 1.9h (frais ✅)
+  ❌ Post X échoué : 402 Payment Required
+credits depleted
+  ❌ Post Facebook échoué : HTTP Error 400: Bad Request | détail : {"error":{"message":"Error validating access token: Session has expired on Tuesday, 21-Jul-26 10:00:00 PDT. The current time is Saturday, 28-Nov-26 10:55:46 PST.","type":"OAuthException","code":190,"error_subcode":463,"fbtrace_id":"ALEJaH12vsezJ-zxxkPjclu"}}
+  ⏸️ Instagram en pause (anti-blocage : min 90 min entre posts)
+  ⚠️ Aucune plateforme n'a publié — sujet NON consommé, réessai au prochain run : Guerre en Ukraine : "De nombreuses victimes", les exper
+
+  ── Bilan du cycle (228 s) ──
+     écartés : 1 sujet banal
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         3. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         4. clé 1 × gemini-3.6-flash             🚫 quota
+         5. clé 1 × gemini-3-flash               ⛔ inexistant
+         6. clé 2 × gemini-3.5-flash-lite        ✅
+         7. clé 2 × gemini-3.5-flash-lite        ✅
+         8. clé 2 × gemini-3.5-flash-lite        🚫 quota
+         9. clé 2 × gemini-3.1-flash-lite        ✅
+        10. clé 2 × gemini-3.1-flash-lite        ✅
+        11. clé 2 × gemini-3.1-flash-lite        ✅
+        12. clé 2 × gemini-3.1-flash-lite        🚫 quota
+        13. clé 2 × gemini-3.6-flash             🚫 quota
+        14. clé 3 × gemini-3.5-flash-lite        ✅
+        15. clé 1 × gemini-embedding-001         🚫 quota
+        16. clé 2 × gemini-embedding-001         🚫 quota
+        17. clé 3 × gemini-embedding-001         🚫 quota
+        18. clé 4 × gemini-embedding-001         ✅
+        19. clé 3 × gemini-3.5-flash-lite        ✅
+        20. clé 3 × gemini-3.5-flash-lite        ✅
+        21. clé 3 × gemini-3.5-flash-lite        ✅
+        22. clé 3 × gemini-3.5-flash-lite        ✅
+        23. clé 3 × gemini-3.5-flash-lite        ✅
+        24. clé 3 × gemini-3.5-flash-lite        ✅
+        25. clé 3 × gemini-3.5-flash-lite        ✅
+        26. clé 3 × gemini-3.5-flash-lite        ✅
+        27. clé 3 × gemini-3.5-flash-lite        ✅
+        28. clé 3 × gemini-3.5-flash-lite        ✅
+        29. clé 3 × gemini-3.5-flash-lite        ✅
+        30. clé 3 × gemini-3.5-flash-lite        ✅
+     jamais essayé ce cycle : clé 2 × gemini-2.5-flash-lite · clé 2 × gemini-3-flash · clé 3 × gemini-2.5-flash-lite · clé 3 × gemini-3.1-flash-lite · clé 3 × gemini-3-flash · clé 3 × gemini-3.6-flash · clé 4 × gemini-2.5-flash-lite · clé 4 × gemini-3.5-flash-lite (+9)
+     clés Gemini : 5/5 disponible(s)
+     texte : 9/15 couple(s) clé+modèle disponible(s)
+        prochain : clé 3 × gemini-3.5-flash-lite
+     vecteurs : 2/5 couple(s) clé+modèle disponible(s)
+        prochain : clé 4 × gemini-embedding-001
+     vecteurs restants : gemini 001 0
+     modèles écartés (inexistants) : gemini-2.5-flash-lite, gemini-3-flash
+     jetons Gemini : 53,415 entrée · 1,149 sortie
+     ✅ aucun appel payant
