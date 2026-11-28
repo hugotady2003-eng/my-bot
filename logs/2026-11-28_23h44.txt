@@ -1,0 +1,200 @@
+
+[23:40] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  💾 Décryptage réutilisé (déjà généré aujourd'hui, 0 coût)
+  ⚠️ Fetch image: HTTP Error 400: Bad Request
+  🖼️ 1 image(s) trouvée(s) mais aucune n'a pu être téléchargée
+  🖼️ pas de miniature RSS fournie par le flux
+  🖼️ Aucune vraie photo exploitable pour cet article
+  ⚠️ Décryptage reporté (aucune image) — le run continue.
+  📋 Modèles de vecteurs du compte : gemini-embedding-001
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  ❌ Sondage X échoué : 402 Payment Required
+credits depleted
+  📵 Meta ignoré (réservé aux rendez-vous : decryptage, recap, saviez)
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : Alaves, Michigan, Estudiantes, Vinicius, Mourinho
+  🔎 « Alaves » : 1 article(s) frais, le plus récent il y a 3.2 h (Goal.com)
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  ⏭️  « Alaves » écarté : trop secondaire (3/10)
+  🔎 « Michigan » : 1 article(s) frais, le plus récent il y a 12.7 h (La Presse)
+  ✅ « Michigan » retenu : Couverture médiatique des élections américaines. (8/10) (+2 au score)
+  📈 3 sujet(s) en tendance trouvé(s) dans l'actualité du jour : #LosAngeles, #Estudiantes, #Michigan
+  🕐 23h (Paris) — rythme journée (25-45 min · 0 publié(s), 16 restant(s) sur 1.0 h) : 25-45 min
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  📖 0/1 articles lus en 0.2s (17 déjà en cache)
+  📄 4/18 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Ouest-France · Sciences et Avenir · The Block · Blockworks
+  🧠 18 vecteurs calculés en 1 appel(s)
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 3 → couple suivant
+  ⚠️ gemini-3.6-flash (clé 3) : Expecting value: line 1 column 1 (char 0) → couple suivant
+  ⚠️ gemini-3.6-flash (clé 3) : Unterminated string starting at: line 1 column 2 (char 1) → couple suivant
+  ⚠️ gemini-3.6-flash (clé 3) : Unterminated string starting at: line 1 column 2 (char 1) → couple suivant
+  ⚠️ gemini-3.6-flash (clé 3) : 'parts' → couple suivant
+  🧩 18 articles → 13 événement(s), dont 2 suivi(s) par 3 médias ou plus
+  🚫 gemini-3.6-flash épuisé sur la clé 3 → couple suivant
+  🚨 Sujet chaud (breaking, 1 médias) : Banquet du Canon français à Biarritz : des heurts 
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 35.5/100 = gravité 7/10 → 32 + frais 2.7h +4
+  → Sujet chaud pas assez fort (score 36) → suivant
+  🚨 Sujet chaud (breaking, 3 médias) : États-Unis : Un séisme de magnitude 5 fait quelque
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧠 1 article(s) sur un autre sujet, écartés du dossier : Sciences et Avenir
+  🧮 Score 89.0/100 = gravité 8/10 → 36 + 3 médias +7 + frais 1.9h +8 + portée internationale +10 + ⚡ crise institutionnelle → plancher 89
+  🧩 7 affirmation(s) : 5 partagée(s) · 1 divergente(s) · 1 exclusive(s)
+      [2m] Un séisme de magnitude 5 a frappé la côte ouest des États-Unis et l'aéroport d
+      [2m] Le tremblement de terre n'a fait aucune victime ni de dégâts significatifs.
+      [2m] Des contrôleurs aériens ont demandé à un avion de ligne de la compagnie Delta 
+      [2m] La secousse a déclenché un feu de secours dans une raffinerie près de l'aéropo
+      [2m] Les autorités ont appelé les habitants à se préparer à des répliques et à fair
+      [1m] ⚡exclusif Les pompiers de Los Angeles ont confirmé la fin de leur procédure d'urgence et
+      [1m] L'épicentre du séisme a été localisé près de Manhattan Beach à environ 9h30.
+         ↳ BFMTV : Le séisme a été ressenti à Manhattan Beach selon l'USGS, sans me
+         motif : Intégration de citations en anglais et détails horaires par 20 Minutes
+  🕒 Âge de l'article : 1.9h (frais ✅)
+  📈 Hashtag(s) en tendance : #Losangeles
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  📈 Hashtag(s) en tendance : #Losangeles
+  📺 Bandeau d'information détecté sur l'image → écartée
+  🖼️🤝 Image récupérée chez un média jumeau (BFMTV) — même sujet
+  🤝 Image d'origine hors-sujet → photo d'un autre média retenue
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : tension:1
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 1 médias) : Serge Papin ministre des PME, du Commerce, de l’Ar
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 58.0/100 = gravité 6/10 → 27 + frais 0.8h +13 + thème porteur +10 + primeur absolue +8
+  🕒 Âge de l'article : 0.8h (frais ✅)
+  ⚠️ Fetch image: HTTP Error 404: Not Found
+  ⚠️ Fetch image: HTTP Error 404: Not Found
+  ⚠️ Fetch image: HTTP Error 404: Not Found
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 3 médias) : La ville de Los Angeles secouée par un tremblement
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 89.0/100 = gravité 7/10 → 32 + 3 médias +7 + frais 1.9h +8 + portée internationale +10 + ⚡ crise institutionnelle → plancher 89
+  🧩 6 affirmation(s) : 4 partagée(s) · 1 divergente(s) · 1 exclusive(s)
+      [2m] Un séisme de magnitude 5 a frappé la côte ouest des États-Unis et la région de
+      [2m] Le tremblement de terre n'a pas fait de victimes ni de dégâts majeurs ou signi
+      [2m] L'aéroport de Los Angeles a été touché, entraînant des vitres brisées et l'ann
+      [2m] Une raffinerie située à proximité de l'aéroport a subi un déclenchement de feu
+      [1m] ⚡exclusif Les pompiers de Los Angeles ont confirmé la fin de la procédure d'urgence et l
+      [1m] Le maire de Los Angeles a appelé les habitants à la prudence et à se préparer 
+         ↳ BFMTV : Ce sont les pompiers de Los Angeles qui ont appelé les habitants
+         motif : Attribution de l'appel à la prudence à des autorités différentes.
+  🕒 Âge de l'article : 0.2h (frais ✅)
+  🖼️🤝 Image récupérée chez un média jumeau (20 Minutes) — même sujet
+  📺 Bandeau d'information détecté sur l'image → écartée
+  ⚠️ gemini-2.5-flash-image indisponible (quota image épuisé)
+  ⚠️ gemini-3.1-flash-image indisponible (quota image épuisé)
+  🗓️ Aucun modèle d'image disponible → génération suspendue jusqu'à demain
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  ⚪ Écarté (2, aucun signal d'actualité majeure) : Football. Le club brésilien de Palmeiras remporte la
+  🕒 Sujet chaud mais article ancien (12h) → pas de breaking sur du réchauffé → suivant
+  ⚽ API football-data : 40 match(s) sur 48h, dont France : 0
+  → 18 articles à analyser...
+  ♻️ 7/10 [world] (déjà analysé, cache) : La ville de Los Angeles secouée par un tremblement
+  ♻️ 7/10 [world] (déjà analysé, cache) : Banquet du Canon français à Biarritz : des heurts 
+  ♻️ 8/10 [world] (déjà analysé, cache) : États-Unis : Un séisme de magnitude 5 fait quelque
+  ♻️ 6/10 [business] (déjà analysé, cache) : Serge Papin ministre des PME, du Commerce, de l’Ar
+  ♻️ 7/10 [tech] (déjà analysé, cache) : Pourquoi le Galaxy S25 Ultra risque de disparaître
+  ♻️ 6/10 [tech] (déjà analysé, cache) : « Dans un supermarché, on n’accepterait jamais de 
+  ♻️ 6/10 [science] (déjà analysé, cache) : Avec le recul de la vaccination, des maladies oubl
+  ♻️ 8/10 [world] (déjà analysé, cache) : Two staff killed in Israeli strike on Gaza medical
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Justin Sun calls for Trump family-linked WLFI toke
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : ASEAN+3 agrees on initiative to explore crypto pay
+  ♻️ 8/10 [crypto] (déjà analysé, cache) : WLFI plunges to record low as Trump-backed project
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Bank of Japan Explores Bringing Stablecoins and To
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Venezuela’s sanctions are stablecoins’ proof of co
+  ♻️ 8/10 [ai] (déjà analysé, cache) : Introducing Gemini 4 Neon
+  ♻️ 8/10 [space] (déjà analysé, cache) : Iran reportedly used Starlink in military operatio
+  ♻️ 7/10 [ai] (déjà analysé, cache) : OpenAI’s new countersuit accuses Apple of ‘unlawfu
+  ♻️ 7/10 [business] (déjà analysé, cache) : Intel faced a choice: Give Trump 10% or face the c
+  🧠 Batch analyse de 1 articles...
+  📉 5/10: Football. Le club brésilien de Palmeiras remporte la Co
+  🏁 Classement final (score · médias · âge) :
+     9/10 · 2 média(s) · 0.2h — La ville de Los Angeles secouée par un tremb
+     9/10 · 1 média(s) · 0.3h — Iran reportedly used Starlink in military op
+     10/10 · 2 média(s) · 1.9h — États-Unis : Un séisme de magnitude 5 fait q
+     10/10 · 2 média(s) · 2.2h — WLFI plunges to record low as Trump-backed p
+     8/10 · 1 média(s) · 2.7h — Banquet du Canon français à Biarritz : des h
+  ⚠️ Histoire échouée : 'histoire'
+  → 1 sélectionné(s) [world]
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ⏱️ gemini-3.5-flash-lite : 15 requêtes/min atteintes → pause 3 s
+  📈 Hashtag(s) en tendance : #LosAngeles
+  🖼️🤝 Image récupérée chez un média jumeau (20 Minutes) — même sujet
+  📺 Bandeau d'information détecté sur l'image → écartée
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : sobre:1
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  🕒 Âge de l'article à la publication : 0.2h (frais ✅)
+  📤 Upload vidéo sur X...
+  ✅ Vidéo uploadée
+  ❌ Post X échoué : 402 Payment Required
+credits depleted
+  📵 Meta ignoré (réservé aux rendez-vous : decryptage, recap, saviez)
+  ⏸️ Instagram en pause (anti-blocage : min 90 min entre posts)
+  ⚠️ Aucune plateforme n'a publié — sujet NON consommé, réessai au prochain run : La ville de Los Angeles secouée par un tremblement de t
+
+  ── Bilan du cycle (189 s) ──
+     écartés : 1 sujet banal
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         3. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         4. clé 1 × gemini-3.6-flash             🚫 quota
+         5. clé 1 × gemini-3-flash               ⛔ inexistant
+         6. clé 2 × gemini-3.5-flash-lite        ✅
+         7. clé 2 × gemini-3.5-flash-lite        🚫 quota
+         8. clé 2 × gemini-3.1-flash-lite        🚫 quota
+         9. clé 2 × gemini-3.6-flash             🚫 quota
+        10. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        11. clé 3 × gemini-3.1-flash-lite        ✅
+        12. clé 3 × gemini-3.1-flash-lite        ✅
+        13. clé 1 × gemini-embedding-001         🚫 quota
+        14. clé 2 × gemini-embedding-001         🚫 quota
+        15. clé 3 × gemini-embedding-001         🚫 quota
+        16. clé 4 × gemini-embedding-001         ✅
+        17. clé 3 × gemini-3.1-flash-lite        🚫 quota
+        18. clé 3 × gemini-3.6-flash             ⚠️ Expecting value: line 
+        19. clé 4 × gemini-3.5-flash-lite        ✅
+        20. clé 3 × gemini-3.6-flash             ⚠️ Unterminated string st
+        21. clé 4 × gemini-3.5-flash-lite        ✅
+        22. clé 3 × gemini-3.6-flash             ⚠️ Unterminated string st
+        23. clé 4 × gemini-3.5-flash-lite        ✅
+        24. clé 3 × gemini-3.6-flash             ⚠️ 'parts'
+        25. clé 4 × gemini-3.5-flash-lite        ✅
+        26. clé 3 × gemini-3.6-flash             🚫 quota
+        27. clé 4 × gemini-3.5-flash-lite        ✅
+        28. clé 4 × gemini-3.5-flash-lite        ✅
+        29. clé 4 × gemini-3.5-flash-lite        ✅
+        30. clé 4 × gemini-3.5-flash-lite        ✅
+        31. clé 4 × gemini-3.5-flash-lite        ✅
+        32. clé 4 × gemini-3.5-flash-lite        ✅
+        33. clé 4 × gemini-3.5-flash-lite        ✅
+        34. clé 4 × gemini-3.5-flash-lite        ✅
+        35. clé 4 × gemini-3.5-flash-lite        ✅
+        36. clé 4 × gemini-3.5-flash-lite        ✅
+        37. clé 4 × gemini-3.5-flash-lite        ✅
+        38. clé 4 × gemini-3.5-flash-lite        ✅
+     jamais essayé ce cycle : clé 2 × gemini-3-flash · clé 2 × gemini-2.5-flash-lite · clé 3 × gemini-3-flash · clé 3 × gemini-2.5-flash-lite · clé 4 × gemini-3-flash · clé 4 × gemini-2.5-flash-lite · clé 4 × gemini-3.1-flash-lite · clé 4 × gemini-3.6-flash (+6)
+     clés Gemini : 5/5 disponible(s)
+     texte : 6/15 couple(s) clé+modèle disponible(s)
+        prochain : clé 4 × gemini-3.5-flash-lite
+     vecteurs : 2/5 couple(s) clé+modèle disponible(s)
+        prochain : clé 4 × gemini-embedding-001
+     vecteurs restants : gemini 001 0
+     modèles écartés (inexistants) : gemini-2.5-flash-lite, gemini-3-flash
+     jetons Gemini : 48,501 entrée · 2,112 sortie
+     ✅ aucun appel payant
