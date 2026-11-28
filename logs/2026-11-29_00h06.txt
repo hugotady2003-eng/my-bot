@@ -1,0 +1,113 @@
+
+[00:05] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : Alaves, Michigan, Estudiantes, Vinicius, Mourinho
+  🔎 « Alaves » : 1 article(s) frais, le plus récent il y a 3.6 h (Goal.com)
+  📋 Modèles de vecteurs du compte : gemini-embedding-001
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  ⏭️  « Alaves » écarté : Diffusion de match sportif sans fait nouveau
+  🔎 « Michigan » : 1 article(s) frais, le plus récent il y a 13.1 h (La Presse)
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  ✅ « Michigan » retenu : Couverture médiatique des élections américaines. (8/10) (+2 au score)
+  🔎 « Estudiantes » : 1 article(s) frais, le plus récent il y a 5.9 h (Le Parisien)
+  ⏭️  « Estudiantes » écarté : Match fictif, aucune réalité sportive actuelle.
+  🔎 « Vinicius » : 1 article(s) frais, le plus récent il y a 6.1 h (Sport.fr)
+  ⏭️  « Vinicius » écarté : Déclaration d'opinion sans fait nouveau majeur.
+  🔎 « Mourinho » : 1 article(s) frais, le plus récent il y a 0.7 h (Real Madrid CF | Web Oficial)
+  ⏭️  « Mourinho » écarté : Statistique historique sans impact sur l'actualité actuelle.
+  🌍 « Jeremiah Smith » : aucune reprise en français, source internationale retenue
+  🔎 « Jeremiah Smith » : 1 article(s) frais, le plus récent il y a 1.9 h (CBS Sports)
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 3 → couple suivant
+  ⏭️  « Jeremiah Smith » écarté : Sport universitaire américain sans impact direct en France.
+  🔎 « Abel Ferreira » : 1 article(s) frais, le plus récent il y a 0.4 h (Goal.com)
+  ⏭️  « Abel Ferreira » écarté : trop secondaire (3/10)
+  📈 2 sujet(s) en tendance trouvé(s) dans l'actualité du jour : #LosAngeles, #Michigan
+  📖 1/1 articles lus en 0.2s (17 déjà en cache)
+  📄 3/18 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Sciences et Avenir · The Block · Blockworks
+  🧠 18 vecteurs calculés en 1 appel(s)
+  🧩 18 articles → 13 événement(s), dont 2 suivi(s) par 3 médias ou plus
+  🚨 Sujet chaud (breaking, 1 médias) : Banquet du Canon français à Biarritz : des heurts 
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 35.5/100 = gravité 7/10 → 32 + frais 3.1h +4
+  → Sujet chaud pas assez fort (score 36) → suivant
+  🚨 Sujet chaud (breaking, 3 médias) : États-Unis : Un séisme de magnitude 5 fait quelque
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧠 1 article(s) sur un autre sujet, écartés du dossier : Sciences et Avenir
+  🧮 Score 89.0/100 = gravité 8/10 → 36 + 3 médias +7 + frais 2.3h +4 + portée internationale +10 + ⚡ crise institutionnelle → plancher 89
+  ⚠️ Affirmations non analysables ('list' object has no attribute 'get')
+  🌙 Sujet fort (score 89) mais nuit → il attendra le matin
+  🚨 Sujet chaud (breaking, 1 médias) : Serge Papin ministre des PME, du Commerce, de l’Ar
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 50.0/100 = gravité 6/10 → 27 + frais 1.1h +8 + thème porteur +10 + primeur +5
+  🌙 Sujet fort (score 50) mais nuit → il attendra le matin
+  🚨 Sujet chaud (breaking, 3 médias) : La ville de Los Angeles secouée par un tremblement
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 89.0/100 = gravité 7/10 → 32 + 3 médias +7 + frais 2.3h +4 + portée internationale +10 + ⚡ crise institutionnelle → plancher 89
+  🧩 6 affirmation(s) : 5 partagée(s) · 0 divergente(s) · 1 exclusive(s)
+      [2m] Un séisme de magnitude 5 a frappé la côte ouest des États-Unis et la région de
+      [2m] Le tremblement de terre n'a fait aucune victime ni de dégâts significatifs sel
+      [2m] À l'aéroport de Los Angeles, des vitres ont été brisées et un avion a dû renon
+      [2m] La secousse a provoqué le déclenchement d'un feu de secours dans une raffineri
+      [2m] Les autorités ont appelé les habitants de Los Angeles à se préparer à d'éventu
+      [1m] ⚡exclusif Les pompiers de Los Angeles ont confirmé la fin de leur procédure d'urgence et
+  🌙 Sujet fort (score 89) mais nuit → il attendra le matin
+  🕒 Sujet chaud mais article ancien (13h) → pas de breaking sur du réchauffé → suivant
+  ⚽ API football-data : 40 match(s) sur 48h, dont France : 0
+  🌙 Nuit : actualités normales suspendues (seules les alertes vitales passent)
+  → 18 articles à analyser...
+  → Rien à publier.
+
+  ── Bilan du cycle (46 s) ──
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         3. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         4. clé 1 × gemini-3.6-flash             🚫 quota
+         5. clé 1 × gemini-3-flash               ⛔ inexistant
+         6. clé 2 × gemini-3.5-flash-lite        🚫 quota
+         7. clé 2 × gemini-3.1-flash-lite        🚫 quota
+         8. clé 2 × gemini-2.5-flash-lite        ⛔ inexistant
+         9. clé 2 × gemini-3.6-flash             🚫 quota
+        10. clé 2 × gemini-3-flash               ⛔ inexistant
+        11. clé 3 × gemini-3.5-flash-lite        ✅
+        12. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        13. clé 3 × gemini-3.1-flash-lite        ✅
+        14. clé 3 × gemini-3.1-flash-lite        ✅
+        15. clé 3 × gemini-3.1-flash-lite        ✅
+        16. clé 3 × gemini-3.1-flash-lite        ✅
+        17. clé 3 × gemini-3.1-flash-lite        🚫 quota
+        18. clé 3 × gemini-3.6-flash             🚫 quota
+        19. clé 4 × gemini-3.5-flash-lite        ✅
+        20. clé 4 × gemini-3.5-flash-lite        ✅
+        21. clé 1 × gemini-embedding-001         🚫 quota
+        22. clé 2 × gemini-embedding-001         🚫 quota
+        23. clé 3 × gemini-embedding-001         🚫 quota
+        24. clé 4 × gemini-embedding-001         🚫 quota
+        25. clé 5 × gemini-embedding-001         ✅
+        26. clé 4 × gemini-3.5-flash-lite        ✅
+        27. clé 4 × gemini-3.5-flash-lite        ✅
+        28. clé 4 × gemini-3.5-flash-lite        ✅
+        29. clé 4 × gemini-3.5-flash-lite        ✅
+        30. clé 4 × gemini-3.5-flash-lite        ✅
+        31. clé 4 × gemini-3.5-flash-lite        ✅
+        32. clé 4 × gemini-3.5-flash-lite        ✅
+     jamais essayé ce cycle : clé 3 × gemini-3-flash · clé 3 × gemini-2.5-flash-lite · clé 4 × gemini-3.6-flash · clé 4 × gemini-3-flash · clé 4 × gemini-3.1-flash-lite · clé 4 × gemini-2.5-flash-lite · clé 5 × gemini-3.5-flash-lite · clé 5 × gemini-3.6-flash (+3)
+     clés Gemini : 5/5 disponible(s)
+     texte : 6/15 couple(s) clé+modèle disponible(s)
+        prochain : clé 4 × gemini-3.5-flash-lite
+     vecteurs : 1/5 couple(s) clé+modèle disponible(s)
+        prochain : clé 5 × gemini-embedding-001
+     vecteurs restants : gemini 001 0
+     modèles écartés (inexistants) : gemini-2.5-flash-lite, gemini-3-flash
+     jetons Gemini : 6,005 entrée · 1,223 sortie
+     ✅ aucun appel payant
