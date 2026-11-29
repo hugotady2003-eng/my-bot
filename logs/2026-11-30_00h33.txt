@@ -1,0 +1,107 @@
+
+[00:31] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : EspaÃ±a, Corinthians, Arsenal, #Elecciones29N, PSOE
+  🔎 « Corinthians » : 1 article(s) frais, le plus récent il y a 3.5 h (Paris Sportifs LeFigaro)
+  📋 Modèles de vecteurs du compte : gemini-embedding-001
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  ⏭️  « Corinthians » écarté : Il s'agit d'un simple pronostic sportif.
+  🔎 « Arsenal » : 1 article(s) frais, le plus récent il y a 2.7 h (Eurosport)
+  ⏭️  « Arsenal » écarté : Il s'agit d'un simple pronostic sportif.
+  🔎 « PSOE » : 1 article(s) frais, le plus récent il y a 4.4 h (Touteleurope.eu)
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 4 → couple suivant
+  ⏭️  « PSOE » écarté : Article obsolète concernant des élections passées.
+  🔎 « Ravens » : 1 article(s) frais, le plus récent il y a 5.5 h (DAZN)
+  ⏭️  « Ravens » écarté : Il s'agit simplement de la diffusion d'un match.
+  📈 1 sujet(s) en tendance trouvé(s) dans l'actualité du jour : #Spain
+  📖 2/2 articles lus en 1.1s (22 déjà en cache)
+  📄 2/24 article(s) sans corps lisible → recoupement sur titre et résumé seuls : CNBC · Blockworks
+  🧠 24 vecteurs calculés en 1 appel(s)
+  🧠 Même événement (jugé) : « France-Afrique du Sud : pourquoi Rassi… »
+  🧠 Même événement (jugé) : « Donald Trump : "Il a perdu ? C'est une… »
+  🧠 Même événement (jugé) : « Spain’s conservative People’s Party ce… »
+  🧩 24 articles → 14 événement(s), dont 2 suivi(s) par 3 médias ou plus
+  ⚪ Écarté (2, aucun signal d'actualité majeure) : Espagne: les mots de Pedro Sánchez après la victoire
+  🚨 Sujet chaud (breaking, 6 médias) : Musk's SpaceX denies Post report Iran used Starlin
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧠 4 article(s) sur un autre sujet, écartés du dossier : Al Jazeera, BFM People, CNBC, The Verge
+  🧮 Score 83.0/100 = gravité 8/10 → 36 + 6 médias +11 + frais 1.1h +8 + thème porteur +10 + portée mondiale +18
+  ⏱️ gemini-3.1-flash-lite : 15 requêtes/min atteintes → pause 37 s
+  🧩 5 affirmation(s) : 3 partagée(s) · 0 divergente(s) · 2 exclusive(s)
+      [4m] Le Premier ministre espagnol Pedro Sánchez a perdu les élections législatives 
+      [2m] Donald Trump a publiquement salué la défaite de Pedro Sánchez en la qualifiant
+      [3m] Le Parti populaire (PP) pourrait former un gouvernement avec le soutien du par
+      [1m] ⚡exclusif La campagne électorale espagnole a été principalement marquée par des préoccup
+      [1m] ⚡exclusif L'économie espagnole a enregistré une croissance de 2,7 % au troisième trimest
+  🌙 Sujet fort (score 83) mais nuit → il attendra le matin
+  🕒 Sujet chaud mais article ancien (6h) → pas de breaking sur du réchauffé → suivant
+  ⚪ Écarté (2, aucun signal d'actualité majeure) : Grâce à un « essai de survivants », le XV de France 
+  ⚪ Écarté (-5, pénalisé par « \b(?:téléréalité ») : Spain’s conservative People’s Party celebrates elect
+  ⚽ API football-data : 35 match(s) sur 48h, dont France : 0
+  🌙 Nuit : actualités normales suspendues (seules les alertes vitales passent)
+  → 24 articles à analyser...
+  → 1 sélectionné(s) [gta6]
+  ❌ Post X échoué : 402 Payment Required
+credits depleted
+  📵 Meta ignoré (réservé aux rendez-vous : decryptage, recap, saviez)
+  ⏸️ Instagram en pause (anti-blocage : min 90 min entre posts)
+  ⚠️ Aucune plateforme n'a publié — sujet NON consommé, réessai au prochain run : Et si GTA 6 était aussi un formidable outil de création
+
+  ── Bilan du cycle (109 s) ──
+     écartés : 3 sujet banal
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         3. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         4. clé 1 × gemini-3.6-flash             🚫 quota
+         5. clé 1 × gemini-3-flash               ⛔ inexistant
+         6. clé 2 × gemini-3.5-flash-lite        🚫 quota
+         7. clé 2 × gemini-3.1-flash-lite        🚫 quota
+         8. clé 2 × gemini-2.5-flash-lite        ⛔ inexistant
+         9. clé 2 × gemini-3.6-flash             🚫 quota
+        10. clé 2 × gemini-3-flash               ⛔ inexistant
+        11. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        12. clé 3 × gemini-3.1-flash-lite        ✅
+        13. clé 3 × gemini-3.1-flash-lite        ✅
+        14. clé 3 × gemini-3.1-flash-lite        🚫 quota
+        15. clé 3 × gemini-3.6-flash             🚫 quota
+        16. clé 4 × gemini-3.5-flash-lite        🚫 quota
+        17. clé 4 × gemini-3.1-flash-lite        ✅
+        18. clé 4 × gemini-3.1-flash-lite        ✅
+        19. clé 1 × gemini-embedding-001         🚫 quota
+        20. clé 2 × gemini-embedding-001         🚫 quota
+        21. clé 3 × gemini-embedding-001         🚫 quota
+        22. clé 4 × gemini-embedding-001         🚫 quota
+        23. clé 5 × gemini-embedding-001         ✅
+        24. clé 4 × gemini-3.1-flash-lite        ✅
+        25. clé 4 × gemini-3.1-flash-lite        ✅
+        26. clé 4 × gemini-3.1-flash-lite        ✅
+        27. clé 4 × gemini-3.1-flash-lite        ✅
+        28. clé 4 × gemini-3.1-flash-lite        ✅
+        29. clé 4 × gemini-3.1-flash-lite        ✅
+        30. clé 4 × gemini-3.1-flash-lite        ✅
+        31. clé 4 × gemini-3.1-flash-lite        ✅
+        32. clé 4 × gemini-3.1-flash-lite        ✅
+        33. clé 4 × gemini-3.1-flash-lite        ✅
+     jamais essayé ce cycle : clé 3 × gemini-2.5-flash-lite · clé 3 × gemini-3-flash · clé 4 × gemini-3.6-flash · clé 4 × gemini-2.5-flash-lite · clé 4 × gemini-3-flash · clé 5 × gemini-3.1-flash-lite · clé 5 × gemini-3.5-flash-lite · clé 5 × gemini-3.6-flash (+2)
+     clés Gemini : 5/5 disponible(s)
+     texte : 5/15 couple(s) clé+modèle disponible(s)
+        prochain : clé 4 × gemini-3.1-flash-lite
+     vecteurs : 1/5 couple(s) clé+modèle disponible(s)
+        prochain : clé 5 × gemini-embedding-001
+     vecteurs restants : gemini 001 0
+     modèles écartés (inexistants) : gemini-2.5-flash-lite, gemini-3-flash
+     jetons Gemini : 6,914 entrée · 871 sortie
+     ✅ aucun appel payant
