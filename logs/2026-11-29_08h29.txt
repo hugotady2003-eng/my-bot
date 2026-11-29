@@ -1,0 +1,132 @@
+
+[08:25] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : ãªã³ããºãã³, ã¸ã£ãã³ã«ãã, ããã³ããµã¤ã«, Bama, ãã¹ã«ã¬ã¼ããã¼ã«
+  🔎 « Auburn » : 1 article(s) frais, le plus récent il y a 6.9 h (RueDesJoueurs)
+  📋 Modèles de vecteurs du compte : gemini-embedding-001
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 4 → couple suivant
+  ⚠️ gemini-3.6-flash (clé 4) : Expecting property name enclosed in double quotes: line 1 co → couple suivant
+  ⏭️  « Auburn » écarté : Match universitaire americain anecdotique en France.
+  📈 2 sujet(s) en tendance trouvé(s) dans l'actualité du jour : #Washington, #MikeLove
+  🕐 8h (Paris) — rythme journée (39-81 min · 0 publié(s), 16 restant(s) sur 16.0 h) : 39-81 min
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  📖 1/3 articles lus en 0.4s (20 déjà en cache)
+  📄 5/23 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Libération · Ouest-France · Sciences et Avenir · The Block · Blockworks
+  🛑 Aucun couple clé+modèle disponible pour les vecteurs (0 restant(s))
+  🚫 gemini-3.6-flash épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 5 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 5 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 5 → couple suivant
+  🧩 23 articles → 23 événement(s)
+  🚨 Sujet chaud (breaking, 1 médias) : Mike Love, cofondateur du groupe mythique The Beac
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 53.5/100 = gravité 9/10 → 40 + frais 1.0h +8 + primeur +5
+  🕒 Âge de l'article : 1.0h (frais ✅)
+  🛑 Hommage non vérifiable (Error code: 400 - {'type': 'error', 'error':) — traité en actualité normale
+  ↩️ Hommage non confirmé → actualité normale [world]
+  ❌ Breaking échoué : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChWpq9dPxaWupxT5Y6VzA'}
+  🚨 Sujet chaud (breaking, 1 médias) : «J’ai été une terroriste» : au procès d’Emilie Kön
+  ⚠️ second avis de catégorie indisponible : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChWpqdQVBUhuaFYnb7piJ'}
+  ⚠️ Note de gravité hors bornes (77) → ramenée dans 0-10
+  🧮 Score 79.0/100 = gravité 10/10 → 45 + frais 0.1h +16 + thème porteur +10 + primeur absolue +8
+  🕒 Âge de l'article : 0.1h (frais ✅)
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  ❌ Breaking échoué : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChWpqstP3fdEzYkezshfe'}
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : "Déterminés à perturber l'événement": la première co
+  🚨 Sujet chaud (breaking, 1 médias) : France - Afrique du Sud : A-t-on vraiment envie de
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 68.5/100 = gravité 7/10 → 32 + frais 1.9h +8 + thème porteur +10 + exploit français +4 + primeur +5 + portée internationale +10
+  🕒 Âge de l'article : 1.9h (frais ✅)
+  ❌ Publication sujet chaud échouée : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChWpr7r22XUyNVECuPSe6'}
+  🚨 Sujet chaud (breaking, 1 médias) : Après le faux départ de Jensen Huang de Nvidia, la
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 53.5/100 = gravité 7/10 → 32 + frais 3.5h +4 + portée mondiale +18
+  🕒 Âge de l'article : 3.5h (frais ✅)
+  ❌ Publication sujet chaud échouée : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChWprMmBGFQjyQ4kapyVf'}
+  ⚽ API football-data : 35 match(s) sur 48h, dont France : 0
+  → 23 articles à analyser...
+  ♻️ 7/10 [ai] (déjà analysé, cache) : Après le faux départ de Jensen Huang de Nvidia, la
+  ♻️ 7/10 [world] (déjà analysé, cache) : Banquet du Canon français à Biarritz : des heurts 
+  ♻️ 7/10 [sports] (déjà analysé, cache) : France - Afrique du Sud : A-t-on vraiment envie de
+  ♻️ 8/10 [ai] (déjà analysé, cache) : États-Unis : le patron de Nvidia Jensen Huang audi
+  ♻️ 7/10 [tech] (déjà analysé, cache) : Pourquoi le Galaxy S25 Ultra risque de disparaître
+  ♻️ 6/10 [tech] (déjà analysé, cache) : « Dans un supermarché, on n’accepterait jamais de 
+  ♻️ 6/10 [science] (déjà analysé, cache) : Avec le recul de la vaccination, des maladies oubl
+  ♻️ 9/10 [world] (déjà analysé, cache) : Mike Love, cofondateur du groupe mythique The Beac
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Justin Sun calls for Trump family-linked WLFI toke
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : ASEAN+3 agrees on initiative to explore crypto pay
+  ♻️ 8/10 [crypto] (déjà analysé, cache) : WLFI plunges to record low as Trump-backed project
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Bank of Japan Explores Bringing Stablecoins and To
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Venezuela’s sanctions are stablecoins’ proof of co
+  ♻️ 8/10 [ai] (déjà analysé, cache) : Introducing Gemini 4 Neon
+  ♻️ 8/10 [space] (déjà analysé, cache) : Iran reportedly used Starlink in military operatio
+  ♻️ 7/10 [ai] (déjà analysé, cache) : OpenAI’s new countersuit accuses Apple of ‘unlawfu
+  ♻️ 7/10 [business] (déjà analysé, cache) : Intel faced a choice: Give Trump 10% or face the c
+  🧠 Batch analyse de 6 articles...
+  ❌ Batch analyse: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChWprdKK2zXMptLBsGHBb'}
+  🏁 Classement final (score · médias · âge) :
+     10/10 · 2 média(s) · 0.3h — États-Unis : le patron de Nvidia Jensen Huan
+     10/10 · 1 média(s) · 1.9h — France - Afrique du Sud : A-t-on vraiment en
+     10/10 · 1 média(s) · 1.0h — Mike Love, cofondateur du groupe mythique Th
+     10/10 · 2 média(s) · 10.9h — WLFI plunges to record low as Trump-backed p
+     9/10 · 2 média(s) · 3.5h — Après le faux départ de Jensen Huang de Nvid
+  ⚠️ Histoire échouée : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChWprubbZbGEa2ify4BMe'}
+  → 1 sélectionné(s) [ai]
+  ❌ Envoi 'États-Unis : le patron de Nvidia Jensen ': Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChWps9gB8yyv19FdcAtr4'}
+
+  ── Bilan du cycle (216 s) ──
+     écartés : 1 hommage refusé · 1 sujet banal
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         3. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         4. clé 1 × gemini-3.6-flash             🚫 quota
+         5. clé 1 × gemini-3-flash               ⛔ inexistant
+         6. clé 2 × gemini-3.5-flash-lite        🚫 quota
+         7. clé 2 × gemini-3.1-flash-lite        🚫 quota
+         8. clé 2 × gemini-2.5-flash-lite        ⛔ inexistant
+         9. clé 2 × gemini-3.6-flash             🚫 quota
+        10. clé 2 × gemini-3-flash               ⛔ inexistant
+        11. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        12. clé 3 × gemini-3.1-flash-lite        🚫 quota
+        13. clé 3 × gemini-2.5-flash-lite        ⛔ inexistant
+        14. clé 3 × gemini-3.6-flash             🚫 quota
+        15. clé 3 × gemini-3-flash               ⛔ inexistant
+        16. clé 4 × gemini-3.5-flash-lite        🚫 quota
+        17. clé 4 × gemini-3.1-flash-lite        🚫 quota
+        18. clé 4 × gemini-2.5-flash-lite        ⛔ inexistant
+        19. clé 4 × gemini-3.6-flash             ⚠️ Expecting property nam
+        20. clé 4 × gemini-3-flash               ⛔ inexistant
+        21. clé 5 × gemini-3.5-flash-lite        ✅
+        22. clé 1 × gemini-embedding-001         🚫 quota
+        23. clé 2 × gemini-embedding-001         🚫 quota
+        24. clé 3 × gemini-embedding-001         🚫 quota
+        25. clé 4 × gemini-embedding-001         🚫 quota
+        26. clé 5 × gemini-embedding-001         🚫 quota
+        27. clé 4 × gemini-3.6-flash             🚫 quota
+        28. clé 5 × gemini-3.5-flash-lite        🚫 quota
+        29. clé 5 × gemini-3.1-flash-lite        🚫 quota
+        30. clé 5 × gemini-3.6-flash             🚫 quota
+     jamais essayé ce cycle : clé 5 × gemini-3-flash · clé 5 × gemini-2.5-flash-lite
+     clés Gemini : 5/5 disponible(s)
+     texte : 0/15 couple(s) clé+modèle disponible(s)
+     vecteurs : 0/5 couple(s) clé+modèle disponible(s)
+     vecteurs restants : gemini 001 795
+     modèles écartés (inexistants) : gemini-2.5-flash-lite, gemini-3-flash
+     jetons Gemini : 833 entrée · 30 sortie
+     ⚠️ 19 appel(s) payés chez Claude (le gratuit n'a pas suffi)
