@@ -1,0 +1,137 @@
+
+[00:05] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : EspaÃ±a, Corinthians, Arsenal, #Elecciones29N, PSOE
+  🔎 « Corinthians » : 1 article(s) frais, le plus récent il y a 3.1 h (Paris Sportifs LeFigaro)
+  📋 Modèles de vecteurs du compte : gemini-embedding-001
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  ⏭️  « Corinthians » écarté : Il s'agit d'un simple pronostic sportif.
+  🔎 « Arsenal » : 1 article(s) frais, le plus récent il y a 4.5 h (L'Équipe)
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  ✅ « Arsenal » retenu : Match nul important en Premier League (6/10) (+1 au score)
+  🔎 « PSOE » : 1 article(s) frais, le plus récent il y a 4.0 h (Touteleurope.eu)
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  ⏭️  « PSOE » écarté : Article obsolète concernant des élections passées.
+  🔎 « Ravens » : 1 article(s) frais, le plus récent il y a 5.1 h (DAZN)
+  ⏭️  « Ravens » écarté : Il s'agit simplement de la diffusion d'un match.
+  📈 2 sujet(s) en tendance trouvé(s) dans l'actualité du jour : #Spain, #Arsenal
+  📖 2/2 articles lus en 0.2s (16 déjà en cache)
+  📄 2/18 article(s) sans corps lisible → recoupement sur titre et résumé seuls : CNBC · Blockworks
+  🧠 18 vecteurs calculés en 1 appel(s)
+  🧠 Même événement (jugé) : « France-Afrique du Sud : pourquoi Rassi… »
+  🧠 Même événement (jugé) : « Trump hails Spanish PM Sanchez’s elect… »
+  🧠 Même événement (jugé) : « Spain's Sanchez concedes defeat in ele… »
+  🧩 18 articles → 12 événement(s), dont 2 suivi(s) par 3 médias ou plus
+  🚨 Sujet chaud (breaking, 4 médias) : Donald Trump : "Il a perdu ? C'est une super nouve
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 3 → couple suivant
+  🧠 2 article(s) sur un autre sujet, écartés du dossier : CNBC, The Verge
+  🧮 Score 79.5/100 = gravité 7/10 → 32 + 4 médias +7 + frais 0.8h +13 + thème porteur +10 + portée mondiale +18
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 4 → couple suivant
+  🧩 7 affirmation(s) : 4 partagée(s) · 0 divergente(s) · 3 exclusive(s)
+      [2m] Donald Trump a publiquement exprimé sa satisfaction concernant la défaite élec
+      [2m] Le Parti populaire (PP) est arrivé en tête des élections législatives anticipé
+      [2m] La formation d'un gouvernement espagnol pourrait nécessiter une alliance entre
+      [2m] Donald Trump et Pedro Sánchez ont entretenu des relations conflictuelles par l
+      [1m] ⚡exclusif L'économie espagnole a connu une croissance de 2,7 % sur un an au troisième tr
+      [1m] ⚡exclusif Le taux d'inflation en Espagne a atteint 4,9 % en octobre.
+      [1m] ⚡exclusif Le logement est considéré comme l'un des enjeux majeurs par 53 % des Espagnols
+  🌙 Sujet fort (score 80) mais nuit → il attendra le matin
+  🚨 Sujet chaud (breaking, 3 médias) : France - Afrique du Sud : Comment les Bleus et leu
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 57.0/100 = gravité 8/10 → 36 + 3 médias +7 + frais 2.5h +4 + portée internationale +10
+  🔍 1 chiffre(s) confirmé(s) par plusieurs médias
+  🧩 8 affirmation(s) : 4 partagée(s) · 0 divergente(s) · 4 exclusive(s)
+      [3m] La France a battu l'Afrique du Sud sur le score de 40-34 lors de la finale du 
+      [2m] L'essai décisif de la victoire a été marqué par Théo Attissogbe en fin de matc
+      [3m] Le match s'est déroulé au stade de Twickenham, à Londres.
+      [2m] Le sélectionneur sud-africain Rassie Erasmus a suivi le match depuis son hôtel
+      [1m] ⚡exclusif La France remporte la première édition du Championnat des Nations.
+      [1m] ⚡exclusif L'hémisphère Nord a remporté le classement global opposant les deux hémisphère
+      [1m] ⚡exclusif Le match a été marqué par de nombreuses interventions de l'arbitre Karl Dickso
+      [1m] ⚡exclusif Le joueur français Bielle-Biarrey a été blessé durant la rencontre.
+  🌙 Sujet fort (score 57) mais nuit → il attendra le matin
+  ⚪ Écarté (2, aucun signal d'actualité majeure) : Grâce à un « essai de survivants », le XV de France 
+  🚨 Sujet chaud (breaking, 1 médias) : ‘Patently false’: SpaceX denies claims that Iran u
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 72.5/100 = gravité 7/10 → 32 + frais 1.9h +8 + thème porteur +10 + primeur +5 + portée mondiale +18
+  🌙 Sujet fort (score 72) mais nuit → il attendra le matin
+  🕒 Sujet chaud mais article ancien (6h) → pas de breaking sur du réchauffé → suivant
+  🕒 Sujet chaud mais article ancien (16h) → pas de breaking sur du réchauffé → suivant
+  🚨 Sujet chaud (breaking, 4 médias) : Spain's Sanchez concedes defeat in election that c
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 75.0/100 = gravité 6/10 → 27 + 4 médias +7 + frais 0.8h +13 + thème porteur +10 + portée mondiale +18
+  🧩 6 affirmation(s) : 4 partagée(s) · 0 divergente(s) · 2 exclusive(s)
+      [3m] Le Premier ministre espagnol Pedro Sánchez a perdu les élections législatives 
+      [2m] Donald Trump a publiquement salué la défaite de Pedro Sánchez en la qualifiant
+      [2m] Le Parti populaire (PP) est arrivé en tête et pourrait former un gouvernement 
+      [2m] Pedro Sánchez et Donald Trump ont entretenu des relations conflictuelles par l
+      [1m] ⚡exclusif L'inflation et la crise du logement ont été des thèmes centraux de la campagne
+      [1m] ⚡exclusif Un gouvernement dirigé par le PP pourrait modifier la politique étrangère de l
+  🌙 Sujet fort (score 75) mais nuit → il attendra le matin
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : Longtemps mené au score, Arsenal arrache le nul face
+  ⚽ API football-data : 35 match(s) sur 48h, dont France : 0
+  🌙 Nuit : actualités normales suspendues (seules les alertes vitales passent)
+  → 18 articles à analyser...
+  ⏱️ gemini-3.1-flash-lite : 15 requêtes/min atteintes → pause 33 s
+  → 1 sélectionné(s) [gta6]
+  ❌ Post X échoué : 402 Payment Required
+credits depleted
+  📵 Meta ignoré (réservé aux rendez-vous : decryptage, recap, saviez)
+  📵 Meta ignoré (réservé aux rendez-vous : decryptage, recap, saviez)
+  ⚠️ Aucune plateforme n'a publié — sujet NON consommé, réessai au prochain run : Et si GTA 6 était aussi un formidable outil de création
+
+  ── Bilan du cycle (102 s) ──
+     écartés : 2 sujet banal
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         3. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         4. clé 1 × gemini-3.6-flash             🚫 quota
+         5. clé 1 × gemini-3-flash               ⛔ inexistant
+         6. clé 2 × gemini-3.5-flash-lite        🚫 quota
+         7. clé 2 × gemini-3.1-flash-lite        ✅
+         8. clé 2 × gemini-3.1-flash-lite        🚫 quota
+         9. clé 2 × gemini-3.6-flash             🚫 quota
+        10. clé 3 × gemini-3.5-flash-lite        ✅
+        11. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        12. clé 3 × gemini-3.1-flash-lite        ✅
+        13. clé 3 × gemini-3.1-flash-lite        ✅
+        14. clé 1 × gemini-embedding-001         🚫 quota
+        15. clé 2 × gemini-embedding-001         🚫 quota
+        16. clé 3 × gemini-embedding-001         🚫 quota
+        17. clé 4 × gemini-embedding-001         🚫 quota
+        18. clé 5 × gemini-embedding-001         ✅
+        19. clé 3 × gemini-3.1-flash-lite        ✅
+        20. clé 3 × gemini-3.1-flash-lite        ✅
+        21. clé 3 × gemini-3.1-flash-lite        ✅
+        22. clé 3 × gemini-3.1-flash-lite        ✅
+        23. clé 3 × gemini-3.1-flash-lite        ✅
+        24. clé 3 × gemini-3.1-flash-lite        🚫 quota
+        25. clé 3 × gemini-3.6-flash             🚫 quota
+        26. clé 4 × gemini-3.5-flash-lite        ✅
+        27. clé 4 × gemini-3.5-flash-lite        🚫 quota
+        28. clé 4 × gemini-3.1-flash-lite        ✅
+        29. clé 4 × gemini-3.1-flash-lite        ✅
+        30. clé 4 × gemini-3.1-flash-lite        ✅
+        31. clé 4 × gemini-3.1-flash-lite        ✅
+        32. clé 4 × gemini-3.1-flash-lite        ✅
+     jamais essayé ce cycle : clé 2 × gemini-2.5-flash-lite · clé 2 × gemini-3-flash · clé 3 × gemini-2.5-flash-lite · clé 3 × gemini-3-flash · clé 4 × gemini-2.5-flash-lite · clé 4 × gemini-3-flash · clé 4 × gemini-3.6-flash · clé 5 × gemini-3.5-flash-lite (+4)
+     clés Gemini : 5/5 disponible(s)
+     texte : 5/15 couple(s) clé+modèle disponible(s)
+        prochain : clé 4 × gemini-3.1-flash-lite
+     vecteurs : 1/5 couple(s) clé+modèle disponible(s)
+        prochain : clé 5 × gemini-embedding-001
+     vecteurs restants : gemini 001 0
+     modèles écartés (inexistants) : gemini-2.5-flash-lite, gemini-3-flash
+     jetons Gemini : 8,621 entrée · 2,127 sortie
+     ✅ aucun appel payant
