@@ -1,0 +1,118 @@
+
+[00:35] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : EspaÃ±a, Corinthians, Pedro SÃ¡nchez, PSOE, #Elecciones29N
+  🔎 « Corinthians » : 1 article(s) frais, le plus récent il y a 3.6 h (Paris Sportifs LeFigaro)
+  📋 Modèles de vecteurs du compte : gemini-embedding-001
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 3 → couple suivant
+  ⏭️  « Corinthians » écarté : Match de football lointain et sans enjeu national
+  🔎 « PSOE » : 1 article(s) frais, le plus récent il y a 4.5 h (Touteleurope.eu)
+  ✅ « PSOE » retenu : Élections majeures chez notre voisin espagnol. (7/10) (+1 au score)
+  📈 3 sujet(s) en tendance trouvé(s) dans l'actualité du jour : #Espagne, #Spain, #PSOE
+  📖 23 articles, tous en cache
+  📄 2/23 article(s) sans corps lisible → recoupement sur titre et résumé seuls : CNBC · Blockworks
+  🧠 23 vecteurs calculés en 1 appel(s)
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 4 → couple suivant
+  🧠 Même événement (jugé) : « France-Afrique du Sud : pourquoi Rassi… »
+  🧠 Même événement (jugé) : « Donald Trump : "Il a perdu ? C'est une… »
+  🧠 Même événement (jugé) : « Trump hails Spanish PM Sanchez’s elect… »
+  🧩 23 articles → 15 événement(s), dont 2 suivi(s) par 3 médias ou plus
+  ⚪ Écarté (2, aucun signal d'actualité majeure) : Espagne: les mots de Pedro Sánchez après la victoire
+  🚨 Sujet chaud (breaking, 6 médias) : Musk's SpaceX denies Post report Iran used Starlin
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧠 3 article(s) sur un autre sujet, écartés du dossier : BFM People, CNBC, The Verge
+  🧮 Score 83.0/100 = gravité 8/10 → 36 + 6 médias +11 + frais 1.3h +8 + thème porteur +10 + portée mondiale +18
+  🧩 6 affirmation(s) : 4 partagée(s) · 0 divergente(s) · 2 exclusive(s)
+      [4m] Donald Trump a publiquement salué la défaite électorale du Premier ministre es
+      [2m] Le Parti populaire (PP) de centre-droit est arrivé en tête des élections légis
+      [2m] La formation d'un gouvernement pourrait nécessiter une alliance entre le Parti
+      [2m] Pedro Sánchez et Donald Trump ont entretenu des relations conflictuelles par l
+      [1m] ⚡exclusif La campagne électorale espagnole a été principalement marquée par des préoccup
+      [1m] ⚡exclusif L'économie espagnole a enregistré une croissance de 2,7 % au troisième trimest
+  🌙 Sujet fort (score 83) mais nuit → il attendra le matin
+  🕒 Sujet chaud mais article ancien (6h) → pas de breaking sur du réchauffé → suivant
+  ⚪ Écarté (2, aucun signal d'actualité majeure) : Grâce à un « essai de survivants », le XV de France 
+  🚨 Sujet chaud (breaking, 6 médias) : Spain's Sanchez concedes defeat in election that c
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 74.0/100 = gravité 6/10 → 27 + 6 médias +11 + frais 1.3h +8 + thème porteur +10 + portée mondiale +18
+  🧩 6 affirmation(s) : 4 partagée(s) · 0 divergente(s) · 2 exclusive(s)
+      [3m] Le Premier ministre espagnol Pedro Sánchez a perdu les élections législatives 
+      [2m] Donald Trump a publiquement salué la défaite de Pedro Sánchez en la qualifiant
+      [2m] Le Parti populaire (PP) est arrivé en tête des élections et pourrait gouverner
+      [1m] ⚡exclusif La victoire de la droite pourrait modifier la politique étrangère de l'Espagne
+      [1m] ⚡exclusif La campagne électorale espagnole a été principalement marquée par des préoccup
+      [2m] Donald Trump et Pedro Sánchez ont entretenu des relations conflictuelles par l
+  🌙 Sujet fort (score 74) mais nuit → il attendra le matin
+  🚨 Sujet chaud (breaking, ? médias) : Élections en Espagne : Pedro Sánchez et le PSOE de
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  📈 Sujet en tendance : score 4 → 5 (+1)
+  → Sujet chaud pas assez fort (score 5) → suivant
+  ⚽ API football-data : 35 match(s) sur 48h, dont France : 0
+  🌙 Nuit : actualités normales suspendues (seules les alertes vitales passent)
+  → 23 articles à analyser...
+  → 1 sélectionné(s) [gta6]
+  ❌ Post X échoué : 402 Payment Required
+credits depleted
+  📵 Meta ignoré (réservé aux rendez-vous : decryptage, recap, saviez)
+  ⏸️ Instagram en pause (anti-blocage : min 90 min entre posts)
+  ⚠️ Aucune plateforme n'a publié — sujet NON consommé, réessai au prochain run : Et si GTA 6 était aussi un formidable outil de création
+
+  ── Bilan du cycle (60 s) ──
+     écartés : 2 sujet banal
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         3. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         4. clé 1 × gemini-3.6-flash             🚫 quota
+         5. clé 1 × gemini-3-flash               ⛔ inexistant
+         6. clé 2 × gemini-3.5-flash-lite        🚫 quota
+         7. clé 2 × gemini-3.1-flash-lite        🚫 quota
+         8. clé 2 × gemini-2.5-flash-lite        ⛔ inexistant
+         9. clé 2 × gemini-3.6-flash             🚫 quota
+        10. clé 2 × gemini-3-flash               ⛔ inexistant
+        11. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        12. clé 3 × gemini-3.1-flash-lite        🚫 quota
+        13. clé 3 × gemini-2.5-flash-lite        ⛔ inexistant
+        14. clé 3 × gemini-3.6-flash             🚫 quota
+        15. clé 3 × gemini-3-flash               ⛔ inexistant
+        16. clé 4 × gemini-3.5-flash-lite        ✅
+        17. clé 4 × gemini-3.5-flash-lite        ✅
+        18. clé 1 × gemini-embedding-001         🚫 quota
+        19. clé 2 × gemini-embedding-001         🚫 quota
+        20. clé 3 × gemini-embedding-001         🚫 quota
+        21. clé 4 × gemini-embedding-001         🚫 quota
+        22. clé 5 × gemini-embedding-001         ✅
+        23. clé 4 × gemini-3.5-flash-lite        🚫 quota
+        24. clé 4 × gemini-3.1-flash-lite        ✅
+        25. clé 4 × gemini-3.1-flash-lite        ✅
+        26. clé 4 × gemini-3.1-flash-lite        ✅
+        27. clé 4 × gemini-3.1-flash-lite        ✅
+        28. clé 4 × gemini-3.1-flash-lite        ✅
+        29. clé 4 × gemini-3.1-flash-lite        ✅
+        30. clé 4 × gemini-3.1-flash-lite        ✅
+        31. clé 4 × gemini-3.1-flash-lite        ✅
+        32. clé 4 × gemini-3.1-flash-lite        ✅
+        33. clé 4 × gemini-3.1-flash-lite        ✅
+        34. clé 4 × gemini-3.1-flash-lite        ✅
+     jamais essayé ce cycle : clé 4 × gemini-2.5-flash-lite · clé 4 × gemini-3-flash · clé 4 × gemini-3.6-flash · clé 5 × gemini-3.5-flash-lite · clé 5 × gemini-2.5-flash-lite · clé 5 × gemini-3.1-flash-lite · clé 5 × gemini-3-flash · clé 5 × gemini-3.6-flash
+     clés Gemini : 5/5 disponible(s)
+     texte : 5/15 couple(s) clé+modèle disponible(s)
+        prochain : clé 4 × gemini-3.1-flash-lite
+     vecteurs : 1/5 couple(s) clé+modèle disponible(s)
+        prochain : clé 5 × gemini-embedding-001
+     vecteurs restants : gemini 001 0
+     modèles écartés (inexistants) : gemini-2.5-flash-lite, gemini-3-flash
+     jetons Gemini : 7,278 entrée · 1,363 sortie
+     ✅ aucun appel payant
