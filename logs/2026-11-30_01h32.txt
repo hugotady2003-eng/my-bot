@@ -1,0 +1,129 @@
+
+[01:31] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : EspaÃ±a, Corinthians, Pedro SÃ¡nchez, Mac Jones, PSOE
+  🔎 « Corinthians » : 1 article(s) frais, le plus récent il y a 3.8 h (Goal.com)
+  📋 Modèles de vecteurs du compte : gemini-embedding-001
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 4 → couple suivant
+  ⏭️  « Corinthians » écarté : trop secondaire (2/10)
+  🌍 « PSOE » : aucune reprise en français, source internationale retenue
+  🔎 « PSOE » : 1 article(s) frais, le plus récent il y a 1.2 h (Hungarian Conservative)
+  ⏭️  « PSOE » écarté : Information obsolète concernant une élection passée.
+  🔎 « Sam Darnold » : 1 article(s) frais, le plus récent il y a 7.2 h (DAZN)
+  ⏭️  « Sam Darnold » écarté : trop secondaire (2/10)
+  📈 1 sujet(s) en tendance trouvé(s) dans l'actualité du jour : #Spain
+  📖 30 articles, tous en cache
+  📄 3/30 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Ouest-France · CNBC · Blockworks
+  🧠 30 vecteurs calculés en 1 appel(s)
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 4 → couple suivant
+  ⚠️ gemini-3.6-flash (clé 4) : 'parts' → couple suivant
+  ⚠️ gemini-3.6-flash (clé 4) : 'parts' → couple suivant
+  🧠 Même événement (jugé) : « EN DIRECT Législatives en Espagne : La… »
+  🚫 gemini-3.6-flash épuisé sur la clé 4 → couple suivant
+  🧩 30 articles → 16 événement(s), dont 2 suivi(s) par 3 médias ou plus
+  ⚪ Écarté (2, aucun signal d'actualité majeure) : Espagne: les mots de Pedro Sánchez après la victoire
+  🚨 Sujet chaud (breaking, 10 médias) : Musk's SpaceX denies Post report Iran used Starlin
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧠 10 article(s) sur un autre sujet, écartés du dossier : 20 Minutes, Al Jazeera, CNBC, Gamekult, Le Monde
+  🧮 Score 87.0/100 = gravité 8/10 → 36 + 10 médias +15 + frais 1.9h +8 + thème porteur +10 + portée mondiale +18
+  ⚠️ Affirmations non analysables ('list' object has no attribute 'get')
+  🌙 Sujet fort (score 87) mais nuit → il attendra le matin
+  🕒 Sujet chaud mais article ancien (7h) → pas de breaking sur du réchauffé → suivant
+  🚨 Sujet chaud (breaking, 10 médias) : Israel approves pilot entry of foreign force in Ga
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 91.5/100 = gravité 9/10 → 40 + 10 médias +15 + frais 1.9h +8 + thème porteur +10 + portée mondiale +18
+  🧩 4 affirmation(s) : 2 partagée(s) · 0 divergente(s) · 2 exclusive(s)
+      [2m] Des élections législatives anticipées ont lieu en Espagne, mettant aux prises 
+      [1m] ⚡exclusif Donald Trump s'est publiquement réjoui de la défaite électorale de Pedro Sánch
+      [2m] Le scrutin espagnol pourrait potentiellement amener l'extrême droite, représen
+      [1m] ⚡exclusif La campagne électorale en Espagne a été dominée par les préoccupations liées a
+  🌙 Sujet fort (score 92) mais nuit → il attendra le matin
+  ⚪ Écarté (2, aucun signal d'actualité majeure) : Grâce à un « essai de survivants », le XV de France 
+  🚨 Sujet chaud (breaking, 10 médias) : Spain's Sanchez concedes defeat in election that c
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 78.0/100 = gravité 6/10 → 27 + 10 médias +15 + frais 1.9h +8 + thème porteur +10 + portée mondiale +18
+  🧩 5 affirmation(s) : 2 partagée(s) · 0 divergente(s) · 3 exclusive(s)
+      [2m] La gauche et le Premier ministre socialiste Pedro Sánchez ont perdu les électi
+      [1m] ⚡exclusif Le président américain Donald Trump s'est publiquement réjoui de la défaite de
+      [2m] La droite conservatrice (Parti populaire) pourrait gouverner avec le soutien d
+      [1m] ⚡exclusif Ces élections pourraient amener l'extrême droite au gouvernement pour la premi
+      [1m] ⚡exclusif La campagne électorale a été dominée par les crises du logement et du coût de 
+  🌙 Sujet fort (score 78) mais nuit → il attendra le matin
+  ⚽ API football-data : 5 match(s) sur 48h, dont France : 0
+  🌙 Nuit : actualités normales suspendues (seules les alertes vitales passent)
+  → 30 articles à analyser...
+  → 1 sélectionné(s) [gta6]
+  ⏱️ gemini-3.5-flash-lite : 15 requêtes/min atteintes → pause 13 s
+  ❌ Post X échoué : 402 Payment Required
+credits depleted
+  📵 Meta ignoré (réservé aux rendez-vous : decryptage, recap, saviez)
+  ⏸️ Instagram en pause (anti-blocage : min 90 min entre posts)
+  ⚠️ Aucune plateforme n'a publié — sujet NON consommé, réessai au prochain run : Et si GTA 6 était aussi un formidable outil de création
+
+  ── Bilan du cycle (98 s) ──
+     écartés : 2 sujet banal
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         3. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         4. clé 1 × gemini-3.6-flash             🚫 quota
+         5. clé 1 × gemini-3-flash               ⛔ inexistant
+         6. clé 2 × gemini-3.5-flash-lite        🚫 quota
+         7. clé 2 × gemini-3.1-flash-lite        🚫 quota
+         8. clé 2 × gemini-2.5-flash-lite        ⛔ inexistant
+         9. clé 2 × gemini-3.6-flash             🚫 quota
+        10. clé 2 × gemini-3-flash               ⛔ inexistant
+        11. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        12. clé 3 × gemini-3.1-flash-lite        🚫 quota
+        13. clé 3 × gemini-2.5-flash-lite        ⛔ inexistant
+        14. clé 3 × gemini-3.6-flash             🚫 quota
+        15. clé 3 × gemini-3-flash               ⛔ inexistant
+        16. clé 4 × gemini-3.5-flash-lite        🚫 quota
+        17. clé 4 × gemini-3.1-flash-lite        ✅
+        18. clé 4 × gemini-3.1-flash-lite        ✅
+        19. clé 4 × gemini-3.1-flash-lite        ✅
+        20. clé 1 × gemini-embedding-001         🚫 quota
+        21. clé 2 × gemini-embedding-001         🚫 quota
+        22. clé 3 × gemini-embedding-001         🚫 quota
+        23. clé 4 × gemini-embedding-001         🚫 quota
+        24. clé 5 × gemini-embedding-001         ✅
+        25. clé 4 × gemini-3.1-flash-lite        ✅
+        26. clé 4 × gemini-3.1-flash-lite        🚫 quota
+        27. clé 4 × gemini-3.6-flash             ⚠️ 'parts'
+        28. clé 5 × gemini-3.5-flash-lite        ✅
+        29. clé 4 × gemini-3.6-flash             ⚠️ 'parts'
+        30. clé 5 × gemini-3.5-flash-lite        ✅
+        31. clé 4 × gemini-3.6-flash             🚫 quota
+        32. clé 5 × gemini-3.5-flash-lite        ✅
+        33. clé 5 × gemini-3.5-flash-lite        ✅
+        34. clé 5 × gemini-3.5-flash-lite        ✅
+        35. clé 5 × gemini-3.5-flash-lite        ✅
+        36. clé 5 × gemini-3.5-flash-lite        ✅
+        37. clé 5 × gemini-3.5-flash-lite        ✅
+        38. clé 5 × gemini-3.5-flash-lite        ✅
+        39. clé 5 × gemini-3.5-flash-lite        ✅
+        40. clé 5 × gemini-3.5-flash-lite        ✅
+     jamais essayé ce cycle : clé 4 × gemini-2.5-flash-lite · clé 4 × gemini-3-flash · clé 5 × gemini-3.6-flash · clé 5 × gemini-2.5-flash-lite · clé 5 × gemini-3-flash · clé 5 × gemini-3.1-flash-lite
+     clés Gemini : 5/5 disponible(s)
+     texte : 3/15 couple(s) clé+modèle disponible(s)
+        prochain : clé 5 × gemini-3.5-flash-lite
+     vecteurs : 1/5 couple(s) clé+modèle disponible(s)
+        prochain : clé 5 × gemini-embedding-001
+     vecteurs restants : gemini 001 800
+     modèles écartés (inexistants) : gemini-2.5-flash-lite, gemini-3-flash
+     jetons Gemini : 8,114 entrée · 1,458 sortie
+     ✅ aucun appel payant
