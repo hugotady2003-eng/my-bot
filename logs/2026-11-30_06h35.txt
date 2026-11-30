@@ -1,0 +1,104 @@
+
+[06:31] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : Raiders, Browns, Watson, Chivas, Mendoza
+  🔎 « Raiders » : 1 article(s) frais, le plus récent il y a 0.9 h (Touchdown Actu)
+  📋 Modèles de vecteurs du compte : gemini-embedding-001
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 4 → couple suivant
+  ⚠️ gemini-3.6-flash (clé 4) : Expecting property name enclosed in double quotes: line 1 co → couple suivant
+  ⏭️  « Raiders » écarté : trop secondaire (2/10)
+  🔎 « Browns » : 1 article(s) frais, le plus récent il y a 0.9 h (Touchdown Actu)
+  🚫 gemini-3.6-flash épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 5 → couple suivant
+  ⏭️  « Browns » écarté : trop secondaire (2/10)
+  🔎 « Watson » : 1 article(s) frais, le plus récent il y a 0.9 h (Touchdown Actu)
+  ⏭️  « Watson » écarté : trop secondaire (2/10)
+  🌍 « Chivas » : aucune reprise en français, source internationale retenue
+  🔎 « Chivas » : 1 article(s) frais, le plus récent il y a 1.5 h (懂球帝)
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 5 → couple suivant
+  ⚠️ gemini-3.6-flash (clé 5) : Expecting property name enclosed in double quotes: line 1 co → couple suivant
+  ⚠️ Jugement de « Chivas » impossible (Error code: 400 - {'type': 'error', 'error': {'typ) → écarté
+  ⏭️  « Chivas » écarté : jugement indisponible
+  🔎 « Mendoza » : 1 article(s) frais, le plus récent il y a 0.9 h (Touchdown Actu)
+  ⚠️ gemini-3.6-flash (clé 5) : Expecting property name enclosed in double quotes: line 1 co → couple suivant
+  ⚠️ Jugement de « Mendoza » impossible (Error code: 400 - {'type': 'error', 'error': {'typ) → écarté
+  ⏭️  « Mendoza » écarté : jugement indisponible
+  📈 1 sujet(s) en tendance trouvé(s) dans l'actualité du jour : #Spain
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  📖 3/6 articles lus en 1.5s (53 déjà en cache)
+  📄 7/59 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Ouest-France · CoinDesk · Libération · Blockworks
+  🛑 Aucun couple clé+modèle disponible pour les vecteurs (0 restant(s))
+  ⚠️ gemini-3.6-flash (clé 5) : 'parts' → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 5 → couple suivant
+  🧩 59 articles → 59 événement(s)
+  ⚪ Écarté (2, aucun signal d'actualité majeure) : En Espagne, la victoire des conservateurs aux législ
+  🕒 Sujet chaud mais article ancien (10h) → pas de breaking sur du réchauffé → suivant
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : Watch: Spain's far right celebrates as it eyes role 
+  ⚽ API football-data : 5 match(s) sur 48h, dont France : 0
+  🌙 Nuit : actualités normales suspendues (seules les alertes vitales passent)
+  → 59 articles à analyser...
+  ⚠️ GTA6: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChYZz8ooXW2tt5czX2TNa'}
+  → Rien à publier.
+
+  ── Bilan du cycle (248 s) ──
+     écartés : 2 sujet banal
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         3. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         4. clé 1 × gemini-3.6-flash             🚫 quota
+         5. clé 1 × gemini-3-flash               ⛔ inexistant
+         6. clé 2 × gemini-3.5-flash-lite        🚫 quota
+         7. clé 2 × gemini-3.1-flash-lite        🚫 quota
+         8. clé 2 × gemini-2.5-flash-lite        ⛔ inexistant
+         9. clé 2 × gemini-3.6-flash             🚫 quota
+        10. clé 2 × gemini-3-flash               ⛔ inexistant
+        11. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        12. clé 3 × gemini-3.1-flash-lite        🚫 quota
+        13. clé 3 × gemini-2.5-flash-lite        ⛔ inexistant
+        14. clé 3 × gemini-3.6-flash             🚫 quota
+        15. clé 3 × gemini-3-flash               ⛔ inexistant
+        16. clé 4 × gemini-3.5-flash-lite        🚫 quota
+        17. clé 4 × gemini-3.1-flash-lite        🚫 quota
+        18. clé 4 × gemini-2.5-flash-lite        ⛔ inexistant
+        19. clé 4 × gemini-3.6-flash             ⚠️ Expecting property nam
+        20. clé 4 × gemini-3-flash               ⛔ inexistant
+        21. clé 5 × gemini-3.5-flash-lite        ✅
+        22. clé 4 × gemini-3.6-flash             🚫 quota
+        23. clé 5 × gemini-3.5-flash-lite        🚫 quota
+        24. clé 5 × gemini-3.1-flash-lite        ✅
+        25. clé 5 × gemini-3.1-flash-lite        ✅
+        26. clé 5 × gemini-3.1-flash-lite        🚫 quota
+        27. clé 5 × gemini-3.6-flash             ⚠️ Expecting property nam
+        28. clé 5 × gemini-3.6-flash             ⚠️ Expecting property nam
+        29. clé 1 × gemini-embedding-001         🚫 quota
+        30. clé 2 × gemini-embedding-001         🚫 quota
+        31. clé 3 × gemini-embedding-001         🚫 quota
+        32. clé 4 × gemini-embedding-001         🚫 quota
+        33. clé 5 × gemini-embedding-001         🚫 quota
+        34. clé 5 × gemini-3.6-flash             ⚠️ 'parts'
+        35. clé 5 × gemini-3.6-flash             🚫 quota
+     jamais essayé ce cycle : clé 5 × gemini-2.5-flash-lite · clé 5 × gemini-3-flash
+     clés Gemini : 5/5 disponible(s)
+     texte : 0/15 couple(s) clé+modèle disponible(s)
+     vecteurs : 0/5 couple(s) clé+modèle disponible(s)
+     vecteurs restants : gemini 001 799
+     modèles écartés (inexistants) : gemini-2.5-flash-lite, gemini-3-flash
+     jetons Gemini : 2,609 entrée · 118 sortie
+     ⚠️ 12 appel(s) payés chez Claude (le gratuit n'a pas suffi)
