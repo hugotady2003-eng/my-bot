@@ -1,0 +1,191 @@
+
+[08:35] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : #æ¯ä¾å®æ°åæ¸åå¯¾, #è­°å¡å®æ°åæ¸åå¯¾, #å¹´è¶ãããã, #ææ¥½è£½è, #ãã±ãºã
+  🔎 « Browns » : 1 article(s) frais, le plus récent il y a 3.0 h (Touchdown Actu)
+  📋 Modèles de vecteurs du compte : gemini-embedding-001
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 5 → couple suivant
+  ⏭️  « Browns » écarté : trop secondaire (2/10)
+  🌍 « Watson » : aucune reprise en français, source internationale retenue
+  🔎 « Watson » : 1 article(s) frais, le plus récent il y a 0.8 h (Cleveland Browns)
+  ⏭️  « Watson » écarté : trop secondaire (2/10)
+  🌍 « Raiders » : aucune reprise en français, source internationale retenue
+  🔎 « Raiders » : 1 article(s) frais, le plus récent il y a 3.0 h (Cleveland Browns)
+  ⏭️  « Raiders » écarté : trop secondaire (2/10)
+  ⚠️ Embedding indisponible (quota texte épuisé) → comparaison par mots-clés
+  💰 2 sujets chauds analysés en UN seul appel (au lieu de 2)
+  🕐 8h (Paris) — rythme journée (39-81 min · 0 publié(s), 16 restant(s) sur 16.0 h) : 39-81 min
+  📖 7/7 articles lus en 1.1s (52 déjà en cache)
+  📄 12/60 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Libération · Ouest-France · Jeuxvideo.com · CoinDesk · Sciences et Avenir · Blockworks
+  🛑 Aucun couple clé+modèle disponible pour les vecteurs (0 restant(s))
+  🧠 Même événement (jugé) : « Législatives en Espagne : la victoire … »
+  🧠 Même événement (jugé) : « Défaite de Pedro Sánchez en Espagne: c… »
+  🧩 60 articles → 58 événement(s), dont 1 suivi(s) par 3 médias ou plus
+  ⚪ Écarté (2, aucun signal d'actualité majeure) : Législatives en Espagne : la victoire de la droite m
+  🚨 Sujet chaud (breaking, 1 médias) : Procès en appel du financement libyen : quelles pe
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 70.0/100 = gravité 8/10 → 36 + frais 0.1h +16 + thème porteur +10 + primeur absolue +8
+  🕒 Âge de l'article : 0.1h (frais ✅)
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✂️ Tweet resserré localement (187 → 130 car.)
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ miniature RSS trop petite, écartée
+  👤 Photo de Nicolas Sarkozy (Wikipedia)
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : Christiane Taubira : « Les médias qui laissent éruct
+  🚨 Sujet chaud (breaking, 1 médias) : Trump family-backed World Liberty had a $105 milli
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 78.0/100 = gravité 8/10 → 36 + frais 0.2h +16 + primeur absolue +8 + portée mondiale +18
+  🕒 Âge de l'article : 0.2h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : tension:1
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : Présidentielle 2027: Gérard Larcher réunit ce lundi 
+  🕒 Sujet chaud mais article ancien (10h) → pas de breaking sur du réchauffé → suivant
+  🚨 Sujet chaud (breaking, 1 médias) : Corée du Nord : invité par le président Xi Jinping
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 83.5/100 = gravité 7/10 → 32 + frais 0.2h +16 + thème porteur +10 + primeur absolue +8 + portée mondiale +18
+  🕒 Âge de l'article : 0.2h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  ⚽ API football-data : 5 match(s) sur 48h, dont France : 0
+  → 60 articles à analyser...
+  ♻️ 8/10 [sports] (déjà analysé, cache) : France - Afrique du Sud : Comment les Bleus et leu
+  ♻️ 8/10 [world] (déjà analysé, cache) : Procès en appel du financement libyen : quelles pe
+  ♻️ 7/10 [world] (déjà analysé, cache) : Corée du Nord : invité par le président Xi Jinping
+  ♻️ 6/10 [world] (déjà analysé, cache) : Élections législatives en Espagne : un "résultat h
+  ♻️ 9/10 [world] (déjà analysé, cache) : Mike Love, cofondateur du groupe mythique The Beac
+  ♻️ 7/10 [gta6] (déjà analysé, cache) : Manni L. Perez, ou Lucia dans GTA 6, travaille ave
+  ♻️ 7/10 [ai] (déjà analysé, cache) : Three questions facing Nvidia's Jensen Huang as he
+  ♻️ 9/10 [world] (déjà analysé, cache) : Third tanker hits naval mine in Strait of Hormuz, 
+  ♻️ 8/10 [crypto] (déjà analysé, cache) : Trump family-backed World Liberty had a $105 milli
+  ♻️ 7/10 [world] (déjà analysé, cache) : North Korea's Kim Jong Un to visit China 'soon' at
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Ripple's lending system wins enough votes to bring
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Bitcoin climbs back above $60,000 as AI rebound li
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Buda says hacker accessed 190K customers’ data by 
+  ♻️ 9/10 [business] (déjà analysé, cache) : SpaceX, Tesla merger could come as early as year-e
+  ♻️ 8/10 [crypto] (déjà analysé, cache) : Bitcoin ETFs Shatter Monthly Outflow Record With $
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Venezuela’s sanctions are stablecoins’ proof of co
+  ♻️ 8/10 [ai] (déjà analysé, cache) : Introducing Gemini 4 Neon
+  ♻️ 7/10 [tech] (déjà analysé, cache) : Jensen Huang scheduled to testify before Congress 
+  🎯 Pré-classement : 22 articles écartés, les 20 plus prometteurs partent en analyse
+  🧠 Batch analyse de 20 articles...
+  🌍 8/10 sans portée internationale : Élections législatives en Espagne : victoire de la
+  📉 5/10: France - Afrique du Sud. « Ni nous, ni les arbitres n’a
+  📉 2/10: Sur PS1 en 1996, Crash Bandicoot fut une véritable claq
+  📉 5/10: Présidentielle 2027: Gérard Larcher réunit ce lundi soi
+  📉 4/10: Crédit Agricole : l'impossible négociation salariale
+  📉 5/10: Trouver un logement en France n’a jamais été aussi diff
+  🌍 7/10 sans portée internationale : Rockstar Games a dévoilé l’une des raisons pour le
+  ✅ 7/10 [world] mondiale: Traite d’êtres humains : les trafiquants ciblent
+  📉 2/10: Tulsa King saison 4 : fin de l’épisode 7 expliquée
+  ✅ 6/10 [space] mondiale: La NASA veut du nucléaire sur la Lune
+  📉 3/10: Philips Hue prépare trois nouveautés très attendues pou
+  📉 2/10: Ici tout commence en avance : résumé de l’épisode du ma
+  🌍 6/10 sans portée internationale : GTA 6 : les autres voitures essaient-elles de vous
+  ✅ 7/10 [tech] large: ZD Tech : Alerte au shimming en station-service,
+  📉 5/10: GTA 6 : le duo français Justice au sommet des écoutes
+  🌍 7/10 sans portée internationale : Alzheimer : un médicament intranasal à base d’ARN 
+  📉 4/10: Nvidia durcit ses règles d’attribution de GPU aux néocl
+  📉 3/10: Une nouvelle adaptation animée d'Umineko no Naku Koro n
+  📉 4/10: Finie la corvée des réglages : l’IA de Samsung va créer
+  🌍 7/10 sans portée internationale : Chancellor to advise households to fix energy pric
+  🏁 Classement final (score · médias · âge) :
+     9/10 · 1 média(s) · 0.1h — Procès en appel du financement libyen : quel
+     9/10 · 1 média(s) · 0.2h — Trump family-backed World Liberty had a $105
+     8/10 · 1 média(s) · 0.2h — Corée du Nord : invité par le président Xi J
+     8/10 · 1 média(s) · 0.3h — Traite d’êtres humains : les trafiquants cib
+     8/10 · 1 média(s) · -0.5h — ZD Tech : Alerte au shimming en station-serv
+  ✂️ Éphéméride resserré (199 → 182 car.)
+  ⚠️ Histoire échouée : 'histoire'
+  → 1 sélectionné(s) [world]
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✂️ Tweet resserré localement (187 → 130 car.)
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ miniature RSS trop petite, écartée
+  👤 Photo de Nicolas Sarkozy (Wikipedia)
+  🕒 Âge de l'article à la publication : 0.2h (frais ✅)
+  ❌ Post X échoué : 402 Payment Required
+credits depleted
+  📵 Meta ignoré (réservé aux rendez-vous : decryptage, recap, saviez)
+  📵 Meta ignoré (réservé aux rendez-vous : decryptage, recap, saviez)
+  ⚠️ Aucune plateforme n'a publié — sujet NON consommé, réessai au prochain run : Procès en appel du financement libyen : quelles peines 
+
+  ── Bilan du cycle (211 s) ──
+     écartés : 5 sans portée internationale · 3 sujet banal
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         3. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         4. clé 1 × gemini-3.6-flash             🚫 quota
+         5. clé 1 × gemini-3-flash               ⛔ inexistant
+         6. clé 2 × gemini-3.5-flash-lite        🚫 quota
+         7. clé 2 × gemini-3.1-flash-lite        🚫 quota
+         8. clé 2 × gemini-2.5-flash-lite        ⛔ inexistant
+         9. clé 2 × gemini-3.6-flash             🚫 quota
+        10. clé 2 × gemini-3-flash               ⛔ inexistant
+        11. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        12. clé 3 × gemini-3.1-flash-lite        🚫 quota
+        13. clé 3 × gemini-2.5-flash-lite        ⛔ inexistant
+        14. clé 3 × gemini-3.6-flash             🚫 quota
+        15. clé 3 × gemini-3-flash               ⛔ inexistant
+        16. clé 4 × gemini-3.5-flash-lite        🚫 quota
+        17. clé 4 × gemini-3.1-flash-lite        🚫 quota
+        18. clé 4 × gemini-2.5-flash-lite        ⛔ inexistant
+        19. clé 4 × gemini-3.6-flash             🚫 quota
+        20. clé 4 × gemini-3-flash               ⛔ inexistant
+        21. clé 5 × gemini-3.5-flash-lite        🚫 quota
+        22. clé 5 × gemini-3.1-flash-lite        ✅
+        23. clé 5 × gemini-3.1-flash-lite        ✅
+        24. clé 5 × gemini-3.1-flash-lite        ✅
+        25. clé 5 × gemini-3.1-flash-lite        ✅
+        26. clé 2 × gemini-embedding-001         🚫 quota
+        27. clé 3 × gemini-embedding-001         🚫 quota
+        28. clé 4 × gemini-embedding-001         🚫 quota
+        29. clé 5 × gemini-embedding-001         🚫 quota
+        30. clé 5 × gemini-3.1-flash-lite        ✅
+        31. clé 5 × gemini-3.1-flash-lite        ✅
+        32. clé 5 × gemini-3.1-flash-lite        ✅
+        33. clé 5 × gemini-3.1-flash-lite        ✅
+        34. clé 5 × gemini-3.1-flash-lite        ✅
+        35. clé 5 × gemini-3.1-flash-lite        ✅
+        36. clé 5 × gemini-3.1-flash-lite        ✅
+        37. clé 5 × gemini-3.1-flash-lite        ✅
+        38. clé 5 × gemini-3.1-flash-lite        ✅
+        39. clé 5 × gemini-3.1-flash-lite        ✅
+        40. clé 5 × gemini-3.1-flash-lite        ✅
+        … et 6 autres
+     jamais essayé ce cycle : clé 1 × gemini-embedding-001 · clé 5 × gemini-3-flash · clé 5 × gemini-3.6-flash · clé 5 × gemini-2.5-flash-lite
+     clés Gemini : 5/5 disponible(s)
+     texte : 2/15 couple(s) clé+modèle disponible(s)
+        prochain : clé 5 × gemini-3.1-flash-lite
+     vecteurs : 0/5 couple(s) clé+modèle disponible(s)
+     vecteurs restants : gemini 001 791
+     modèles écartés (inexistants) : gemini-2.5-flash-lite, gemini-3-flash
+     jetons Gemini : 61,333 entrée · 2,321 sortie
+     ✅ aucun appel payant
