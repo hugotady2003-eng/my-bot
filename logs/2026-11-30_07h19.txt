@@ -1,0 +1,165 @@
+
+[07:15] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : Browns, #æ¯ä¾å®æ°åæ¸åå¯¾, Raiders, Watson, Chivas
+  🔎 « Browns » : 1 article(s) frais, le plus récent il y a 1.6 h (Touchdown Actu)
+  📋 Modèles de vecteurs du compte : gemini-embedding-001
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  ⏭️  « Browns » écarté : trop secondaire (2/10)
+  🔎 « Raiders » : 1 article(s) frais, le plus récent il y a 1.6 h (Touchdown Actu)
+  ⏭️  « Raiders » écarté : trop secondaire (2/10)
+  🔎 « Watson » : 1 article(s) frais, le plus récent il y a 1.6 h (Touchdown Actu)
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 5 → couple suivant
+  ⏭️  « Watson » écarté : trop secondaire (2/10)
+  🔎 « Mendoza » : 1 article(s) frais, le plus récent il y a 1.6 h (Touchdown Actu)
+  ⏭️  « Mendoza » écarté : trop secondaire (2/10)
+  📈 1 sujet(s) en tendance trouvé(s) dans l'actualité du jour : #Spain
+  ⚠️ Embedding indisponible (quota texte épuisé) → comparaison par mots-clés
+  🕐 7h (Paris) — rythme journée (41-86 min · 0 publié(s), 16 restant(s) sur 17.0 h) : 41-86 min
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  📖 2/4 articles lus en 0.7s (67 déjà en cache)
+  📄 8/71 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Libération · Ouest-France · CoinDesk · Jeuxvideo.com · Blockworks
+  🛑 Aucun couple clé+modèle disponible pour les vecteurs (0 restant(s))
+  🧠 Même événement (jugé) : « Mouvement lycéen : les parents d’élève… »
+  🧠 Même événement (jugé) : « Législatives en Espagne : la remontada… »
+  🧩 71 articles → 69 événement(s)
+  ⏱️ gemini-3.1-flash-lite : 15 requêtes/min atteintes → pause 24 s
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : Législatives en Espagne : la remontada ratée de Pedr
+  🕒 Sujet chaud mais article ancien (11h) → pas de breaking sur du réchauffé → suivant
+  ⚪ Écarté (2, aucun signal d'actualité majeure) : Elections en Espagne : la victoire des conservateurs
+  🚨 Sujet chaud (breaking, 1 médias) : Espagne : « Une bonne chose », « la liberté a gagn
+  🧮 Score 96.0/100 = gravité 8/10 → 36 + frais 0.5h +16 + imprévu 8/10 +18 + primeur absolue +8 + portée mondiale +18
+  🕒 Âge de l'article : 0.5h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✂️ Tweet resserré localement (161 → 110 car.)
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : Yemen president to continue military operations ‘unt
+  ⚪ Écarté (2, aucun signal d'actualité majeure) : Le XV de France remporte le Championnat des nations 
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : Spain's far right eyeing role in power for first tim
+  ⚽ API football-data : 5 match(s) sur 48h, dont France : 0
+  → 71 articles à analyser...
+  ♻️ 8/10 [world] (déjà analysé, cache) : Espagne : « Une bonne chose », « la liberté a gagn
+  ♻️ 6/10 [world] (déjà analysé, cache) : Israël : pas de progrès et de « profondes divergen
+  ♻️ 6/10 [tech] (déjà analysé, cache) : Fausse carte d’identité « par IA » : comment un iP
+  ♻️ 9/10 [world] (déjà analysé, cache) : Mike Love, cofondateur du groupe mythique The Beac
+  ♻️ 7/10 [gta6] (déjà analysé, cache) : Et si GTA 6 était aussi un formidable outil de cré
+  ♻️ 7/10 [gta6] (déjà analysé, cache) : Manni L. Perez, ou Lucia dans GTA 6, travaille ave
+  ♻️ 8/10 [crypto] (déjà analysé, cache) : Bitcoin ETFs Shatter Monthly Outflow Record With $
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Venezuela’s sanctions are stablecoins’ proof of co
+  ♻️ 8/10 [ai] (déjà analysé, cache) : Introducing Gemini 4 Neon
+  ♻️ 7/10 [tech] (déjà analysé, cache) : Jensen Huang scheduled to testify before Congress 
+  🎯 Pré-classement : 41 articles écartés, les 20 plus prometteurs partent en analyse
+  🧠 Batch analyse de 20 articles...
+  🌍 8/10 sans portée internationale : Procès du financement libyen : Retour en prison ou
+  📉 4/10: Google ‘significantly expanding’ SMS verification to re
+  🌍 8/10 sans portée internationale : Elections en Espagne : la victoire des conservateu
+  📉 5/10: 'Big Modi fan': Trump praises Indian prime minister for
+  📉 2/10: The Best Cyber Monday MacBook Deals Take Up to $300 Off
+  🌍 6/10 sans portée internationale : Santé mentale des 6-18 ans en France : « Un enfant
+  ⏩ Doublon: Législatives en Espagne : la remontada ratée de Pedro S
+  ✅ 7/10 [crypto] large: Bitcoin climbs back above $60,000 as AI rebound 
+  🌍 7/10 sans portée internationale : Civilians reportedly killed in wave of covert UAE-
+  📉 4/10: India’s Astrobase raises $75M to build SpaceX-style reu
+  ⏩ Doublon: Trump, Meloni hail Sánchez defeat as Spain's conservati
+  ✅ 9/10 [business] mondiale: SpaceX, Tesla merger could come as early as year
+  📉 3/10: « On est dans une situation complexe » : les difficulté
+  📉 4/10: Tata Sons IPO hangs in balance as board holds crunch me
+  ⏩ Doublon: Running out of road: The rise and fall of Spain’s Pedro
+  ⏩ Doublon: L'ÉDITO INTERNATIONAL - Législatives en Espagne: un séi
+  📉 3/10: Harry Styles : une fan fait une violente chute depuis l
+  📉 2/10: Coupe de France. Sans être flamboyant, mais sans trembl
+  📉 3/10: L'ENQUÊTE DE LA MATINALE - Pourquoi les conflits de voi
+  ✅ 7/10 [ai] large: Three questions facing Nvidia's Jensen Huang as 
+  🏁 Classement final (score · médias · âge) :
+     10/10 · 6 média(s) · 0.5h — Espagne : « Une bonne chose », « la liberté 
+     9/10 · 2 média(s) · 0.3h — Three questions facing Nvidia's Jensen Huang
+     10/10 · 1 média(s) · 3.3h — SpaceX, Tesla merger could come as early as 
+     8/10 · 1 média(s) · 2.1h — Bitcoin climbs back above $60,000 as AI rebo
+     9/10 · 2 média(s) · 8.6h — Jensen Huang scheduled to testify before Con
+  ✂️ Éphéméride resserré (199 → 182 car.)
+  ⚠️ Histoire échouée : 'histoire'
+  → 2 sélectionné(s) [gta6, world]
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✂️ Tweet resserré localement (161 → 110 car.)
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : sobre:0
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  🕒 Âge de l'article à la publication : 0.5h (frais ✅)
+  📤 Upload vidéo sur X...
+  ✅ Vidéo uploadée
+  ❌ Post X échoué : 402 Payment Required
+credits depleted
+  📵 Meta ignoré (réservé aux rendez-vous : decryptage, recap, saviez)
+  ⏸️ Instagram en pause (anti-blocage : min 90 min entre posts)
+  ⚠️ Aucune plateforme n'a publié — sujet NON consommé, réessai au prochain run : Espagne : « Une bonne chose », « la liberté a gagné »… 
+
+  ── Bilan du cycle (240 s) ──
+     écartés : 5 sujet banal · 4 sans portée internationale
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         3. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         4. clé 1 × gemini-3.6-flash             🚫 quota
+         5. clé 1 × gemini-3-flash               ⛔ inexistant
+         6. clé 2 × gemini-3.5-flash-lite        🚫 quota
+         7. clé 2 × gemini-3.1-flash-lite        ✅
+         8. clé 2 × gemini-3.1-flash-lite        ✅
+         9. clé 2 × gemini-3.1-flash-lite        🚫 quota
+        10. clé 2 × gemini-3.6-flash             🚫 quota
+        11. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        12. clé 3 × gemini-3.1-flash-lite        🚫 quota
+        13. clé 3 × gemini-3.6-flash             🚫 quota
+        14. clé 4 × gemini-3.5-flash-lite        🚫 quota
+        15. clé 4 × gemini-3.1-flash-lite        🚫 quota
+        16. clé 4 × gemini-3.6-flash             🚫 quota
+        17. clé 5 × gemini-3.5-flash-lite        🚫 quota
+        18. clé 5 × gemini-3.1-flash-lite        ✅
+        19. clé 5 × gemini-3.1-flash-lite        ✅
+        20. clé 2 × gemini-embedding-001         🚫 quota
+        21. clé 3 × gemini-embedding-001         🚫 quota
+        22. clé 4 × gemini-embedding-001         🚫 quota
+        23. clé 5 × gemini-embedding-001         🚫 quota
+        24. clé 5 × gemini-3.1-flash-lite        ✅
+        25. clé 5 × gemini-3.1-flash-lite        ✅
+        26. clé 5 × gemini-3.1-flash-lite        ✅
+        27. clé 5 × gemini-3.1-flash-lite        ✅
+        28. clé 5 × gemini-3.1-flash-lite        ✅
+        29. clé 5 × gemini-3.1-flash-lite        ✅
+        30. clé 5 × gemini-3.1-flash-lite        ✅
+        31. clé 5 × gemini-3.1-flash-lite        ✅
+        32. clé 5 × gemini-3.1-flash-lite        ✅
+        33. clé 5 × gemini-3.1-flash-lite        ✅
+        34. clé 5 × gemini-3.1-flash-lite        ✅
+        35. clé 5 × gemini-3.1-flash-lite        ✅
+        36. clé 5 × gemini-3.1-flash-lite        ✅
+        37. clé 5 × gemini-3.1-flash-lite        ✅
+        38. clé 5 × gemini-3.1-flash-lite        ✅
+        39. clé 5 × gemini-3.1-flash-lite        ✅
+     jamais essayé ce cycle : clé 1 × gemini-embedding-001 · clé 2 × gemini-3-flash · clé 2 × gemini-2.5-flash-lite · clé 3 × gemini-3-flash · clé 3 × gemini-2.5-flash-lite · clé 4 × gemini-3-flash · clé 4 × gemini-2.5-flash-lite · clé 5 × gemini-3-flash (+2)
+     clés Gemini : 5/5 disponible(s)
+     texte : 2/15 couple(s) clé+modèle disponible(s)
+        prochain : clé 5 × gemini-3.1-flash-lite
+     vecteurs : 0/5 couple(s) clé+modèle disponible(s)
+     vecteurs restants : gemini 001 795
+     modèles écartés (inexistants) : gemini-2.5-flash-lite, gemini-3-flash
+     jetons Gemini : 38,251 entrée · 1,899 sortie
+     ✅ aucun appel payant
