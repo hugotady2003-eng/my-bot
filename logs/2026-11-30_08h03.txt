@@ -1,0 +1,125 @@
+
+[08:01] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : #æ¯ä¾å®æ°åæ¸åå¯¾, #è­°å¡å®æ°åæ¸åå¯¾, Browns, Raiders, Watson
+  🔎 « Browns » : 1 article(s) frais, le plus récent il y a 2.4 h (Touchdown Actu)
+  📋 Modèles de vecteurs du compte : gemini-embedding-001
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  ⏭️  « Browns » écarté : trop secondaire (2/10)
+  🔎 « Raiders » : 1 article(s) frais, le plus récent il y a 2.4 h (Touchdown Actu)
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 5 → couple suivant
+  ⏭️  « Raiders » écarté : trop secondaire (2/10)
+  🔎 « Watson » : 1 article(s) frais, le plus récent il y a 2.4 h (Touchdown Actu)
+  ⏭️  « Watson » écarté : trop secondaire (2/10)
+  🌍 « Chivas » : aucune reprise en français, source internationale retenue
+  🔎 « Chivas » : 1 article(s) frais, le plus récent il y a 2.7 h (Chivas)
+  ⏭️  « Chivas » écarté : Sport étranger sans impact pour la France.
+  🕐 8h (Paris) — rythme journée (39-81 min · 0 publié(s), 16 restant(s) sur 16.0 h) : 39-81 min
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  📖 7/10 articles lus en 1.5s (23 déjà en cache)
+  📄 7/33 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Ouest-France · CoinDesk · Libération · Blockworks
+  🛑 Aucun couple clé+modèle disponible pour les vecteurs (0 restant(s))
+  🧠 Même événement (jugé) : « France - Afrique du Sud. « Un véritabl… »
+  🧩 33 articles → 32 événement(s)
+  ⏱️ gemini-3.1-flash-lite : 15 requêtes/min atteintes → pause 48 s
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 5 → couple suivant
+  ⚠️ gemini-3.6-flash (clé 5) : Expecting value: line 1 column 1 (char 0) → couple suivant
+  🕒 Sujet chaud mais article ancien (7h) → pas de breaking sur du réchauffé → suivant
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : Financement libyen : « Le Journal d’un prisonnier » 
+  🕒 Sujet chaud mais article ancien (8h) → pas de breaking sur du réchauffé → suivant
+  ⚽ API football-data : 5 match(s) sur 48h, dont France : 0
+  → 33 articles à analyser...
+  ♻️ 8/10 [sports] (déjà analysé, cache) : France-Afrique du Sud : les Bleus, avec un « essai
+  ♻️ 8/10 [world] (déjà analysé, cache) : Législatives en Espagne : Droite et extrême droite
+  ♻️ 6/10 [world] (déjà analysé, cache) : Élections législatives en Espagne : un "résultat h
+  ♻️ 9/10 [world] (déjà analysé, cache) : Mike Love, cofondateur du groupe mythique The Beac
+  ♻️ 7/10 [gta6] (déjà analysé, cache) : Et si GTA 6 était aussi un formidable outil de cré
+  ♻️ 7/10 [gta6] (déjà analysé, cache) : Manni L. Perez, ou Lucia dans GTA 6, travaille ave
+  ♻️ 7/10 [ai] (déjà analysé, cache) : Three questions facing Nvidia's Jensen Huang as he
+  ♻️ 9/10 [world] (déjà analysé, cache) : Third tanker hits naval mine in Strait of Hormuz, 
+  ♻️ 7/10 [world] (déjà analysé, cache) : North Korea's Kim Jong Un to visit China 'soon' at
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Ripple's lending system wins enough votes to bring
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Bitcoin climbs back above $60,000 as AI rebound li
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Buda says hacker accessed 190K customers’ data by 
+  ♻️ 9/10 [business] (déjà analysé, cache) : SpaceX, Tesla merger could come as early as year-e
+  ♻️ 8/10 [crypto] (déjà analysé, cache) : Bitcoin ETFs Shatter Monthly Outflow Record With $
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Venezuela’s sanctions are stablecoins’ proof of co
+  ♻️ 8/10 [ai] (déjà analysé, cache) : Introducing Gemini 4 Neon
+  ♻️ 7/10 [tech] (déjà analysé, cache) : Jensen Huang scheduled to testify before Congress 
+  🧠 Batch analyse de 16 articles...
+  🚫 gemini-3.6-flash épuisé sur la clé 5 → couple suivant
+  ❌ Batch analyse: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChYgi8yq9NjkF8qsnqQz4'}
+  🏁 Classement final (score · médias · âge) :
+     8/10 · 2 média(s) · 0.4h — Élections législatives en Espagne : un "résu
+     10/10 · 1 média(s) · 4.5h — Third tanker hits naval mine in Strait of Ho
+     10/10 · 1 média(s) · 4.0h — SpaceX, Tesla merger could come as early as 
+     9/10 · 2 média(s) · 1.0h — Three questions facing Nvidia's Jensen Huang
+     10/10 · 3 média(s) · 8.2h — France-Afrique du Sud : les Bleus, avec un «
+  ⚠️ Histoire échouée : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChYgiTMtKvFgGeacWssTQ'}
+  ⚠️ GTA6: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChYgihHHrwPa6Hcxb2yTi'}
+  → 1 sélectionné(s) [world]
+  ❌ Envoi 'Élections législatives en Espagne : un "': Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChYgiwBTTAV9jfu1J2Tby'}
+
+  ── Bilan du cycle (143 s) ──
+     écartés : 1 sujet banal
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         3. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         4. clé 1 × gemini-3.6-flash             🚫 quota
+         5. clé 1 × gemini-3-flash               ⛔ inexistant
+         6. clé 2 × gemini-3.5-flash-lite        🚫 quota
+         7. clé 2 × gemini-3.1-flash-lite        ✅
+         8. clé 2 × gemini-3.1-flash-lite        🚫 quota
+         9. clé 2 × gemini-3.6-flash             🚫 quota
+        10. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        11. clé 3 × gemini-3.1-flash-lite        🚫 quota
+        12. clé 3 × gemini-3.6-flash             🚫 quota
+        13. clé 4 × gemini-3.5-flash-lite        🚫 quota
+        14. clé 4 × gemini-3.1-flash-lite        🚫 quota
+        15. clé 4 × gemini-3.6-flash             🚫 quota
+        16. clé 5 × gemini-3.5-flash-lite        🚫 quota
+        17. clé 5 × gemini-3.1-flash-lite        ✅
+        18. clé 5 × gemini-3.1-flash-lite        ✅
+        19. clé 5 × gemini-3.1-flash-lite        ✅
+        20. clé 1 × gemini-embedding-001         🚫 quota
+        21. clé 2 × gemini-embedding-001         🚫 quota
+        22. clé 3 × gemini-embedding-001         🚫 quota
+        23. clé 4 × gemini-embedding-001         🚫 quota
+        24. clé 5 × gemini-embedding-001         🚫 quota
+        25. clé 5 × gemini-3.1-flash-lite        ✅
+        26. clé 5 × gemini-3.1-flash-lite        ✅
+        27. clé 5 × gemini-3.1-flash-lite        ✅
+        28. clé 5 × gemini-3.1-flash-lite        ✅
+        29. clé 5 × gemini-3.1-flash-lite        ✅
+        30. clé 5 × gemini-3.1-flash-lite        ✅
+        31. clé 5 × gemini-3.1-flash-lite        ✅
+        32. clé 5 × gemini-3.1-flash-lite        🚫 quota
+        33. clé 5 × gemini-3.6-flash             ⚠️ Expecting value: line 
+        34. clé 5 × gemini-3.6-flash             🚫 quota
+     jamais essayé ce cycle : clé 2 × gemini-2.5-flash-lite · clé 2 × gemini-3-flash · clé 3 × gemini-2.5-flash-lite · clé 3 × gemini-3-flash · clé 4 × gemini-2.5-flash-lite · clé 4 × gemini-3-flash · clé 5 × gemini-2.5-flash-lite · clé 5 × gemini-3-flash
+     clés Gemini : 5/5 disponible(s)
+     texte : 0/15 couple(s) clé+modèle disponible(s)
+     vecteurs : 0/5 couple(s) clé+modèle disponible(s)
+     vecteurs restants : gemini 001 795
+     modèles écartés (inexistants) : gemini-2.5-flash-lite, gemini-3-flash
+     jetons Gemini : 3,105 entrée · 253 sortie
+     ⚠️ 5 appel(s) payés chez Claude (le gratuit n'a pas suffi)
