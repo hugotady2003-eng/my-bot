@@ -1,0 +1,230 @@
+
+[21:50] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  💾 Décryptage réutilisé (déjà généré aujourd'hui, 0 coût)
+  🖼️ 8 image(s) trouvée(s) mais aucune n'a pu être téléchargée
+  🖼️ pas de miniature RSS fournie par le flux
+  🖼️ Aucune vraie photo exploitable pour cet article
+  ⚠️ Décryptage reporté (aucune image) — le run continue.
+  📋 Modèles de vecteurs du compte : gemini-embedding-001
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  ⏭️  Le Saviez-vous : « Pourquoi les boîtes noires sont orange » n'explique pas vraiment → on ne publie pas
+  ❌ Sondage X échoué : 402 Payment Required
+credits depleted
+  📵 Meta ignoré (réservé aux rendez-vous : decryptage, recap, saviez)
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : Michael Caine, Schumer, #DMDCHARITYDAY26, Christmas, Kirby
+  🔎 « Schumer » : 1 article(s) frais, le plus récent il y a 3.2 h (Le Monde.fr)
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  ✅ « Schumer » retenu : Réélection du chef démocrate au Sénat américain. (6/10) (+1 au score)
+  📈 3 sujet(s) en tendance trouvé(s) dans l'actualité du jour : #MichaelCaine, #Neymar, #Schumer
+  🕐 21h (Paris) — rythme journée (25-45 min · 0 publié(s), 16 restant(s) sur 3.0 h) : 25-45 min
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  📖 3/4 articles lus en 0.3s (27 déjà en cache)
+  📄 8/32 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Ouest-France · CoinDesk · The Block · Sciences et Avenir · Blockworks
+  🧠 31 vecteurs calculés en 1 appel(s)
+  🧩 32 articles → 12 événement(s), dont 3 suivi(s) par 3 médias ou plus
+  🕒 Sujet chaud mais article ancien (11h) → pas de breaking sur du réchauffé → suivant
+  🚨 Sujet chaud (breaking, 1 médias) : Michael Caine, légende du cinéma britannique, est 
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 53.5/100 = gravité 9/10 → 40 + frais 1.6h +8 + primeur +5
+  🕒 Âge de l'article : 1.6h (frais ✅)
+  🕊️ Hommage validé par le modèle — Décès d'un acteur britannique légendaire et oscarisé. · décès : mardi 1er décembre
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ⚠️ Portrait de Michael Caine trop petit → on cherche ailleurs
+  ⚠️ Portrait Wikipédia illisible pour Michael Caine
+  ⚠️ Repérage du visage indisponible (quota vision épuisé) → détection classique
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 1 médias) : Disparition de Marion Wagon : ce que l'on sait de 
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 45.5/100 = gravité 7/10 → 32 + frais 2.3h +4 + thème porteur +10
+  🕒 Âge de l'article : 2.3h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : sobre:0
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : Google reportedly plans to ‘fundamentally shift’ Sea
+  🚨 Sujet chaud (breaking, 1 médias) : Quantic Dream : l'équipe de Star Wars Eclipse auss
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 29.0/100 = gravité 6/10 → 27 + frais 4.2h +2
+  → Sujet chaud pas assez fort (score 29) → suivant
+  🚨 Sujet chaud (breaking, 11 médias) : WLFI surges as Trump-backed World Liberty Financia
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧠 11 article(s) sur un autre sujet, écartés du dossier : 9to5Mac, Al Jazeera, Blockworks, CoinDesk, Cointelegraph
+  🧮 Score 66.0/100 = gravité 6/10 → 27 + 11 médias +15 + frais 2.3h +4 + thème porteur +10 + portée internationale +10
+  🕒 Âge de l'article : 4.0h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✂️ Tweet resserré localement (166 → 116 car.)
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : energie:0
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 7 médias) : Binance executive handled funds linked to drug tra
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧠 6 article(s) sur un autre sujet, écartés du dossier : BBC, BBC Business, Decrypt, TechCrunch, The Block
+  🧮 Score 83.0/100 = gravité 8/10 → 36 + 7 médias +11 + frais 1.2h +8 + thème porteur +10 + portée mondiale +18
+  🕒 Âge de l'article : 4.6h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  ⚠️ Page article illisible pour vidéo (HTTP Error 429: Too Many Requests)
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : tension:1
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 11 médias) : « Un danger pour les femmes » : le procès de l’inf
+  🧮 Score 70.5/100 = gravité 7/10 → 32 + 11 médias +15 + frais 2.3h +4 + thème porteur +10 + portée internationale +10
+  🕒 Âge de l'article : 0.1h (frais ✅)
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✂️ Tweet resserré localement (177 → 152 car.)
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ miniature RSS trop petite, écartée
+  🖼️ Aucune vraie photo exploitable pour cet article
+  ⚠️ gemini-2.5-flash-image indisponible (quota image épuisé)
+  ⚠️ gemini-3.1-flash-image indisponible (quota image épuisé)
+  🗓️ Aucun modèle d'image disponible → génération suspendue jusqu'à demain
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ miniature RSS trop petite, écartée
+  🖼️ Aucune vraie photo exploitable pour cet article
+  🚫 Aucune vraie photo → breaking SANS image (texte seul)
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 11 médias) : « Il y a eu des tensions, on s’est éloigné » : son
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 66.0/100 = gravité 6/10 → 27 + 11 médias +15 + frais 2.3h +4 + thème porteur +10 + portée internationale +10
+  🕒 Âge de l'article : 0.3h (frais ✅)
+  📈 Hashtag(s) en tendance : #Neymar
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ miniature RSS trop petite, écartée
+  👤 Photo de Neymar (Wikipedia)
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : energie:2
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, ? médias) : Les démocrates reconduisent Chuck Schumer à leur t
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  📈 Sujet en tendance : score 5 → 6 (+1)
+  → Sujet chaud pas assez fort (score 6) → suivant
+  ⚽ API football-data : 1 match(s) sur 48h, dont France : 0
+  → 32 articles à analyser...
+  ♻️ 8/10 [world] (déjà analysé, cache) : Pourquoi Nicolas Sarkozy, Claude Guéant et Brice H
+  ♻️ 7/10 [world] (déjà analysé, cache) : Disparition de Marion Wagon : ce que l'on sait de 
+  ♻️ 9/10 [breaking] (déjà analysé, cache) : Michael Caine, légende du cinéma britannique, est 
+  ♻️ 7/10 [world] (déjà analysé, cache) : « Un danger pour les femmes » : le procès de l’inf
+  ♻️ 6/10 [sports] (déjà analysé, cache) : « Il y a eu des tensions, on s’est éloigné » : son
+  ♻️ 7/10 [world] (déjà analysé, cache) : « Nous sommes plus puissants que vous » : le chef 
+  ♻️ 7/10 [ai] (déjà analysé, cache) : Puces d’IA et Chine : Jensen Huang sous le feu des
+  ♻️ 7/10 [science] (déjà analysé, cache) : L'exploitation minière des abysses voulue par Trum
+  ♻️ 6/10 [gaming] (déjà analysé, cache) : Quantic Dream : l'équipe de Star Wars Eclipse auss
+  ♻️ 7/10 [tech] (déjà analysé, cache) : Jensen Huang tells US Congress he doesn't believe 
+  ♻️ 7/10 [world] (déjà analysé, cache) : China's Xi vows 'firm support' to Kim on first day
+  ♻️ 7/10 [tech] (déjà analysé, cache) : Jensen Huang tells US Congress he doesn't believe 
+  ♻️ 8/10 [world] (déjà analysé, cache) : Trump says Turkiye will give up Russian defence sy
+  ♻️ 6/10 [world] (déjà analysé, cache) : ‘Very good conversation’: Eisenkot and Trump speak
+  ♻️ 6/10 [markets] (déjà analysé, cache) : Trump’s immigration crackdown is slowing the econo
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : WLFI surges as Trump-backed World Liberty Financia
+  ♻️ 8/10 [crypto] (déjà analysé, cache) : Binance executive handled funds linked to drug tra
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : New CFTC picks, old hurdles: Can bipartisan leader
+  ♻️ 7/10 [business] (déjà analysé, cache) : Nvidia CEO faces closed-door congressional panel o
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Senate panel advances Trump’s SEC nominees Johnson
+  ♻️ 8/10 [crypto] (déjà analysé, cache) : Binance dusts thousands of bitcoin addresses with 
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Binance Kept an Executive Who Moved Money Linked t
+  ♻️ 7/10 [ai] (déjà analysé, cache) : Anthropic Found a Way to Break Cryptography. Here’
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Venezuela’s sanctions are stablecoins’ proof of co
+  ♻️ 6/10 [tech] (déjà analysé, cache) : Meta’s Muse Charm is officially on sale
+  ♻️ 7/10 [ai] (déjà analysé, cache) : Google reportedly plans to ‘fundamentally shift’ S
+  ♻️ 6/10 [tech] (déjà analysé, cache) : Jensen Huang: "I do not believe that I ever provid
+  ♻️ 8/10 [tech] (déjà analysé, cache) : Elon Musk’s Neuralink Widens Its Lead in the Brain
+  ♻️ 6/10 [tech] (déjà analysé, cache) : Apple loses bid to appeal class certification in A
+  🧠 Batch analyse de 3 articles...
+  🌍 6/10 sans portée internationale : Inflation alimentaire: "La consommation a craqué e
+  📉 4/10: Sexualité : Les jeunes plus réacs que les vieux ? Oui, 
+  📉 3/10: There’s a lot of open-source robotics data all of a sud
+  🏁 Classement final (score · médias · âge) :
+     10/10 · 2 média(s) · 1.0h — Trump says Turkiye will give up Russian defe
+     9/10 · 2 média(s) · 0.3h — Binance Kept an Executive Who Moved Money Li
+     9/10 · 1 média(s) · 0.2h — Elon Musk’s Neuralink Widens Its Lead in the
+     10/10 · 1 média(s) · 1.7h — Michael Caine, légende du cinéma britannique
+     10/10 · 4 média(s) · 1.9h — Jensen Huang tells US Congress he doesn't be
+  ⚠️ Wikipedia: The read operation timed out
+  → 1 sélectionné(s) [world]
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✂️ Tweet resserré localement (179 → 151 car.)
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  🕒 Âge de l'article à la publication : 1.0h (frais ✅)
+  ❌ Post X échoué : 402 Payment Required
+credits depleted
+  📵 Meta ignoré (réservé aux rendez-vous : decryptage, recap, saviez)
+  ⏸️ Instagram en pause (anti-blocage : min 90 min entre posts)
+  ⚠️ Aucune plateforme n'a publié — sujet NON consommé, réessai au prochain run : Trump says Turkiye will give up Russian defence systems
+
+  ── Bilan du cycle (295 s) ──
+     écartés : 1 sujet banal · 1 sans portée internationale
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         3. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         4. clé 1 × gemini-3.6-flash             🚫 quota
+         5. clé 1 × gemini-3-flash               ⛔ inexistant
+         6. clé 2 × gemini-3.5-flash-lite        🚫 quota
+         7. clé 2 × gemini-3.1-flash-lite        🚫 quota
+         8. clé 2 × gemini-2.5-flash-lite        ⛔ inexistant
+         9. clé 2 × gemini-3.6-flash             🚫 quota
+        10. clé 2 × gemini-3-flash               ⛔ inexistant
+        11. clé 3 × gemini-3.5-flash-lite        ✅
+        12. clé 3 × gemini-3.5-flash-lite        ✅
+        13. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        14. clé 3 × gemini-3.1-flash-lite        ✅
+        15. clé 1 × gemini-embedding-001         🚫 quota
+        16. clé 2 × gemini-embedding-001         🚫 quota
+        17. clé 3 × gemini-embedding-001         🚫 quota
+        18. clé 4 × gemini-embedding-001         🚫 quota
+        19. clé 5 × gemini-embedding-001         ✅
+        20. clé 3 × gemini-3.1-flash-lite        ✅
+        21. clé 3 × gemini-3.1-flash-lite        ✅
+        22. clé 3 × gemini-3.1-flash-lite        ✅
+        23. clé 3 × gemini-3.1-flash-lite        ✅
+        24. clé 3 × gemini-3.1-flash-lite        ✅
+        25. clé 3 × gemini-3.1-flash-lite        ✅
+        26. clé 3 × gemini-3.1-flash-lite        ✅
+        27. clé 3 × gemini-3.1-flash-lite        ✅
+        28. clé 3 × gemini-3.1-flash-lite        ✅
+        29. clé 3 × gemini-3.1-flash-lite        ✅
+        30. clé 3 × gemini-3.1-flash-lite        ✅
+        31. clé 3 × gemini-3.1-flash-lite        ✅
+        32. clé 3 × gemini-3.1-flash-lite        ✅
+        33. clé 3 × gemini-3.1-flash-lite        ✅
+        34. clé 3 × gemini-3.1-flash-lite        ✅
+        35. clé 3 × gemini-3.1-flash-lite        ✅
+        36. clé 3 × gemini-3.1-flash-lite        ✅
+        37. clé 3 × gemini-3.1-flash-lite        ✅
+        38. clé 3 × gemini-3.1-flash-lite        ✅
+     jamais essayé ce cycle : clé 3 × gemini-3-flash · clé 3 × gemini-2.5-flash-lite · clé 3 × gemini-3.6-flash · clé 4 × gemini-3.1-flash-lite · clé 4 × gemini-3-flash · clé 4 × gemini-2.5-flash-lite · clé 4 × gemini-3.5-flash-lite · clé 4 × gemini-3.6-flash (+5)
+     clés Gemini : 5/5 disponible(s)
+     texte : 8/15 couple(s) clé+modèle disponible(s)
+        prochain : clé 3 × gemini-3.1-flash-lite
+     vecteurs : 1/5 couple(s) clé+modèle disponible(s)
+        prochain : clé 5 × gemini-embedding-001
+     vecteurs restants : gemini 001 0
+     modèles écartés (inexistants) : gemini-2.5-flash-lite, gemini-3-flash
+     jetons Gemini : 91,453 entrée · 2,462 sortie
+     ✅ aucun appel payant
