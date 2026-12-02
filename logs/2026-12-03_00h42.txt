@@ -1,0 +1,145 @@
+
+[00:40] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  → Scan RSS...
+  ❌ RSS Est Républicain: Remote end closed connection without response
+  📈 50 tendances lues sur trends24.in : Spotify, Chelsea, Adeyemi, Lamine, Estevao
+  🔎 « Spotify » : 1 article(s) frais, le plus récent il y a 3.5 h (Kingofgeek)
+  📋 Modèles de vecteurs du compte : gemini-embedding-001
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  ⏭️  « Spotify » écarté : Fonctionnalité technologique secondaire sans impact majeur.
+  🔎 « Chelsea » : 1 article(s) frais, le plus récent il y a 7.2 h (Le Parisien)
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  ⏭️  « Chelsea » écarté : Simple annonce de diffusion d'un match sportif.
+  🔎 « Adeyemi » : 1 article(s) frais, le plus récent il y a 6.0 h (Les Titis du PSG)
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 4 → couple suivant
+  ⏭️  « Adeyemi » écarté : Simple rumeur de transfert sans annonce officielle.
+  🔎 « Lamine » : 1 article(s) frais, le plus récent il y a 1.8 h (Foot Mercato)
+  ⏭️  « Lamine » écarté : trop secondaire (5/10)
+  🔎 « Estevao » : 1 article(s) frais, le plus récent il y a 1.6 h (Eurosport)
+  ⏭️  « Estevao » écarté : trop secondaire (5/10)
+  🔎 « Alonso » : 1 article(s) frais, le plus récent il y a 8.9 h (f1i.autojournal.fr)
+  ⏭️  « Alonso » écarté : trop secondaire (3/10)
+  📈 1 sujet(s) en tendance trouvé(s) dans l'actualité du jour : #Newcastle
+  📖 1/1 articles lus en 0.8s (35 déjà en cache)
+  📄 8/36 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Ouest-France · Libération · Sciences et Avenir · CoinDesk · The Block · Blockworks
+  🧠 36 vecteurs calculés en 1 appel(s)
+  🧠 Même événement (jugé) : « Guerre en Ukraine : Très lourd bilan h… »
+  🧩 36 articles → 17 événement(s), dont 3 suivi(s) par 3 médias ou plus
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : What we've learned and what we still don't know as J
+  🚨 Sujet chaud (breaking, 5 médias) : "Je pense qu'il sera le plus raté de la Ve Républi
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧠 6 article(s) sur un autre sujet, écartés du dossier : 9to5Mac, BFMTV, France Info, Libération, Ouest-France
+  🧮 Score 40.0/100 = gravité 8/10 → 36 + 5 médias +11 + frais 0.8h +13 + fait local -20 + sous la barre des faits locaux (66)
+  → Sujet chaud pas assez fort (score 40) → suivant
+  🚨 Sujet chaud (breaking, 5 médias) : EN DIRECT, guerre en Ukraine : au moins 24 personn
+  🧠 3 article(s) sur un autre sujet, écartés du dossier : Midi Libre, Ouest-France, Sud Ouest
+  🧮 Score 100.0/100 = gravité 9/10 → 40 + 5 médias +11 + frais 2.2h +4 + imprévu 8/10 +18 + thème porteur +10 + portée mondiale +18
+  ⏱️ gemini-3.1-flash-lite : 15 requêtes/min atteintes → pause 23 s
+  🧩 5 affirmation(s) : 1 partagée(s) · 1 divergente(s) · 4 exclusive(s)
+      [2m] Des attaques russes ont causé la mort de nombreuses personnes en Ukraine.
+         ↳ Le Monde : Le bilan est d'au moins 24 morts.
+         ↳ 20 Minutes : Le bilan est d'au moins 17 morts.
+         motif : Mise à jour des données en temps réel par les sources.
+      [1m] ⚡exclusif La France a officiellement condamné les récentes attaques russes.
+      [1m] ⚡exclusif L'ambassade d'Allemagne à Kiev a été endommagée par des frappes.
+      [1m] ⚡exclusif Le président Zelensky a qualifié les frappes russes d'actes de terreur.
+      [1m] ⚡exclusif Des frappes russes ont touché plusieurs villes ukrainiennes dont Kiev, Zaporij
+  🌙 Sujet fort (score 100) mais nuit → il attendra le matin
+  🚨 Sujet chaud (breaking, 5 médias) : Sébastien Lecornu a l'intention de procéder à un r
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 40.0/100 = gravité 8/10 → 36 + 5 médias +11 + frais 0.8h +13 + fait local -20 + sous la barre des faits locaux (66)
+  → Sujet chaud pas assez fort (score 40) → suivant
+  🚨 Sujet chaud (breaking, 5 médias) : Procès de l’ex-instituteur accusé de viols d’élève
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 74.5/100 = gravité 7/10 → 32 + 5 médias +11 + frais 2.2h +4 + thème porteur +10 + portée mondiale +18
+  🧩 4 affirmation(s) : 1 partagée(s) · 0 divergente(s) · 3 exclusive(s)
+      [2m] Le sujet demandé concernant le procès de l'ex-instituteur à Bordeaux n'est pas
+      [1m] ⚡exclusif Des frappes russes en Ukraine ont causé au moins 17 morts le 2 décembre 2026.
+      [1m] ⚡exclusif L'ambassade d'Allemagne à Kiev a été endommagée lors des frappes russes.
+      [1m] ⚡exclusif Le Monde propose un suivi en direct de la guerre en Ukraine.
+  🌙 Sujet fort (score 74) mais nuit → il attendra le matin
+  🕒 Sujet chaud mais article ancien (15h) → pas de breaking sur du réchauffé → suivant
+  🚨 Sujet chaud (breaking, 7 médias) : Le Pentagone accuse la Chine d’avoir testé « une a
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧠 5 article(s) sur un autre sujet, écartés du dossier : 9to5Google, BBC Business, Blockworks, CNBC, Sciences et Avenir
+  🧮 Score 71.5/100 = gravité 9/10 → 40 + 7 médias +11 + frais 5.2h +2 + portée mondiale +18
+  🧩 7 affirmation(s) : 3 partagée(s) · 1 divergente(s) · 3 exclusive(s)
+      [2m] Le Pentagone a confirmé que la Chine a testé une arme spatiale en octobre.
+      [2m] L'arme testée est un système cinétique capable de détruire un satellite par im
+      [1m] L'ambassade de Chine nie avoir connaissance de cet essai et rejette la course 
+         ↳ Le Monde : La manœuvre n'est pas confirmée par Pékin.
+         motif : Le Monde reste neutre, le Journal du Geek juge la position.
+      [1m] ⚡exclusif Le test n'a pas généré de débris spatiaux dangereux.
+      [1m] ⚡exclusif Le Pentagone demande une hausse importante du budget de l'US Space Force pour 
+      [1m] ⚡exclusif Le Pentagone a publié un communiqué officiel qualifiant l'espace de domaine de
+      [2m] L'engin spatial avait été lancé plusieurs mois avant le test.
+  🌙 Sujet fort (score 72) mais nuit → il attendra le matin
+  🚨 Sujet chaud (breaking, 1 médias) : Newcastle beat Manchester United 2-1 as Premier Le
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 39.0/100 = gravité 4/10 → 18 + frais 0.7h +13 + primeur absolue +8
+  → Sujet chaud pas assez fort (score 39) → suivant
+  ⚽ API football-data : 10 match(s) sur 48h, dont France : 0
+  🌙 Nuit : actualités normales suspendues (seules les alertes vitales passent)
+  → 36 articles à analyser...
+  → Rien à publier.
+
+  ── Bilan du cycle (97 s) ──
+     écartés : 1 sujet banal
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         3. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         4. clé 1 × gemini-3.6-flash             🚫 quota
+         5. clé 1 × gemini-3-flash               ⛔ inexistant
+         6. clé 2 × gemini-3.5-flash-lite        🚫 quota
+         7. clé 2 × gemini-3.1-flash-lite        🚫 quota
+         8. clé 2 × gemini-2.5-flash-lite        ⛔ inexistant
+         9. clé 2 × gemini-3.6-flash             🚫 quota
+        10. clé 2 × gemini-3-flash               ⛔ inexistant
+        11. clé 3 × gemini-3.5-flash-lite        ✅
+        12. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        13. clé 3 × gemini-3.1-flash-lite        ✅
+        14. clé 3 × gemini-3.1-flash-lite        🚫 quota
+        15. clé 3 × gemini-3.6-flash             🚫 quota
+        16. clé 4 × gemini-3.5-flash-lite        🚫 quota
+        17. clé 4 × gemini-3.1-flash-lite        ✅
+        18. clé 4 × gemini-3.1-flash-lite        ✅
+        19. clé 4 × gemini-3.1-flash-lite        ✅
+        20. clé 4 × gemini-3.1-flash-lite        ✅
+        21. clé 1 × gemini-embedding-001         🚫 quota
+        22. clé 2 × gemini-embedding-001         🚫 quota
+        23. clé 3 × gemini-embedding-001         🚫 quota
+        24. clé 4 × gemini-embedding-001         🚫 quota
+        25. clé 5 × gemini-embedding-001         ✅
+        26. clé 4 × gemini-3.1-flash-lite        ✅
+        27. clé 4 × gemini-3.1-flash-lite        ✅
+        28. clé 4 × gemini-3.1-flash-lite        ✅
+        29. clé 4 × gemini-3.1-flash-lite        ✅
+        30. clé 4 × gemini-3.1-flash-lite        ✅
+        31. clé 4 × gemini-3.1-flash-lite        ✅
+        32. clé 4 × gemini-3.1-flash-lite        ✅
+        33. clé 4 × gemini-3.1-flash-lite        ✅
+        34. clé 4 × gemini-3.1-flash-lite        ✅
+        35. clé 4 × gemini-3.1-flash-lite        ✅
+        36. clé 4 × gemini-3.1-flash-lite        ✅
+     jamais essayé ce cycle : clé 3 × gemini-3-flash · clé 3 × gemini-2.5-flash-lite · clé 4 × gemini-3-flash · clé 4 × gemini-2.5-flash-lite · clé 4 × gemini-3.6-flash · clé 5 × gemini-3-flash · clé 5 × gemini-3.5-flash-lite · clé 5 × gemini-2.5-flash-lite (+2)
+     clés Gemini : 5/5 disponible(s)
+     texte : 5/15 couple(s) clé+modèle disponible(s)
+        prochain : clé 4 × gemini-3.1-flash-lite
+     vecteurs : 1/5 couple(s) clé+modèle disponible(s)
+        prochain : clé 5 × gemini-embedding-001
+     vecteurs restants : gemini 001 0
+     modèles écartés (inexistants) : gemini-2.5-flash-lite, gemini-3-flash
+     jetons Gemini : 11,846 entrée · 1,746 sortie
+     ✅ aucun appel payant
