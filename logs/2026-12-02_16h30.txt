@@ -1,0 +1,233 @@
+
+[16:25] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  💾 Décryptage réutilisé (déjà généré aujourd'hui, 0 coût)
+  🖼️ 8 image(s) trouvée(s) mais aucune n'a pu être téléchargée
+  🖼️ pas de miniature RSS fournie par le flux
+  🖼️ Aucune vraie photo exploitable pour cet article
+  ⚠️ Décryptage reporté (aucune image) — le run continue.
+  📋 Modèles de vecteurs du compte : gemini-embedding-001
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  ⚠️ gemini-2.5-flash-image indisponible (quota image épuisé)
+  ⚠️ gemini-3.1-flash-image indisponible (quota image épuisé)
+  🗓️ Aucun modèle d'image disponible → génération suspendue jusqu'à demain
+  🖼️ Image libre trouvée sur Commons « vintage grocery shopping cart »
+  ❌ Post X échoué : 402 Payment Required
+credits depleted
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  ❌ Sondage X échoué : 402 Payment Required
+credits depleted
+  ❌ Post Facebook échoué : HTTP Error 400: Bad Request | détail : {"error":{"message":"Error validating access token: Session has expired on Tuesday, 21-Jul-26 10:00:00 PDT. The current time is Wednesday, 02-Dec-26 07:26:06 PST.","type":"OAuthException","code":190,"error_subcode":463,"fbtrace_id":"Ay6bmlb6QAjrfbPkiRgj6bk"}}
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : #SpotifyWrapped, #FNSæ­è¬¡ç¥­, #ã¹ãä»å¹´ã¯ãµããã¾ãã, #SnowMan, #æ°´ææ¥ã®ãã¦ã³ã¿ã¦ã³
+  🌍 « GRABFOOD AND FREENBECKY » : aucune reprise en français, source internationale retenue
+  🕐 16h (Paris) — rythme journée (25-45 min · 0 publié(s), 16 restant(s) sur 8.0 h) : 25-45 min
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  📖 7/8 articles lus en 1.0s (23 déjà en cache)
+  📄 5/32 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Ouest-France · CoinDesk · The Block · Blockworks
+  🧠 31 vecteurs calculés en 1 appel(s)
+  🧠 Même événement (jugé) : « Guerre en Ukraine: une attaque d'un pr… »
+  🧠 Même événement (jugé) : « Obama and Clinton lead tributes after … »
+  🧠 Même événement (jugé) : « Obama and Clinton lead tributes after … »
+  🧠 Même événement (jugé) : « Jensen Huang accused of ‘willful blind… »
+  🧩 32 articles → 10 événement(s), dont 4 suivi(s) par 3 médias ou plus
+  🚨 Sujet chaud (breaking, 3 médias) : Mort de Warren Buffett : ses secrets pour devenir 
+  🧮 Score 63.0/100 = gravité 8/10 → 36 + 3 médias +7 + frais 5.8h +2 + imprévu 9/10 +18
+  ⚠️ Affirmations non analysables ('list' object has no attribute 'get')
+  🕒 Âge de l'article : 0.1h (frais ✅)
+  🕊️ Hommage validé par le modèle — Décès naturel d'une personnalité publique confirmé · décès : 1er décembre
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  🖼️ Portrait Wikipédia récupéré pour Warren Buffett (270 ko)
+  ⚠️ Repérage du visage indisponible (quota vision épuisé) → détection classique
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  ⚪ Écarté (0, pénalisé par « pourrait ») : Présidentielle 2027 : Emmanuel Macron affirme qu’il 
+  🚨 Sujet chaud (breaking, 12 médias) : Guerre en Ukraine: une attaque d'un probable drone
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  ⏱️ gemini-3.5-flash-lite : 15 requêtes/min atteintes → pause 11 s
+  🧠 9 article(s) sur un autre sujet, écartés du dossier : BBC, BFMTV, Blockworks, Challenges, Frandroid
+  🧮 Score 80.5/100 = gravité 7/10 → 32 + 12 médias +18 + frais 0.8h +13 + portée mondiale +18
+  ⏱️ gemini-3.5-flash-lite : 15 requêtes/min atteintes → pause 8 s
+  🧩 4 affirmation(s) : 3 partagée(s) · 0 divergente(s) · 1 exclusive(s)
+      [3m] Dans un entretien au magazine Time, Emmanuel Macron n'exclut pas une nouvelle 
+      [3m] Emmanuel Macron affirme qu'il battrait Marine Le Pen sans aucun doute s'il se 
+      [1m] ⚡exclusif La popularité d'Emmanuel Macron est en berne à 14 %.
+      [2m] Marine Le Pen est donnée gagnante au second tour dans tous les sondages actuel
+  🕒 Âge de l'article : 0.3h (frais ✅)
+  ⏱️ gemini-3.5-flash-lite : 15 requêtes/min atteintes → pause 26 s
+  🖼️ 8 image(s) trouvée(s) mais aucune n'a pu être téléchargée
+  🖼️ miniature RSS trop petite, écartée
+  🖼️ Aucune vraie photo exploitable pour cet article
+  🖼️🤝 Image récupérée chez un média jumeau (Sud Ouest) — même sujet
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  📺 BFMTV illustre en plateau → photo d'un autre média retenue
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : Michael Caine vient de nous quitter, on se souvient 
+  🚨 Sujet chaud (breaking, 12 médias) : Feuilleton Nvidia : oui, des puces ont bien été dé
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 85.0/100 = gravité 8/10 → 36 + 12 médias +18 + frais 0.8h +13 + portée mondiale +18
+  ⚠️ Affirmations non analysables ('list' object has no attribute 'get')
+  🕒 Âge de l'article : 1.4h (frais ✅)
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : tension:0
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 12 médias) : EN DIRECT, guerre en Ukraine : une attaque de dron
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 85.0/100 = gravité 8/10 → 36 + 12 médias +18 + frais 0.8h +13 + portée mondiale +18
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 3 → couple suivant
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.6-flash épuisé sur la clé 3 → couple suivant
+  ⚠️ Affirmations non analysables ('list' object has no attribute 'get')
+  🕒 Âge de l'article : 1.1h (frais ✅)
+  🖼️ 8 image(s) trouvée(s) mais aucune n'a pu être téléchargée
+  🖼️ miniature RSS trop petite, écartée
+  👤 Photo de Volodymyr Zelensky (Wikipedia)
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : "Made in Europe" : derrière le bras de fer franco-al
+  ⚪ Écarté (-3, pénalisé par « pourrait ») : Les GeForce et Radeon vont encore augmenter : TSMC p
+  🕒 Sujet chaud mais article ancien (11h) → pas de breaking sur du réchauffé → suivant
+  🚨 Sujet chaud (breaking, 1 médias) : Nvidia counsel Teter sits for Capitol Hill grillin
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 62.5/100 = gravité 7/10 → 32 + frais 0.8h +13 + primeur absolue +8 + portée internationale +10
+  🧩 5 affirmation(s) : 0 partagée(s) · 0 divergente(s) · 5 exclusive(s)
+      [1m] ⚡exclusif Le directeur juridique de Nvidia, Tim Teter, est auditionné au Capitole par de
+      [1m] ⚡exclusif Jensen Huang a rejeté la responsabilité de la conformité au contrôle des expor
+      [1m] ⚡exclusif Jensen Huang a reconnu pour la première fois devant les législateurs qu'un dét
+      [1m] ⚡exclusif Jensen Huang a eu une liaison extraconjugale avec Alice Huang, soupçonnée d'êt
+      [1m] ⚡exclusif Jensen Huang a démissionné de son poste de PDG au début du mois avant d'être r
+  🕒 Âge de l'article : 0.8h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 4 → couple suivant
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 4 → couple suivant
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.6-flash épuisé sur la clé 4 → couple suivant
+  ✂️ Tweet resserré localement (215 → 177 car.)
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : OCC to 'Look Into' World Liberty's USD1 Depeg, Compt
+  🚨 Sujet chaud (breaking, 1 médias) : Procès d'un instituteur accusé des viols de 18 élè
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 70.0/100 = gravité 8/10 → 36 + frais 0.4h +16 + thème porteur +10 + primeur absolue +8
+  🕒 Âge de l'article : 0.4h (frais ✅)
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 5 → couple suivant
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 5 → couple suivant
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.6-flash épuisé sur la clé 5 → couple suivant
+  ❌ Publication sujet chaud échouée : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Chd8zhJGT8k78h8ucTQ2K'}
+  🚨 Sujet chaud (breaking, 12 médias) : Blade n’est pas mort : cet accord entre Xbox et Ar
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 76.0/100 = gravité 6/10 → 27 + 12 médias +18 + frais 0.8h +13 + portée mondiale +18
+  ⚠️ Affirmations non analysables (Error code: 400 - {'type': 'error', 'error':)
+  🕒 Âge de l'article : 0.5h (frais ✅)
+  ❌ Publication sujet chaud échouée : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Chd91DtXNC54XUHaSQZk4'}
+  ⚽ API football-data : 10 match(s) sur 48h, dont France : 0
+  → 32 articles à analyser...
+  ♻️ 8/10 [breaking] (déjà analysé, cache) : EN DIRECT, guerre en Ukraine : une attaque de dron
+  ♻️ 8/10 [business] (déjà analysé, cache) : Mort de Warren Buffett : ses secrets pour devenir 
+  ♻️ 7/10 [world] (déjà analysé, cache) : Guerre en Ukraine: une attaque d'un probable drone
+  ♻️ 8/10 [world] (déjà analysé, cache) : Présidentielle 2027 : Emmanuel Macron affirme qu’i
+  ♻️ 8/10 [world] (déjà analysé, cache) : Guerre hybride : deux Russes interpellés et expuls
+  ♻️ 7/10 [ai] (déjà analysé, cache) : IA : les applications qui dénudent les personnes i
+  ♻️ 8/10 [world] (déjà analysé, cache) : Procès d'un instituteur accusé des viols de 18 élè
+  ♻️ 8/10 [world] (déjà analysé, cache) : "J’aimerais en faire davantage" : Emmanuel Macron 
+  ♻️ 7/10 [business] (déjà analysé, cache) : « L’industrie allemande va encore perdre du poids 
+  ♻️ 6/10 [markets] (déjà analysé, cache) : Les GeForce et Radeon vont encore augmenter : TSMC
+  ♻️ 9/10 [breaking] (déjà analysé, cache) : Michael Caine vient de nous quitter, on se souvien
+  ♻️ 6/10 [gaming] (déjà analysé, cache) : Blade n’est pas mort : cet accord entre Xbox et Ar
+  ♻️ 8/10 [tech] (déjà analysé, cache) : Feuilleton Nvidia : oui, des puces ont bien été dé
+  ♻️ 9/10 [breaking] (déjà analysé, cache) : Obama and Clinton lead tributes after billionaire 
+  ♻️ 7/10 [world] (déjà analysé, cache) : Asbestos in the air: Russian strikes spark fears o
+  ♻️ 9/10 [breaking] (déjà analysé, cache) : Obama and Clinton lead tributes after billionaire 
+  ♻️ 8/10 [world] (déjà analysé, cache) : Winter storm, flooding brings misery to millions i
+  ♻️ 7/10 [tech] (déjà analysé, cache) : Nvidia counsel Teter sits for Capitol Hill grillin
+  ♻️ 7/10 [business] (déjà analysé, cache) : Jensen Huang accused of ‘willful blindness’ by law
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Trump-linked USD1’s administrator moves $28 millio
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : FBI warns fake European VCs are targeting US start
+  ♻️ 7/10 [ai] (déjà analysé, cache) : Morning Minute: Amazon and Google Release Open-Sou
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : FBI Warns Fake European VCs Are Luring US Startups
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : OCC to 'Look Into' World Liberty's USD1 Depeg, Com
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Venezuela’s sanctions are stablecoins’ proof of co
+  🧠 Batch analyse de 7 articles...
+  ❌ Batch analyse: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Chd91WjJq1XCDJJRkYX1w'}
+  🏁 Classement final (score · médias · âge) :
+     10/10 · 4 média(s) · 0.2h — Mort de Warren Buffett : ses secrets pour de
+     10/10 · 3 média(s) · 0.4h — Guerre en Ukraine: une attaque d'un probable
+     10/10 · 3 média(s) · 0.2h — Présidentielle 2027 : Emmanuel Macron affirm
+     10/10 · 3 média(s) · 0.2h — "J’aimerais en faire davantage" : Emmanuel M
+     10/10 · 3 média(s) · 0.7h — Guerre hybride : deux Russes interpellés et 
+  ⚠️ Histoire échouée : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Chd91rdsF8qP5rvhjhUna'}
+  → 1 sélectionné(s) [business]
+  ❌ Envoi 'Mort de Warren Buffett : ses secrets pou': Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Chd928DVwuZAQMKABbvWD'}
+
+  ── Bilan du cycle (327 s) ──
+     écartés : 5 sujet banal
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         3. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         4. clé 1 × gemini-3.6-flash             🚫 quota
+         5. clé 1 × gemini-3-flash               ⛔ inexistant
+         6. clé 2 × gemini-3.5-flash-lite        ✅
+         7. clé 2 × gemini-3.5-flash-lite        🚫 quota
+         8. clé 2 × gemini-3.1-flash-lite        🚫 quota
+         9. clé 2 × gemini-3.6-flash             🚫 quota
+        10. clé 3 × gemini-3.5-flash-lite        ✅
+        11. clé 1 × gemini-embedding-001         🚫 quota
+        12. clé 2 × gemini-embedding-001         🚫 quota
+        13. clé 3 × gemini-embedding-001         ✅
+        14. clé 3 × gemini-3.5-flash-lite        ✅
+        15. clé 3 × gemini-3.5-flash-lite        ✅
+        16. clé 3 × gemini-3.5-flash-lite        ✅
+        17. clé 3 × gemini-3.5-flash-lite        ✅
+        18. clé 3 × gemini-3.5-flash-lite        ✅
+        19. clé 3 × gemini-3.5-flash-lite        ✅
+        20. clé 3 × gemini-3.5-flash-lite        ✅
+        21. clé 3 × gemini-3.5-flash-lite        ✅
+        22. clé 3 × gemini-3.5-flash-lite        ✅
+        23. clé 3 × gemini-3.5-flash-lite        ✅
+        24. clé 3 × gemini-3.5-flash-lite        ✅
+        25. clé 3 × gemini-3.5-flash-lite        ✅
+        26. clé 3 × gemini-3.5-flash-lite        ✅
+        27. clé 3 × gemini-3.5-flash-lite        ✅
+        28. clé 3 × gemini-3.5-flash-lite        ✅
+        29. clé 3 × gemini-3.5-flash-lite        ✅
+        30. clé 3 × gemini-3.5-flash-lite        ✅
+        31. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        32. clé 3 × gemini-3.1-flash-lite        🚫 quota
+        33. clé 3 × gemini-3.6-flash             🚫 quota
+        34. clé 4 × gemini-3.5-flash-lite        ✅
+        35. clé 4 × gemini-3.5-flash-lite        ✅
+        36. clé 4 × gemini-3.5-flash-lite        ✅
+        37. clé 4 × gemini-3.5-flash-lite        ✅
+        38. clé 4 × gemini-3.5-flash-lite        ✅
+        39. clé 4 × gemini-3.5-flash-lite        🚫 quota
+        40. clé 4 × gemini-3.1-flash-lite        🚫 quota
+        … et 5 autres
+     jamais essayé ce cycle : clé 2 × gemini-3-flash · clé 2 × gemini-2.5-flash-lite · clé 3 × gemini-3-flash · clé 3 × gemini-2.5-flash-lite · clé 4 × gemini-embedding-001 · clé 4 × gemini-3-flash · clé 4 × gemini-2.5-flash-lite · clé 5 × gemini-embedding-001 (+2)
+     clés Gemini : 5/5 disponible(s)
+     texte : 0/15 couple(s) clé+modèle disponible(s)
+     vecteurs : 3/5 couple(s) clé+modèle disponible(s)
+        prochain : clé 3 × gemini-embedding-001
+     vecteurs restants : gemini 001 0
+     modèles écartés (inexistants) : gemini-2.5-flash-lite, gemini-3-flash
+     jetons Gemini : 56,940 entrée · 3,248 sortie
+     ⚠️ 6 appel(s) payés chez Claude (le gratuit n'a pas suffi)
