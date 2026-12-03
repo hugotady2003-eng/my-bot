@@ -1,0 +1,161 @@
+
+[08:15] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  → Scan RSS...
+  ❌ RSS Est Républicain: Remote end closed connection without response
+  📈 50 tendances lues sur trends24.in : #å¬ãã¡ãããã¨ã¯ã¯ã¯ã¯ããã£, Botafogo, ã¨ã¹ãã¼é­ç¾, #IWillAlwaysSaveYou, #MarriedToMyEnemy
+  🔎 « Botafogo » : 1 article(s) frais, le plus récent il y a 0.8 h (Foot Mercato)
+  📋 Modèles de vecteurs du compte : gemini-embedding-001
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 5 → couple suivant
+  ⏭️  « Botafogo » écarté : Information sportive ancienne et erronée.
+  🔎 « Bones Hyland » : 1 article(s) frais, le plus récent il y a 0.6 h (Basket USA)
+  ⏭️  « Bones Hyland » écarté : trop secondaire (2/10)
+  🕐 8h (Paris) — rythme journée (39-81 min · 0 publié(s), 16 restant(s) sur 16.0 h) : 39-81 min
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  📖 1/2 articles lus en 0.8s (30 déjà en cache)
+  📄 10/32 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Jeuxvideo.com · CoinDesk · The Block · Libération · Ouest-France · Sciences et Avenir
+  🛑 Aucun couple clé+modèle disponible pour les vecteurs (0 restant(s))
+  🧩 32 articles → 32 événement(s)
+  🚨 Sujet chaud (breaking, 1 médias) : Présidentielle 2027: Édouard Philippe étrille le s
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 69.0/100 = gravité 8/10 → 36 + frais 1.0h +8 + thème porteur +10 + primeur +5 + portée internationale +10
+  🕒 Âge de l'article : 1.0h (frais ✅)
+  ⏱️ gemini-3.1-flash-lite : 15 requêtes/min atteintes → pause 24 s
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 5 → couple suivant
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.6-flash épuisé sur la clé 5 → couple suivant
+  ❌ Publication sujet chaud échouée : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChePHMZiXo6rjMK77MCwY'}
+  🕒 Sujet chaud mais article ancien (23h) → pas de breaking sur du réchauffé → suivant
+  🚨 Sujet chaud (breaking, 1 médias) : US lawmakers say top Nvidia lawyer contradicted Hu
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 50.0/100 = gravité 8/10 → 36 + frais 2.1h +4 + portée internationale +10
+  🕒 Âge de l'article : 2.1h (frais ✅)
+  ❌ Publication sujet chaud échouée : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChePHbqxaJSbRSYVD34Do'}
+  🚨 Sujet chaud (breaking, 1 médias) : Guerre en Ukraine : en semant la terreur dans le q
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 62.5/100 = gravité 9/10 → 40 + frais 2.8h +4 + portée mondiale +18
+  🕒 Âge de l'article : 2.8h (frais ✅)
+  ❌ Publication sujet chaud échouée : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChePHrDAM748aKbsSsKaB'}
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : Mondiaux de natation : Léon Marchand fait tomber un 
+  🚨 Sujet chaud (breaking, 1 médias) : Inondations dans l’Himalaya : le Népal déclare off
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 71.5/100 = gravité 9/10 → 40 + frais 0.8h +13 + primeur absolue +8 + portée internationale +10
+  🕒 Âge de l'article : 0.8h (frais ✅)
+  ❌ Publication sujet chaud échouée : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChePJ7gLFhasozGAfEySr'}
+  🚨 Sujet chaud (breaking, 1 médias) : Présidentielle 2027 : le second quinquennat Macron
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 75.5/100 = gravité 7/10 → 32 + frais 0.4h +16 + thème porteur +10 + primeur absolue +8 + portée internationale +10
+  🕒 Âge de l'article : 0.4h (frais ✅)
+  ❌ Publication sujet chaud échouée : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChePJMuLF6FsD8HtPe4kW'}
+  🚨 Sujet chaud (breaking, 1 médias) : Disparition de Marion Wagon : le nom du suspect ch
+  ⚠️ Note de gravité hors bornes (77) → ramenée dans 0-10
+  🧮 Score 59.0/100 = gravité 10/10 → 45 + frais 3.4h +4 + thème porteur +10
+  🕒 Âge de l'article : 3.4h (frais ✅)
+  ❌ Publication sujet chaud échouée : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChePJrT56KAJV27nD6xxg'}
+  ⚽ API football-data : 11 match(s) sur 48h, dont France : 0
+  → 32 articles à analyser...
+  ♻️ 9/10 [world] (déjà analysé, cache) : Guerre en Ukraine : en semant la terreur dans le q
+  ♻️ 7/10 [world] (déjà analysé, cache) : L’épisode El Niño record va se poursuivre au moins
+  ♻️ 8/10 [world] (déjà analysé, cache) : Présidentielle 2027: Édouard Philippe étrille le s
+  ♻️ 9/10 [business] (déjà analysé, cache) : À qui ira la fortune colossale de Warren Buffett ?
+  ♻️ 6/10 [sports] (déjà analysé, cache) : Mondiaux de natation : Léon Marchand fait tomber u
+  ♻️ 7/10 [sports] (déjà analysé, cache) : Plus de 500 000 billets vendus en 24 heures : la b
+  ♻️ 7/10 [world] (déjà analysé, cache) : Présidentielle 2027 : le second quinquennat Macron
+  ♻️ 9/10 [world] (déjà analysé, cache) : Inondations dans l’Himalaya : le Népal déclare off
+  ♻️ 7/10 [world] (déjà analysé, cache) : Inondations au Népal : près de 4 000 personnes por
+  ♻️ 8/10 [world] (déjà analysé, cache) : Présidentielle 2027 : Édouard Philippe tacle sèche
+  ♻️ 6/10 [tech] (déjà analysé, cache) : Twitch : Dan Clancy quitte son poste de PDG, sans 
+  ♻️ 8/10 [tech] (déjà analysé, cache) : Contrebande de puces IA : Jensen Huang avoue sous 
+  ♻️ 7/10 [tech] (déjà analysé, cache) : Comment la Chine peut accéder aux puces les plus p
+  ♻️ 8/10 [world] (déjà analysé, cache) : Rubio warns Ukraine war risks spreading into other
+  ♻️ 8/10 [world] (déjà analysé, cache) : German embassy in Kyiv damaged as 25 killed in Rus
+  ♻️ 6/10 [markets] (déjà analysé, cache) : Petrol prices fall 16p in November in biggest mont
+  ♻️ 8/10 [tech] (déjà analysé, cache) : US lawmakers say top Nvidia lawyer contradicted Hu
+  ♻️ 8/10 [world] (déjà analysé, cache) : Iran threatens to retaliate regionwide if its ener
+  ♻️ 7/10 [business] (déjà analysé, cache) : U.S. lawmakers set to vote on shutting Chinese aut
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Japan's Next Technology has sold 1,300 bitcoin in 
+  ♻️ 8/10 [crypto] (déjà analysé, cache) : Bitcoin falls under $57,000 on quantum fears, rene
+  ♻️ 8/10 [business] (déjà analysé, cache) : Trump Media borrowed $450 million from Coinbase an
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : CryptoQuant warns of $50,000 bitcoin, OCC plans to
+  ♻️ 8/10 [ai] (déjà analysé, cache) : OpenAI’s GPT-6.2 Astra Cracked the UK’s Toughest H
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : The Record Bitcoin ETF Exodus Isn’t Entirely What 
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Venezuela’s sanctions are stablecoins’ proof of co
+  ♻️ 9/10 [world] (déjà analysé, cache) : Our 24 favorite Michael Caine performances
+  🧠 Batch analyse de 5 articles...
+  ❌ Batch analyse: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChePKASJibY1PzzBKURhi'}
+  🏁 Classement final (score · médias · âge) :
+     10/10 · 1 média(s) · 0.3h — À qui ira la fortune colossale de Warren Buf
+     10/10 · 3 média(s) · 0.4h — Présidentielle 2027 : le second quinquennat 
+     10/10 · 3 média(s) · 0.3h — Présidentielle 2027 : Édouard Philippe tacle
+     10/10 · 2 média(s) · 0.8h — Inondations dans l’Himalaya : le Népal décla
+     9/10 · 1 média(s) · 0.4h — Trump Media borrowed $450 million from Coinb
+  ⚠️ Histoire échouée : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChePKWRpfMio6MtKZuwnv'}
+  → 1 sélectionné(s) [business]
+  ❌ Envoi 'À qui ira la fortune colossale de Warren': Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChePKmXvYvfWxRBuZyyWk'}
+
+  ── Bilan du cycle (190 s) ──
+     écartés : 1 sujet banal
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         3. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         4. clé 1 × gemini-3.6-flash             🚫 quota
+         5. clé 1 × gemini-3-flash               ⛔ inexistant
+         6. clé 2 × gemini-3.5-flash-lite        🚫 quota
+         7. clé 2 × gemini-3.1-flash-lite        🚫 quota
+         8. clé 2 × gemini-2.5-flash-lite        ⛔ inexistant
+         9. clé 2 × gemini-3.6-flash             🚫 quota
+        10. clé 2 × gemini-3-flash               ⛔ inexistant
+        11. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        12. clé 3 × gemini-3.1-flash-lite        🚫 quota
+        13. clé 3 × gemini-2.5-flash-lite        ⛔ inexistant
+        14. clé 3 × gemini-3.6-flash             🚫 quota
+        15. clé 3 × gemini-3-flash               ⛔ inexistant
+        16. clé 4 × gemini-3.5-flash-lite        🚫 quota
+        17. clé 4 × gemini-3.1-flash-lite        🚫 quota
+        18. clé 4 × gemini-2.5-flash-lite        ⛔ inexistant
+        19. clé 4 × gemini-3.6-flash             🚫 quota
+        20. clé 4 × gemini-3-flash               ⛔ inexistant
+        21. clé 5 × gemini-3.5-flash-lite        🚫 quota
+        22. clé 5 × gemini-3.1-flash-lite        ✅
+        23. clé 5 × gemini-3.1-flash-lite        ✅
+        24. clé 1 × gemini-embedding-001         🚫 quota
+        25. clé 2 × gemini-embedding-001         🚫 quota
+        26. clé 3 × gemini-embedding-001         🚫 quota
+        27. clé 4 × gemini-embedding-001         🚫 quota
+        28. clé 5 × gemini-embedding-001         🚫 quota
+        29. clé 5 × gemini-3.1-flash-lite        ✅
+        30. clé 5 × gemini-3.1-flash-lite        ✅
+        31. clé 5 × gemini-3.1-flash-lite        ✅
+        32. clé 5 × gemini-3.1-flash-lite        ✅
+        33. clé 5 × gemini-3.1-flash-lite        ✅
+        34. clé 5 × gemini-3.1-flash-lite        ✅
+        35. clé 5 × gemini-3.1-flash-lite        ✅
+        36. clé 5 × gemini-3.1-flash-lite        ✅
+        37. clé 5 × gemini-3.1-flash-lite        ✅
+        38. clé 5 × gemini-3.1-flash-lite        🚫 quota
+        39. clé 5 × gemini-3.6-flash             🚫 quota
+     jamais essayé ce cycle : clé 5 × gemini-2.5-flash-lite · clé 5 × gemini-3-flash
+     clés Gemini : 5/5 disponible(s)
+     texte : 0/15 couple(s) clé+modèle disponible(s)
+     vecteurs : 0/5 couple(s) clé+modèle disponible(s)
+     vecteurs restants : gemini 001 784
+     modèles écartés (inexistants) : gemini-2.5-flash-lite, gemini-3-flash
+     jetons Gemini : 2,456 entrée · 269 sortie
+     ⚠️ 10 appel(s) payés chez Claude (le gratuit n'a pas suffi)
