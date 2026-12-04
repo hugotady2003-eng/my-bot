@@ -1,0 +1,196 @@
+
+[07:45] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : VIVANT, #IndianNavyDay, Rams, #ã°ãããã§ã«ã¨ã¯ãªã¹ãã¹, Chivas
+  🔎 « VIVANT » : 1 article(s) frais, le plus récent il y a 13.4 h (Université de Montpellier)
+  📋 Modèles de vecteurs du compte : gemini-embedding-001
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 4 → couple suivant
+  ⏭️  « VIVANT » écarté : Événement universitaire local sans portée nationale
+  🌍 « IndianNavyDay » : aucune reprise en français, source internationale retenue
+  🔎 « Rams » : 1 article(s) frais, le plus récent il y a 2.7 h (Touchdown Actu)
+  ⏭️  « Rams » écarté : trop secondaire (3/10)
+  🔎 « Chivas » : 1 article(s) frais, le plus récent il y a 12.8 h (Foot Mercato)
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 5 → couple suivant
+  ⏭️  « Chivas » écarté : trop secondaire (2/10)
+  🔎 « Mahomes » : 1 article(s) frais, le plus récent il y a 18.6 h (DAZN)
+  ⏭️  « Mahomes » écarté : trop secondaire (2/10)
+  🔎 « Chiefs » : 1 article(s) frais, le plus récent il y a 2.7 h (Touchdown Actu)
+  ⏭️  « Chiefs » écarté : trop secondaire (3/10)
+  🕐 7h (Paris) — rythme journée (41-86 min · 0 publié(s), 16 restant(s) sur 17.0 h) : 41-86 min
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  📖 7/9 articles lus en 1.5s (22 déjà en cache)
+  📄 9/32 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Ouest-France · The Block · CoinDesk · Blockworks
+  🛑 Aucun couple clé+modèle disponible pour les vecteurs (0 restant(s))
+  🧩 32 articles → 32 événement(s)
+  ⏱️ gemini-3.1-flash-lite : 15 requêtes/min atteintes → pause 26 s
+  🚨 Sujet chaud (breaking, 1 médias) : « J’aurais dû être plus prudent » : bousculé par l
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 58.0/100 = gravité 8/10 → 36 + frais 2.3h +4 + portée mondiale +18
+  🕒 Âge de l'article : 2.3h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✂️ Tweet resserré localement (181 → 152 car.)
+  🖼️ 8 image(s) trouvée(s) mais aucune n'a pu être téléchargée
+  🖼️ miniature RSS trop petite, écartée
+  👤 Photo de Jensen Huang (Wikipedia)
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : tech:1
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 1 médias) : "Il n’y a jamais eu autant de provocations" : enli
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 80.5/100 = gravité 7/10 → 32 + frais 0.8h +13 + thème porteur +10 + primeur absolue +8 + portée mondiale +18
+  🕒 Âge de l'article : 0.8h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✂️ Tweet resserré localement (165 → 116 car.)
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : tension:1
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  🕒 Sujet chaud mais article ancien (8h) → pas de breaking sur du réchauffé → suivant
+  ⚪ Écarté (-2, pénalisé par « comment  ») : Pourquoi il faut désactiver et supprimer ce VPN grat
+  🚨 Sujet chaud (breaking, 1 médias) : "Je n'ai fait que mon travail" : Christelle, polic
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 89.0/100 = gravité 9/10 → 40 + frais 1.4h +8 + thème porteur +10 + primeur +5 + ⚡ attentat → plancher 89
+  🕒 Âge de l'article : 1.4h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : tension:0
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  🕒 Sujet chaud mais article ancien (10h) → pas de breaking sur du réchauffé → suivant
+  ⚽ API football-data : 7 match(s) sur 48h, dont France : 0
+  → 32 articles à analyser...
+  ♻️ 8/10 [tech] (déjà analysé, cache) : « J’aurais dû être plus prudent » : bousculé par l
+  ♻️ 9/10 [breaking] (déjà analysé, cache) : "Je n'ai fait que mon travail" : Christelle, polic
+  ♻️ 7/10 [world] (déjà analysé, cache) : "Il n’y a jamais eu autant de provocations" : enli
+  ♻️ 8/10 [ai] (déjà analysé, cache) : Jensen Huang says AI chips were smuggled into Chin
+  ♻️ 8/10 [ai] (déjà analysé, cache) : Jensen Huang says AI chips were smuggled into Chin
+  ♻️ 8/10 [tech] (déjà analysé, cache) : The biggest revelations of Jensen Huang's week in 
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Bitcoin hits two-year low over AI encryption fears
+  ♻️ 8/10 [world] (déjà analysé, cache) : Mapping 150 ship attacks in Strait of Hormuz and b
+  ♻️ 8/10 [tech] (déjà analysé, cache) : ‘You sold out your country’: Six takeaways from th
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Ripple makes XRP Ledger's quantum defenses a 2027 
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Japan's Metaplanet may sell $400 million bitcoin, 
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘
+  ♻️ 7/10 [tech] (déjà analysé, cache) : Trump signs law making data centers pay their own 
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : JPMorgan sees bitcoin short covering, crypto leade
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Mark Cuban says ‘BTC and most of crypto have lost 
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : JPMorgan says bitcoin short covering has begun aft
+  ♻️ 8/10 [ai] (déjà analysé, cache) : Your Coins Are Fine? OpenAI and Anthropic Haven’t 
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : 'Code Red': Coinbase CEO Orders Employees to Accel
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Zcash Pumps as Bitcoin Crashes, With a Quantum-Saf
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Venezuela’s sanctions are stablecoins’ proof of co
+  ♻️ 7/10 [ai] (déjà analysé, cache) : Nvidia CEO Jensen Huang’s credibility takes a beat
+  ♻️ 7/10 [tech] (déjà analysé, cache) : Amazon tightens safety rules after AI toys teach k
+  🧠 Batch analyse de 10 articles...
+  📉 3/10: Trajectoire : AH Africa, le spécialiste du logement abo
+  📉 4/10: Portrait social de la France : les inégalités femmes/ho
+  📉 3/10: BFM et vous: les dons pour le Téléthon peuvent changer 
+  🌍 7/10 sans portée internationale : Comparé à un « Godzilla » climatique, pourquoi l’é
+  📉 5/10: Basket. Coupé en NBA, Killian Hayes de retour en Europe
+  📉 5/10: Quatre jours après son expulsion pour un coup de poing,
+  📉 4/10: "On se croirait dans GTA 6" : aidé par ses trois amis, 
+  📉 5/10: Trop lente hier, trop rapide aujourd’hui : la transitio
+  ✅ 7/10 [tech] mondiale: Pourquoi il faut désactiver et supprimer ce VPN 
+  📉 2/10: "C'est moi qui l'ai pécho" : Claude François furieux co
+  🏁 Classement final (score · médias · âge) :
+     10/10 · 4 média(s) · 2.4h — « J’aurais dû être plus prudent » : bousculé
+     10/10 · 1 média(s) · 1.5h — "Je n'ai fait que mon travail" : Christelle,
+     9/10 · 3 média(s) · 0.8h — JPMorgan sees bitcoin short covering, crypto
+     8/10 · 1 média(s) · 0.2h — Pourquoi il faut désactiver et supprimer ce 
+     9/10 · 2 média(s) · 1.1h — Bitcoin hits two-year low over AI encryption
+  ✂️ Éphéméride resserré (203 → 143 car.)
+  ⚠️ Histoire échouée : 'histoire'
+  → 1 sélectionné(s) [tech]
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✂️ Tweet resserré localement (181 → 152 car.)
+  🖼️ 8 image(s) trouvée(s) mais aucune n'a pu être téléchargée
+  🖼️ miniature RSS trop petite, écartée
+  👤 Photo de Jensen Huang (Wikipedia)
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : tech:1
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  🕒 Âge de l'article à la publication : 2.4h (frais ✅)
+  📤 Upload vidéo sur X...
+  ✅ Vidéo uploadée
+  ❌ Post X échoué : 402 Payment Required
+credits depleted
+  📵 Meta ignoré (réservé aux rendez-vous : decryptage, recap, saviez)
+  ⏸️ Instagram en pause (anti-blocage : min 90 min entre posts)
+  ⚠️ Aucune plateforme n'a publié — sujet NON consommé, réessai au prochain run : « J’aurais dû être plus prudent » : bousculé par les sé
+
+  ── Bilan du cycle (385 s) ──
+     écartés : 1 sujet banal · 1 sans portée internationale
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         3. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         4. clé 1 × gemini-3.6-flash             🚫 quota
+         5. clé 1 × gemini-3-flash               ⛔ inexistant
+         6. clé 2 × gemini-3.5-flash-lite        🚫 quota
+         7. clé 2 × gemini-3.1-flash-lite        🚫 quota
+         8. clé 2 × gemini-2.5-flash-lite        ⛔ inexistant
+         9. clé 2 × gemini-3.6-flash             🚫 quota
+        10. clé 2 × gemini-3-flash               ⛔ inexistant
+        11. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        12. clé 3 × gemini-3.1-flash-lite        🚫 quota
+        13. clé 3 × gemini-2.5-flash-lite        ⛔ inexistant
+        14. clé 3 × gemini-3.6-flash             🚫 quota
+        15. clé 3 × gemini-3-flash               ⛔ inexistant
+        16. clé 4 × gemini-3.5-flash-lite        🚫 quota
+        17. clé 4 × gemini-3.1-flash-lite        🚫 quota
+        18. clé 4 × gemini-2.5-flash-lite        ⛔ inexistant
+        19. clé 4 × gemini-3.6-flash             🚫 quota
+        20. clé 4 × gemini-3-flash               ⛔ inexistant
+        21. clé 5 × gemini-3.5-flash-lite        ✅
+        22. clé 5 × gemini-3.5-flash-lite        ✅
+        23. clé 5 × gemini-3.5-flash-lite        🚫 quota
+        24. clé 5 × gemini-3.1-flash-lite        ✅
+        25. clé 5 × gemini-3.1-flash-lite        ✅
+        26. clé 5 × gemini-3.1-flash-lite        ✅
+        27. clé 1 × gemini-embedding-001         🚫 quota
+        28. clé 2 × gemini-embedding-001         🚫 quota
+        29. clé 3 × gemini-embedding-001         🚫 quota
+        30. clé 4 × gemini-embedding-001         🚫 quota
+        31. clé 5 × gemini-embedding-001         🚫 quota
+        32. clé 5 × gemini-3.1-flash-lite        ✅
+        33. clé 5 × gemini-3.1-flash-lite        ✅
+        34. clé 5 × gemini-3.1-flash-lite        ✅
+        35. clé 5 × gemini-3.1-flash-lite        ✅
+        36. clé 5 × gemini-3.1-flash-lite        ✅
+        37. clé 5 × gemini-3.1-flash-lite        ✅
+        38. clé 5 × gemini-3.1-flash-lite        ✅
+        39. clé 5 × gemini-3.1-flash-lite        ✅
+        40. clé 5 × gemini-3.1-flash-lite        ✅
+        … et 11 autres
+     jamais essayé ce cycle : clé 5 × gemini-3.6-flash · clé 5 × gemini-3-flash · clé 5 × gemini-2.5-flash-lite
+     clés Gemini : 5/5 disponible(s)
+     texte : 2/15 couple(s) clé+modèle disponible(s)
+        prochain : clé 5 × gemini-3.1-flash-lite
+     vecteurs : 0/5 couple(s) clé+modèle disponible(s)
+     vecteurs restants : gemini 001 794
+     modèles écartés (inexistants) : gemini-2.5-flash-lite, gemini-3-flash
+     jetons Gemini : 59,174 entrée · 1,822 sortie
+     ✅ aucun appel payant
