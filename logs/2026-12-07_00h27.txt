@@ -1,0 +1,105 @@
+
+[00:25] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : Betis, Bengals, Browns, Giants, Ø¨ÙØªÙØ³
+  🔎 « Betis » : 1 article(s) frais, le plus récent il y a 1.2 h (L'Équipe)
+  📋 Modèles de vecteurs du compte : gemini-embedding-001
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  ⏭️  « Betis » écarté : trop secondaire (4/10)
+  🔎 « Bengals » : 1 article(s) frais, le plus récent il y a 6.8 h (arsenalsports.ca)
+  ⏭️  « Bengals » écarté : trop secondaire (3/10)
+  🔎 « Browns » : 1 article(s) frais, le plus récent il y a 1.2 h (DAZN)
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  ⏭️  « Browns » écarté : trop secondaire (2/10)
+  🔎 « Giants » : 1 article(s) frais, le plus récent il y a 2.1 h (RDS)
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 3 → couple suivant
+  ⚠️ gemini-3.6-flash (clé 3) : Expecting value: line 1 column 1 (char 0) → couple suivant
+  ⏭️  « Giants » écarté : trop secondaire (2/10)
+  🔎 « Bears » : 1 article(s) frais, le plus récent il y a 1.8 h (DAZN)
+  🚫 gemini-3.6-flash épuisé sur la clé 3 → couple suivant
+  ⏭️  « Bears » écarté : trop secondaire (2/10)
+  🔎 « 49ers » : 1 article(s) frais, le plus récent il y a 1.8 h (DAZN)
+  ⏭️  « 49ers » écarté : trop secondaire (3/10)
+  🌍 « Justin Jefferson » : aucune reprise en français, source internationale retenue
+  🔎 « Justin Jefferson » : 1 article(s) frais, le plus récent il y a 1.4 h (Vikings.com)
+  ⏭️  « Justin Jefferson » écarté : Sport US mineur pour le public francais.
+  📈 1 sujet(s) en tendance trouvé(s) dans l'actualité du jour : #GadiEisenkot
+  📖 29 articles, tous en cache
+  📄 9/29 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Ouest-France · CoinDesk · The Block · Libération · Blockworks
+  🧠 29 vecteurs calculés en 1 appel(s)
+  🧩 29 articles → 5 événement(s), dont 1 suivi(s) par 3 médias ou plus
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : En Israël, Gadi Eisenkot réussit à former un gouvern
+  🚨 Sujet chaud (breaking, 1 médias) : Canicules : le gouvernement annonce un plan de 50 
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 48.0/100 = gravité 8/10 → 36 + frais 5.2h +2 + thème porteur +10
+  🌙 Sujet fort (score 48) mais nuit → il attendra le matin
+  🕒 Sujet chaud mais article ancien (29h) → pas de breaking sur du réchauffé → suivant
+  🚨 Sujet chaud (breaking, 20 médias) : NSA weighs restrictions on AI-powered cryptography
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧠 19 article(s) sur un autre sujet, écartés du dossier : 20 Minutes, Ars Technica, Blockworks, CNBC, Decrypt
+  ✂️ 2 élément(s) écartés — 1 source(s) hors sujet : Ouest-France
+  🧮 Score 84.5/100 = gravité 9/10 → 40 + 20 médias +20 + frais 3.3h +4 + thème porteur +10 + portée internationale +10
+  🧩 6 affirmation(s) : 3 partagée(s) · 0 divergente(s) · 3 exclusive(s)
+      [5m] Des modèles d'IA non publiés d'OpenAI et d'Anthropic ont révélé des faiblesses
+      [3m] La NSA et les laboratoires d'IA ont averti qu'il n'y a pas de menace immédiate
+      [4m] Le gouvernement américain et la NSA appellent à accélérer la transition vers l
+      [1m] ⚡exclusif OpenAI et Anthropic avancent la migration de leurs propres systèmes vers la cr
+      [1m] ⚡exclusif Le gouvernement américain envisage de restreindre ou de prendre le contrôle de
+      [1m] ⚡exclusif Le marché des cryptomonnaies a réagi avec des chutes et une forte volatilité s
+  🌙 Sujet fort (score 84) mais nuit → il attendra le matin
+  ⚽ API football-data : 25 match(s) sur 48h, dont France : 0
+  🌙 Nuit : actualités normales suspendues (seules les alertes vitales passent)
+  → 29 articles à analyser...
+  → Rien à publier.
+
+  ── Bilan du cycle (112 s) ──
+     écartés : 1 sujet banal
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         3. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         4. clé 1 × gemini-3.6-flash             🚫 quota
+         5. clé 1 × gemini-3-flash               ⛔ inexistant
+         6. clé 2 × gemini-3.5-flash-lite        🚫 quota
+         7. clé 2 × gemini-3.1-flash-lite        🚫 quota
+         8. clé 2 × gemini-2.5-flash-lite        ⛔ inexistant
+         9. clé 2 × gemini-3.6-flash             🚫 quota
+        10. clé 2 × gemini-3-flash               ⛔ inexistant
+        11. clé 3 × gemini-3.5-flash-lite        ✅
+        12. clé 3 × gemini-3.5-flash-lite        ✅
+        13. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        14. clé 3 × gemini-3.1-flash-lite        ✅
+        15. clé 3 × gemini-3.1-flash-lite        🚫 quota
+        16. clé 3 × gemini-3.6-flash             ⚠️ Expecting value: line 
+        17. clé 4 × gemini-3.5-flash-lite        ✅
+        18. clé 3 × gemini-3.6-flash             🚫 quota
+        19. clé 4 × gemini-3.5-flash-lite        ✅
+        20. clé 4 × gemini-3.5-flash-lite        ✅
+        21. clé 4 × gemini-3.5-flash-lite        ✅
+        22. clé 1 × gemini-embedding-001         🚫 quota
+        23. clé 2 × gemini-embedding-001         🚫 quota
+        24. clé 3 × gemini-embedding-001         🚫 quota
+        25. clé 4 × gemini-embedding-001         🚫 quota
+        26. clé 5 × gemini-embedding-001         ✅
+        27. clé 4 × gemini-3.5-flash-lite        ✅
+        28. clé 4 × gemini-3.5-flash-lite        ✅
+        29. clé 4 × gemini-3.5-flash-lite        ✅
+     jamais essayé ce cycle : clé 3 × gemini-3-flash · clé 3 × gemini-2.5-flash-lite · clé 4 × gemini-3-flash · clé 4 × gemini-2.5-flash-lite · clé 4 × gemini-3.1-flash-lite · clé 4 × gemini-3.6-flash · clé 5 × gemini-3-flash · clé 5 × gemini-2.5-flash-lite (+3)
+     clés Gemini : 5/5 disponible(s)
+     texte : 6/15 couple(s) clé+modèle disponible(s)
+        prochain : clé 4 × gemini-3.5-flash-lite
+     vecteurs : 1/5 couple(s) clé+modèle disponible(s)
+        prochain : clé 5 × gemini-embedding-001
+     vecteurs restants : gemini 001 0
+     modèles écartés (inexistants) : gemini-2.5-flash-lite, gemini-3-flash
+     jetons Gemini : 8,041 entrée · 866 sortie
+     ✅ aucun appel payant
