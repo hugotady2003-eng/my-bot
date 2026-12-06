@@ -1,0 +1,101 @@
+
+[00:35] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : Betis, Josh Allen, Correa, River, Joe Milton
+  🔎 « Betis » : 1 article(s) frais, le plus récent il y a 1.4 h (L'Équipe)
+  📋 Modèles de vecteurs du compte : gemini-embedding-001
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 3 → couple suivant
+  ⚠️ gemini-3.6-flash (clé 3) : Unterminated string starting at: line 1 column 2 (char 1) → couple suivant
+  ⏭️  « Betis » écarté : trop secondaire (4/10)
+  🔎 « River » : 1 article(s) frais, le plus récent il y a 3.4 h (France sire)
+  🚫 gemini-3.6-flash épuisé sur la clé 3 → couple suivant
+  ⏭️  « River » écarté : Vente hippique spécialisée sans portée générale.
+  🌍 « Joe Milton » : aucune reprise en français, source internationale retenue
+  🔎 « Joe Milton » : 1 article(s) frais, le plus récent il y a 7.3 h (Bleeding Green Nation)
+  ⏭️  « Joe Milton » écarté : Avis subjectif sans fait nouveau marquant en France.
+  🔎 « Bills » : 1 article(s) frais, le plus récent il y a 15.1 h (L'Équipe)
+  ⏭️  « Bills » écarté : Portrait sportif sans nouvel événement marquant.
+  🔎 « Bengals » : 1 article(s) frais, le plus récent il y a 7.0 h (arsenalsports.ca)
+  ⏭️  « Bengals » écarté : Match de saison régulière de NFL sans enjeu majeur
+  📖 29 articles, tous en cache
+  📄 9/29 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Ouest-France · CoinDesk · The Block · Libération · Blockworks
+  🧠 29 vecteurs calculés en 1 appel(s)
+  🧩 29 articles → 5 événement(s), dont 1 suivi(s) par 3 médias ou plus
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : En Israël, Gadi Eisenkot réussit à former un gouvern
+  🚨 Sujet chaud (breaking, 1 médias) : Canicules : le gouvernement annonce un plan de 50 
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 48.0/100 = gravité 8/10 → 36 + frais 5.4h +2 + thème porteur +10
+  🌙 Sujet fort (score 48) mais nuit → il attendra le matin
+  🕒 Sujet chaud mais article ancien (29h) → pas de breaking sur du réchauffé → suivant
+  🚨 Sujet chaud (breaking, 20 médias) : NSA weighs restrictions on AI-powered cryptography
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧠 18 article(s) sur un autre sujet, écartés du dossier : 20 Minutes, Ars Technica, Blockworks, CNBC, Decrypt
+  ✂️ 3 élément(s) écartés — 2 source(s) hors sujet : Ouest-France, The Block
+  🧮 Score 84.5/100 = gravité 9/10 → 40 + 20 médias +20 + frais 3.4h +4 + thème porteur +10 + portée internationale +10
+  🧩 7 affirmation(s) : 4 partagée(s) · 0 divergente(s) · 3 exclusive(s)
+      [5m] Des modèles d'intelligence artificielle non publiés de Google, OpenAI et Anthr
+      [4m] La NSA et le gouvernement américain demandent une transition accélérée vers la
+      [3m] Ces découvertes de failles cryptographiques ne constituent pas une menace immé
+      [1m] ⚡exclusif Le gouvernement américain envisage de restreindre ou de prendre le contrôle de
+      [2m] Les courbes elliptiques et EdDSA font partie des standards désignés comme prio
+      [1m] ⚡exclusif OpenAI et Anthropic prévoient d'accélérer la migration de leurs propres systèm
+      [1m] ⚡exclusif Le marché des cryptomonnaies a réagi négativement avec une baisse brutale et u
+  🌙 Sujet fort (score 84) mais nuit → il attendra le matin
+  ⚽ API football-data : 25 match(s) sur 48h, dont France : 0
+  🌙 Nuit : actualités normales suspendues (seules les alertes vitales passent)
+  → 29 articles à analyser...
+  → Rien à publier.
+
+  ── Bilan du cycle (44 s) ──
+     écartés : 1 sujet banal
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         3. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         4. clé 1 × gemini-3.6-flash             🚫 quota
+         5. clé 1 × gemini-3-flash               ⛔ inexistant
+         6. clé 2 × gemini-3.5-flash-lite        🚫 quota
+         7. clé 2 × gemini-3.1-flash-lite        🚫 quota
+         8. clé 2 × gemini-2.5-flash-lite        ⛔ inexistant
+         9. clé 2 × gemini-3.6-flash             🚫 quota
+        10. clé 2 × gemini-3-flash               ⛔ inexistant
+        11. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        12. clé 3 × gemini-3.1-flash-lite        🚫 quota
+        13. clé 3 × gemini-2.5-flash-lite        ⛔ inexistant
+        14. clé 3 × gemini-3.6-flash             ⚠️ Unterminated string st
+        15. clé 3 × gemini-3-flash               ⛔ inexistant
+        16. clé 4 × gemini-3.5-flash-lite        ✅
+        17. clé 3 × gemini-3.6-flash             🚫 quota
+        18. clé 4 × gemini-3.5-flash-lite        ✅
+        19. clé 4 × gemini-3.5-flash-lite        ✅
+        20. clé 4 × gemini-3.5-flash-lite        ✅
+        21. clé 4 × gemini-3.5-flash-lite        ✅
+        22. clé 1 × gemini-embedding-001         🚫 quota
+        23. clé 2 × gemini-embedding-001         🚫 quota
+        24. clé 3 × gemini-embedding-001         🚫 quota
+        25. clé 4 × gemini-embedding-001         🚫 quota
+        26. clé 5 × gemini-embedding-001         ✅
+        27. clé 4 × gemini-3.5-flash-lite        ✅
+        28. clé 4 × gemini-3.5-flash-lite        ✅
+        29. clé 4 × gemini-3.5-flash-lite        ✅
+     jamais essayé ce cycle : clé 4 × gemini-3.1-flash-lite · clé 4 × gemini-3-flash · clé 4 × gemini-2.5-flash-lite · clé 4 × gemini-3.6-flash · clé 5 × gemini-3.1-flash-lite · clé 5 × gemini-3-flash · clé 5 × gemini-2.5-flash-lite · clé 5 × gemini-3.5-flash-lite (+1)
+     clés Gemini : 5/5 disponible(s)
+     texte : 6/15 couple(s) clé+modèle disponible(s)
+        prochain : clé 4 × gemini-3.5-flash-lite
+     vecteurs : 1/5 couple(s) clé+modèle disponible(s)
+        prochain : clé 5 × gemini-embedding-001
+     vecteurs restants : gemini 001 0
+     modèles écartés (inexistants) : gemini-2.5-flash-lite, gemini-3-flash
+     jetons Gemini : 7,332 entrée · 864 sortie
+     ✅ aucun appel payant
