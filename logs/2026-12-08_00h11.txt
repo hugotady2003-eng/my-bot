@@ -1,0 +1,104 @@
+
+[00:10] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  → Scan RSS...
+  ❌ RSS L'Express: got more than 100 headers
+  📈 50 tendances lues sur trends24.in : Ø§ÙÙÙØ§Ù, #ImACeleb, Ø®Ø§ÙØ¯ Ø¹ÙØ³Ù, #ããã¾ããã¬ã, Ø§ÙØ²Ø§ØºÙ
+  🌍 « ImACeleb » : aucune reprise en français, source internationale retenue
+  🌍 « Ø®Ø§ÙØ¯ Ø¹ÙØ³Ù » : aucune reprise en français, source internationale retenue
+  🌍 « ããã¾ããã¬ã » : aucune reprise en français, source internationale retenue
+  📈 1 sujet(s) en tendance trouvé(s) dans l'actualité du jour : #Tesla
+  📋 Modèles de vecteurs du compte : gemini-embedding-001
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  📖 3/4 articles lus en 0.8s (21 déjà en cache)
+  📄 5/25 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Ouest-France · CoinDesk · Blockworks
+  🧠 25 vecteurs calculés en 1 appel(s)
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  🧠 Même événement (jugé) : « NASA’s First Roman Space Telescope Ima… »
+  🧩 25 articles → 15 événement(s), dont 2 suivi(s) par 3 médias ou plus
+  🕒 Sujet chaud mais article ancien (8h) → pas de breaking sur du réchauffé → suivant
+  🚨 Sujet chaud (breaking, 6 médias) : "Tout simplement captivant": la Nasa dévoile les p
+  🧠 2 article(s) sur un autre sujet, écartés du dossier : Blockworks, La Dépêche
+  🧮 Score 60.5/100 = gravité 7/10 → 32 + 6 médias +11 + frais 2.0h +8 + portée internationale +10
+  🧩 8 affirmation(s) : 5 partagée(s) · 0 divergente(s) · 3 exclusive(s)
+      [4m] La NASA a dévoilé les premières images capturées par le télescope spatial Nanc
+      [2m] Le télescope Roman a été lancé dans l'espace le 30 août.
+      [3m] L'objectif principal du télescope est de cartographier l'univers et d'étudier 
+      [3m] Les images dévoilées incluent la nébuleuse de la Carène, le Grand nuage de Mag
+      [1m] ⚡exclusif Le télescope a été nommé en l'honneur de Nancy Grace Roman, surnommée la mère 
+      [1m] ⚡exclusif Le développement du télescope a duré plus d'une décennie pour un coût supérieu
+      [1m] ⚡exclusif Les images ont été présentées lors de la réunion annuelle de l'American Geophy
+      [2m] Le télescope est capable de capturer des images avec une résolution dépassant 
+  🌙 Sujet fort (score 60) mais nuit → il attendra le matin
+  🚨 Sujet chaud (breaking, 6 médias) : Présidentielle 2027 : "C'est dangereux pour nous".
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 65.0/100 = gravité 8/10 → 36 + 6 médias +11 + frais 2.0h +8 + portée internationale +10
+  🧩 6 affirmation(s) : 4 partagée(s) · 0 divergente(s) · 2 exclusive(s)
+      [4m] La NASA a dévoilé les premières images prises par le télescope spatial Nancy G
+      [2m] Le télescope Roman a été lancé dans l'espace le 30 août.
+      [3m] Le télescope Roman a pour mission d'étudier la matière noire, l'énergie noire 
+      [3m] Les images incluent la nébuleuse de la Carène, le Grand nuage de Magellan et l
+      [1m] ⚡exclusif Le développement du télescope a coûté plus de 4 milliards de dollars.
+      [1m] ⚡exclusif Les images ont été présentées lors de la réunion annuelle de l'American Geophy
+  🌙 Sujet fort (score 65) mais nuit → il attendra le matin
+  ⚪ Écarté (-2, pénalisé par « comment  ») : Voici comment Google Chrome va forcer tous les sites
+  🚨 Sujet chaud (breaking, 4 médias) : Quantum-safe bitcoin payments now cost about $1, d
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧠 4 article(s) sur un autre sujet, écartés du dossier : CNBC, CoinDesk, Decrypt, OpenAI
+  🧮 Score 60.5/100 = gravité 7/10 → 32 + 4 médias +7 + frais 3.3h +4 + portée mondiale +18
+  🌙 Sujet fort (score 60) mais nuit → il attendra le matin
+  🚨 Sujet chaud (breaking, 4 médias) : Bitcoin OG Who Called Craig Wright a Fraud Moves $
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 56.0/100 = gravité 6/10 → 27 + 4 médias +7 + frais 3.3h +4 + portée mondiale +18
+  🌙 Sujet fort (score 56) mais nuit → il attendra le matin
+  🕒 Sujet chaud mais article ancien (8h) → pas de breaking sur du réchauffé → suivant
+  ⚽ API football-data : 4 match(s) sur 48h, dont France : 0
+  🌙 Nuit : actualités normales suspendues (seules les alertes vitales passent)
+  → 25 articles à analyser...
+  → Rien à publier.
+
+  ── Bilan du cycle (47 s) ──
+     écartés : 1 sujet banal
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-embedding-001         🚫 quota
+         2. clé 2 × gemini-embedding-001         🚫 quota
+         3. clé 3 × gemini-embedding-001         🚫 quota
+         4. clé 4 × gemini-embedding-001         ✅
+         5. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         6. clé 1 × gemini-3.1-flash-lite        ✅
+         7. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         8. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         9. clé 1 × gemini-3.6-flash             🚫 quota
+        10. clé 1 × gemini-3-flash               ⛔ inexistant
+        11. clé 2 × gemini-3.5-flash-lite        🚫 quota
+        12. clé 2 × gemini-3.1-flash-lite        🚫 quota
+        13. clé 2 × gemini-2.5-flash-lite        ⛔ inexistant
+        14. clé 2 × gemini-3.6-flash             🚫 quota
+        15. clé 2 × gemini-3-flash               ⛔ inexistant
+        16. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        17. clé 3 × gemini-3.1-flash-lite        ✅
+        18. clé 3 × gemini-3.1-flash-lite        ✅
+        19. clé 3 × gemini-3.1-flash-lite        ✅
+        20. clé 3 × gemini-3.1-flash-lite        ✅
+        21. clé 3 × gemini-3.1-flash-lite        ✅
+        22. clé 3 × gemini-3.1-flash-lite        ✅
+        23. clé 3 × gemini-3.1-flash-lite        ✅
+     jamais essayé ce cycle : clé 3 × gemini-3.6-flash · clé 3 × gemini-3-flash · clé 3 × gemini-2.5-flash-lite · clé 4 × gemini-3.6-flash · clé 4 × gemini-3.5-flash-lite · clé 4 × gemini-3-flash · clé 4 × gemini-2.5-flash-lite · clé 4 × gemini-3.1-flash-lite (+6)
+     clés Gemini : 5/5 disponible(s)
+     texte : 8/15 couple(s) clé+modèle disponible(s)
+        prochain : clé 3 × gemini-3.1-flash-lite
+     vecteurs : 2/5 couple(s) clé+modèle disponible(s)
+        prochain : clé 4 × gemini-embedding-001
+     vecteurs restants : gemini 001 0
+     modèles écartés (inexistants) : gemini-2.5-flash-lite, gemini-3-flash
+     jetons Gemini : 7,810 entrée · 1,303 sortie
+     ✅ aucun appel payant
