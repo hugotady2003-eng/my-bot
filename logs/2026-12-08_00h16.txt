@@ -1,0 +1,81 @@
+
+[00:15] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  → Scan RSS...
+  ❌ RSS L'Express: got more than 100 headers
+  📈 50 tendances lues sur trends24.in : Ø§ÙÙÙØ§Ù, #ImACeleb, Ø®Ø§ÙØ¯ Ø¹ÙØ³Ù, #ããã¾ããã¬ã, Ø§ÙØ²Ø§ØºÙ
+  🌍 « ImACeleb » : aucune reprise en français, source internationale retenue
+  🌍 « Ø®Ø§ÙØ¯ Ø¹ÙØ³Ù » : aucune reprise en français, source internationale retenue
+  🌍 « ããã¾ããã¬ã » : aucune reprise en français, source internationale retenue
+  📈 1 sujet(s) en tendance trouvé(s) dans l'actualité du jour : #Tesla
+  📖 3/3 articles lus en 0.8s (23 déjà en cache)
+  📄 5/26 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Ouest-France · CoinDesk · Blockworks
+  📋 Modèles de vecteurs du compte : gemini-embedding-001
+  🧠 26 vecteurs calculés en 1 appel(s)
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  🧩 26 articles → 16 événement(s), dont 2 suivi(s) par 3 médias ou plus
+  🕒 Sujet chaud mais article ancien (8h) → pas de breaking sur du réchauffé → suivant
+  🚨 Sujet chaud (breaking, 4 médias) : La Nasa dévoile les premières images de son nouvea
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  🧠 4 article(s) sur un autre sujet, écartés du dossier : La Dépêche, NASA, Ouest-France
+  🧮 Score 64.5/100 = gravité 7/10 → 32 + 4 médias +7 + frais 0.4h +16 + portée internationale +10
+  🌙 Sujet fort (score 64) mais nuit → il attendra le matin
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : "C'est une bonne nouvelle pour nous": Sarah Knafo es
+  🚨 Sujet chaud (breaking, 4 médias) : Présidentielle 2027 : "C'est dangereux pour nous".
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 69.0/100 = gravité 8/10 → 36 + 4 médias +7 + frais 0.4h +16 + portée internationale +10
+  🌙 Sujet fort (score 69) mais nuit → il attendra le matin
+  ⚪ Écarté (-2, pénalisé par « comment  ») : Voici comment Google Chrome va forcer tous les sites
+  🚨 Sujet chaud (breaking, 5 médias) : Quantum-safe bitcoin payments now cost about $1, d
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧠 5 article(s) sur un autre sujet, écartés du dossier : Blockworks, CNBC, CoinDesk, Decrypt, OpenAI
+  🧮 Score 62.5/100 = gravité 7/10 → 32 + 5 médias +11 + frais 4.1h +2 + portée mondiale +18
+  🌙 Sujet fort (score 62) mais nuit → il attendra le matin
+  🚨 Sujet chaud (breaking, 5 médias) : Bitcoin OG Who Called Craig Wright a Fraud Moves $
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 58.0/100 = gravité 6/10 → 27 + 5 médias +11 + frais 4.1h +2 + portée mondiale +18
+  🌙 Sujet fort (score 58) mais nuit → il attendra le matin
+  🕒 Sujet chaud mais article ancien (8h) → pas de breaking sur du réchauffé → suivant
+  ⚽ API football-data : 4 match(s) sur 48h, dont France : 0
+  🌙 Nuit : actualités normales suspendues (seules les alertes vitales passent)
+  → 26 articles à analyser...
+  → Rien à publier.
+
+  ── Bilan du cycle (51 s) ──
+     écartés : 2 sujet banal
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-embedding-001         🚫 quota
+         2. clé 2 × gemini-embedding-001         🚫 quota
+         3. clé 3 × gemini-embedding-001         🚫 quota
+         4. clé 4 × gemini-embedding-001         ✅
+         5. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         6. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         7. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         8. clé 1 × gemini-3.6-flash             🚫 quota
+         9. clé 1 × gemini-3-flash               ⛔ inexistant
+        10. clé 2 × gemini-3.5-flash-lite        ✅
+        11. clé 2 × gemini-3.5-flash-lite        🚫 quota
+        12. clé 2 × gemini-3.1-flash-lite        ✅
+        13. clé 2 × gemini-3.1-flash-lite        ✅
+        14. clé 2 × gemini-3.1-flash-lite        🚫 quota
+        15. clé 2 × gemini-3.6-flash             🚫 quota
+        16. clé 3 × gemini-3.5-flash-lite        ✅
+        17. clé 3 × gemini-3.5-flash-lite        ✅
+     jamais essayé ce cycle : clé 2 × gemini-3-flash · clé 2 × gemini-2.5-flash-lite · clé 3 × gemini-3-flash · clé 3 × gemini-3.1-flash-lite · clé 3 × gemini-2.5-flash-lite · clé 3 × gemini-3.6-flash · clé 4 × gemini-3-flash · clé 4 × gemini-3.5-flash-lite (+9)
+     clés Gemini : 5/5 disponible(s)
+     texte : 9/15 couple(s) clé+modèle disponible(s)
+        prochain : clé 3 × gemini-3.5-flash-lite
+     vecteurs : 2/5 couple(s) clé+modèle disponible(s)
+        prochain : clé 4 × gemini-embedding-001
+     vecteurs restants : gemini 001 0
+     modèles écartés (inexistants) : gemini-2.5-flash-lite, gemini-3-flash
+     jetons Gemini : 2,108 entrée · 71 sortie
+     ✅ aucun appel payant
