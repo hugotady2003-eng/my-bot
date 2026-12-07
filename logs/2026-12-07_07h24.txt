@@ -1,0 +1,193 @@
+
+[07:21] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  → Scan RSS...
+  ❌ RSS L'Express: got more than 100 headers
+  📈 50 tendances lues sur trends24.in : Chivas, #WilliamEstConcertD3, WILLIAMEST LEGENDARY, Steelers, Texans
+  🔎 « Chivas » : 1 article(s) frais, le plus récent il y a 11.4 h (Paris Sportifs LeFigaro)
+  📋 Modèles de vecteurs du compte : gemini-embedding-001
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 4 → couple suivant
+  ⏭️  « Chivas » écarté : Match de football lointain et sans enjeu national.
+  🌍 « Steelers » : aucune reprise en français, source internationale retenue
+  🔎 « Steelers » : 1 article(s) frais, le plus récent il y a 2.1 h (Steelers.com)
+  ⏭️  « Steelers » écarté : trop secondaire (1/10)
+  🔎 « Texans » : 1 article(s) frais, le plus récent il y a 2.1 h (Touchdown Actu)
+  ⏭️  « Texans » écarté : trop secondaire (3/10)
+  ⚠️ Embedding indisponible (quota texte épuisé) → comparaison par mots-clés
+  🕐 7h (Paris) — rythme journée (41-86 min · 0 publié(s), 16 restant(s) sur 17.0 h) : 41-86 min
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  📖 6/7 articles lus en 1.1s (25 déjà en cache)
+  📄 6/32 article(s) sans corps lisible → recoupement sur titre et résumé seuls : CoinDesk · The Block · Ouest-France · Blockworks
+  🛑 Aucun couple clé+modèle disponible pour les vecteurs (0 restant(s))
+  🧩 32 articles → 32 événement(s)
+  ⏱️ gemini-3.5-flash-lite : 15 requêtes/min atteintes → pause 48 s
+  🚨 Sujet chaud (breaking, 1 médias) : Vincent Bolloré : « Ce procès, c’est déjà une vict
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 59.0/100 = gravité 8/10 → 36 + frais 1.4h +8 + thème porteur +10 + primeur +5
+  🕒 Âge de l'article : 1.4h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : sobre:0
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 1 médias) : « La guerre en Ukraine aggrave les séquelles démog
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 67.0/100 = gravité 8/10 → 36 + frais 1.7h +8 + primeur +5 + portée mondiale +18
+  🕒 Âge de l'article : 1.7h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  🖼️ 8 image(s) trouvée(s) mais aucune n'a pu être téléchargée
+  🖼️ miniature RSS trop petite, écartée
+  👤 Photo de Vladimir Poutine (Wikipedia)
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🕒 Sujet chaud mais article ancien (11h) → pas de breaking sur du réchauffé → suivant
+  🚨 Sujet chaud (breaking, 1 médias) : Ce sera le chantier du siècle, Emmanuel Macron va 
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 67.0/100 = gravité 8/10 → 36 + frais 0.9h +13 + primeur absolue +8 + portée internationale +10
+  🕒 Âge de l'article : 0.9h (frais ✅)
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : sobre:1
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 1 médias) : Le F-16 qui s'est crashé près du détroit d'Ormuz a
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 70.0/100 = gravité 8/10 → 36 + frais 0.2h +16 + primeur absolue +8 + portée internationale +10
+  🕒 Âge de l'article : 0.2h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✂️ Tweet resserré localement (238 → 195 car.)
+  ⚠️ gemini-2.5-flash-image indisponible (quota image épuisé)
+  ⚠️ gemini-3.1-flash-image indisponible (quota image épuisé)
+  🗓️ Aucun modèle d'image disponible → génération suspendue jusqu'à demain
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 1 médias) : Disparition du vol MH370 : "La plus forte probabil
+  🧮 Score 79.5/100 = gravité 7/10 → 32 + frais 0.1h +16 + imprévu 6/10 +4 + thème porteur +10 + primeur absolue +8 + portée internationale +10
+  🕒 Âge de l'article : 0.1h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  ⚽ API football-data : 4 match(s) sur 48h, dont France : 0
+  → 32 articles à analyser...
+  ♻️ 8/10 [world] (déjà analysé, cache) : En Israël, Gadi Eisenkot réussit à former un gouve
+  ♻️ 8/10 [world] (déjà analysé, cache) : « La guerre en Ukraine aggrave les séquelles démog
+  ♻️ 8/10 [world] (déjà analysé, cache) : Le F-16 qui s'est crashé près du détroit d'Ormuz a
+  ♻️ 8/10 [world] (déjà analysé, cache) : Vincent Bolloré : « Ce procès, c’est déjà une vict
+  ♻️ 7/10 [world] (déjà analysé, cache) : Disparition du vol MH370 : "La plus forte probabil
+  ♻️ 6/10 [markets] (déjà analysé, cache) : Pour Nvidia, le cauchemar est loin d’être fini
+  ♻️ 8/10 [business] (déjà analysé, cache) : Ce sera le chantier du siècle, Emmanuel Macron va 
+  ♻️ 6/10 [tech] (déjà analysé, cache) : Des cryptographes devinent ce que l’IA aurait cass
+  ♻️ 7/10 [gaming] (déjà analysé, cache) : Fortnite Infinité : Invasion de matchs, vue à la p
+  ♻️ 6/10 [world] (déjà analysé, cache) : Eisenkot says he is ready to form Israeli governme
+  ♻️ 7/10 [world] (déjà analysé, cache) : 'They hate you', Zelensky warns UK about Russia
+  ♻️ 7/10 [world] (déjà analysé, cache) : U.S. says it disabled tanker trying to run Iran bl
+  ♻️ 8/10 [crypto] (déjà analysé, cache) : Bitcoin rebounds past $46,000 as AI labs calm encr
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Bitcoin jumps 2% after steepest weekly slide since
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : U.K. Highstreet lender Lloyds Bank joins the FCA’s
+  ♻️ 6/10 [tech] (déjà analysé, cache) : NSA mulls restrictions on AI-powered cryptography 
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Cryptography behind Tornado Cash can ‘no longer be
+  ♻️ 8/10 [crypto] (déjà analysé, cache) : Spot bitcoin ETFs shed $1.8 billion in second-larg
+  ♻️ 9/10 [ai] (déjà analysé, cache) : NSA weighs restrictions on AI-powered cryptography
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : This a16z-Backed Project Says It Can Shield Bitcoi
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Tornado Cash Users Told to 'Calmly' Withdraw Funds
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Venezuela’s sanctions are stablecoins’ proof of co
+  ♻️ 7/10 [ai] (déjà analysé, cache) : Joint statement from OpenAI and Anthropic on recen
+  ♻️ 7/10 [tech] (déjà analysé, cache) : Attorney General Todd Blanche doesn’t think Nvidia
+  ♻️ 6/10 [tech] (déjà analysé, cache) : Trump reportedly used TikTok settlement to fund DC
+  ♻️ 9/10 [space] (déjà analysé, cache) : US official: China tested a new kind of space weap
+  🧠 Batch analyse de 6 articles...
+  📉 2/10: Trajectoire : Pioniq, la batterie durable de demain - 0
+  ✅ 7/10 [sports] mondiale: NBA. Cinquième défaite consécutive pour les New 
+  ✅ 7/10 [world] large: Le documentaire primé à Venise « NAZA », qui acc
+  📉 3/10: Douche froide après l’échec des parlementaires à se met
+  🌍 7/10 sans portée internationale : Jean-Pierre Foucault révèle enfin quand il quitter
+  📉 4/10: Athletic Bilbao vs Real Madrid ends in draw as Atletico
+  🏁 Classement final (score · médias · âge) :
+     10/10 · 2 média(s) · 0.2h — Spot bitcoin ETFs shed $1.8 billion in secon
+     10/10 · 1 média(s) · 0.1h — NBA. Cinquième défaite consécutive pour les 
+     9/10 · 1 média(s) · 0.2h — Le F-16 qui s'est crashé près du détroit d'O
+     9/10 · 1 média(s) · 0.9h — Ce sera le chantier du siècle, Emmanuel Macr
+     9/10 · 2 média(s) · 0.9h — Bitcoin jumps 2% after steepest weekly slide
+  📜 Aucun événement assez connu — skip.
+  → 1 sélectionné(s) [crypto]
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✂️ Tweet resserré localement (205 → 172 car.)
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  🕒 Âge de l'article à la publication : 0.2h (frais ✅)
+  ❌ Post X échoué : 402 Payment Required
+credits depleted
+  📵 Meta ignoré (réservé aux rendez-vous : decryptage, recap, saviez)
+  ⏸️ Instagram en pause (anti-blocage : min 90 min entre posts)
+  ⚠️ Aucune plateforme n'a publié — sujet NON consommé, réessai au prochain run : Spot bitcoin ETFs shed $1.8 billion in second-largest w
+
+  ── Bilan du cycle (202 s) ──
+     écartés : 1 sans portée internationale
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         3. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         4. clé 1 × gemini-3.6-flash             🚫 quota
+         5. clé 1 × gemini-3-flash               ⛔ inexistant
+         6. clé 2 × gemini-3.5-flash-lite        🚫 quota
+         7. clé 2 × gemini-3.1-flash-lite        🚫 quota
+         8. clé 2 × gemini-2.5-flash-lite        ⛔ inexistant
+         9. clé 2 × gemini-3.6-flash             🚫 quota
+        10. clé 2 × gemini-3-flash               ⛔ inexistant
+        11. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        12. clé 3 × gemini-3.1-flash-lite        🚫 quota
+        13. clé 3 × gemini-2.5-flash-lite        ⛔ inexistant
+        14. clé 3 × gemini-3.6-flash             🚫 quota
+        15. clé 3 × gemini-3-flash               ⛔ inexistant
+        16. clé 4 × gemini-3.5-flash-lite        🚫 quota
+        17. clé 4 × gemini-3.1-flash-lite        🚫 quota
+        18. clé 4 × gemini-2.5-flash-lite        ⛔ inexistant
+        19. clé 4 × gemini-3.6-flash             🚫 quota
+        20. clé 4 × gemini-3-flash               ⛔ inexistant
+        21. clé 5 × gemini-3.5-flash-lite        ✅
+        22. clé 5 × gemini-3.5-flash-lite        ✅
+        23. clé 5 × gemini-3.5-flash-lite        ✅
+        24. clé 2 × gemini-embedding-001         🚫 quota
+        25. clé 3 × gemini-embedding-001         🚫 quota
+        26. clé 4 × gemini-embedding-001         🚫 quota
+        27. clé 5 × gemini-embedding-001         🚫 quota
+        28. clé 5 × gemini-3.5-flash-lite        ✅
+        29. clé 5 × gemini-3.5-flash-lite        ✅
+        30. clé 5 × gemini-3.5-flash-lite        ✅
+        31. clé 5 × gemini-3.5-flash-lite        ✅
+        32. clé 5 × gemini-3.5-flash-lite        ✅
+        33. clé 5 × gemini-3.5-flash-lite        ✅
+        34. clé 5 × gemini-3.5-flash-lite        ✅
+        35. clé 5 × gemini-3.5-flash-lite        ✅
+        36. clé 5 × gemini-3.5-flash-lite        ✅
+        37. clé 5 × gemini-3.5-flash-lite        ✅
+        38. clé 5 × gemini-3.5-flash-lite        ✅
+        39. clé 5 × gemini-3.5-flash-lite        ✅
+        40. clé 5 × gemini-3.5-flash-lite        ✅
+        … et 10 autres
+     jamais essayé ce cycle : clé 1 × gemini-embedding-001 · clé 5 × gemini-2.5-flash-lite · clé 5 × gemini-3.6-flash · clé 5 × gemini-3.1-flash-lite · clé 5 × gemini-3-flash
+     clés Gemini : 5/5 disponible(s)
+     texte : 3/15 couple(s) clé+modèle disponible(s)
+        prochain : clé 5 × gemini-3.5-flash-lite
+     vecteurs : 0/5 couple(s) clé+modèle disponible(s)
+     vecteurs restants : gemini 001 793
+     modèles écartés (inexistants) : gemini-2.5-flash-lite, gemini-3-flash
+     jetons Gemini : 80,319 entrée · 2,010 sortie
+     ✅ aucun appel payant
