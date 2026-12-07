@@ -1,0 +1,235 @@
+
+[14:19] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  💾 Décryptage réutilisé (déjà généré aujourd'hui, 0 coût)
+  🖼️ 8 image(s) trouvée(s) mais aucune n'a pu être téléchargée
+  🖼️ pas de miniature RSS fournie par le flux
+  🖼️ Aucune vraie photo exploitable pour cet article
+  ⚠️ Décryptage reporté (aucune image) — le run continue.
+  📋 Modèles de vecteurs du compte : gemini-embedding-001
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  ⚠️ gemini-3.6-flash (clé 1) : Unterminated string starting at: line 1 column 34 (char 33) → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  ⚠️ gemini-2.5-flash-image indisponible (quota image épuisé)
+  ⚠️ gemini-3.1-flash-image indisponible (quota image épuisé)
+  🗓️ Aucun modèle d'image disponible → génération suspendue jusqu'à demain
+  🖼️ Image libre trouvée sur Commons « cardboard milk carton »
+  ⏱️ vision : API indisponible (503) → nouvelle tentative dans 8 s
+  ❌ Post X échoué : 402 Payment Required
+credits depleted
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ❌ Sondage X échoué : 402 Payment Required
+credits depleted
+  ❌ Post Facebook échoué : HTTP Error 400: Bad Request | détail : {"error":{"message":"Error validating access token: Session has expired on Tuesday, 21-Jul-26 10:00:00 PDT. The current time is Monday, 07-Dec-26 05:20:31 PST.","type":"OAuthException","code":190,"error_subcode":463,"fbtrace_id":"AAXqj0v0UsG6t7nV2TFCpds"}}
+  → Scan RSS...
+  ❌ RSS L'Express: got more than 100 headers
+  📈 50 tendances lues sur trends24.in : #å¤§ç¥ããªå¨å¹´è¨å¿µã©ã¤ã2026, #ããªã·ã¿9_5thçé ä¿¡, #ãªã¨ã©çæ¾é, #WilliamEstConcertD3, #8per7FirstOneXNene
+  🌍 « 8per7FirstOneXNene » : aucune reprise en français, source internationale retenue
+  🌍 « 8 PER 7 LIVE SESSION » : aucune reprise en français, source internationale retenue
+  🕐 14h (Paris) — rythme journée (25-50 min · 0 publié(s), 16 restant(s) sur 10.0 h) : 25-50 min
+  ⚠️ fetch_article_text: HTTP Error 405: Not Allowed
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  📖 1/4 articles lus en 1.0s (50 déjà en cache)
+  📄 16/54 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Libération · Ouest-France · Sciences et Avenir · CoinDesk · The Block · Jeuxvideo.com
+  🧠 54 vecteurs calculés en 1 appel(s)
+  🧩 54 articles → 12 événement(s), dont 4 suivi(s) par 3 médias ou plus
+  🚨 Sujet chaud (breaking, 1 médias) : Mort de Francis Heaulme : quels sont les 11 meurtr
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 54.5/100 = gravité 7/10 → 32 + frais 1.5h +8 + thème porteur +10 + primeur +5
+  🕒 Âge de l'article : 1.5h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : Le loup d’Intermarché a gagné la bataille de la mond
+  🚨 Sujet chaud (breaking, 13 médias) : "Vous avez volé Michel Rocard" : le milliardaire V
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧠 14 article(s) sur un autre sujet, écartés du dossier : 20 Minutes, Blockworks, CoinDesk, France Info, Frandroid
+  🧮 Score 77.0/100 = gravité 8/10 → 36 + 13 médias +18 + frais 0.5h +13 + thème porteur +10
+  🕒 Âge de l'article : 0.4h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✂️ Tweet resserré localement (184 → 121 car.)
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 13 médias) : Tesla et SpaceX enterrent leur fusion, faute de s’
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 77.0/100 = gravité 8/10 → 36 + 13 médias +18 + frais 0.5h +13 + thème porteur +10
+  🕒 Âge de l'article : 0.4h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✂️ Tweet resserré localement (161 → 124 car.)
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : tension:1
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  🕒 Sujet chaud mais article ancien (6h) → pas de breaking sur du réchauffé → suivant
+  🚨 Sujet chaud (breaking, 13 médias) : Ils voulaient kidnapper Kylian Mbappé : six hommes
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 77.0/100 = gravité 8/10 → 36 + 13 médias +18 + frais 0.5h +13 + thème porteur +10
+  🕒 Âge de l'article : 1.4h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 3 → couple suivant
+  ⚠️ gemini-3.6-flash (clé 3) : Unterminated string starting at: line 2 column 21 (char 22) → couple suivant
+  ✂️ Tweet resserré localement (183 → 148 car.)
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : tension:0
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 4 médias) : Bitcoin’s AI security risks are harder to predict 
+  🚫 gemini-3.6-flash épuisé sur la clé 3 → couple suivant
+  🧠 4 article(s) sur un autre sujet, écartés du dossier : Cointelegraph, Libération, OpenAI
+  🧮 Score 36.5/100 = gravité 3/10 → 14 + 4 médias +7 + frais 0.7h +13 + programmé 3/10 -15 + portée mondiale +18
+  → Sujet chaud pas assez fort (score 36) → suivant
+  🚨 Sujet chaud (breaking, 2 médias) : BTC price rebounds 19% from $40.8K low: Three thin
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧠 1 article(s) sur un autre sujet, écartés du dossier : Cointelegraph
+  🧮 Score 75.5/100 = gravité 9/10 → 40 + 2 médias +4 + frais 1.7h +8 + primeur +5 + portée mondiale +18
+  🕒 Âge de l'article : 2.8h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : energie:1
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : Cadeaux de Noël 2026 : vélo électrique, enceinte Mar
+  ⚽ API football-data : 4 match(s) sur 48h, dont France : 0
+  → 54 articles à analyser...
+  ♻️ 7/10 [world] (déjà analysé, cache) : Emmanuel Macron inaugure les nouveaux vitraux de l
+  ♻️ 8/10 [world] (déjà analysé, cache) : "Vous avez volé Michel Rocard" : le milliardaire V
+  ♻️ 7/10 [world] (déjà analysé, cache) : Mort de Francis Heaulme : quels sont les 11 meurtr
+  ♻️ 8/10 [sports] (déjà analysé, cache) : Ils voulaient kidnapper Kylian Mbappé : six hommes
+  ♻️ 8/10 [business] (déjà analysé, cache) : Tesla et SpaceX enterrent leur fusion, faute de s’
+  ♻️ 6/10 [tech] (déjà analysé, cache) : La France favorable au système de conduite assisté
+  ♻️ 8/10 [business] (déjà analysé, cache) : Votre voiture a plus de 10 ans ? L’Europe a tranch
+  ♻️ 7/10 [business] (déjà analysé, cache) : Elon Musk's Tesla and SpaceX call off talks over m
+  ♻️ 8/10 [business] (déjà analysé, cache) : Tesla ends SpaceX merger talks after failing to ag
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Quantum-exposed Bitcoin supply falls 3.7% as early
+  ♻️ 9/10 [crypto] (déjà analysé, cache) : BTC price rebounds 19% from $40.8K low: Three thin
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Smarter Web sells 805 BTC, cutting bitcoin treasur
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : UK's Smarter Web Company Sells Over a Quarter of I
+  ♻️ 7/10 [ai] (déjà analysé, cache) : NSA Weighs Security Clearances for AI Cryptography
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Venezuela’s sanctions are stablecoins’ proof of co
+  ♻️ 7/10 [ai] (déjà analysé, cache) : Joint statement from OpenAI and Anthropic on recen
+  🎯 Pré-classement : 17 articles écartés, les 20 plus prometteurs partent en analyse
+  🧠 Batch analyse de 20 articles...
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 4 → couple suivant
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 4 → couple suivant
+  📉 3/10: Deux anciens gendarmes de Maine-et-Loire condamnés à un
+  🌍 8/10 sans portée internationale : À peine arrivé au tribunal, Vincent Bolloré giflé 
+  📉 3/10: QIZ Security raises $19 million Series A, promising bet
+  ✅ 7/10 [crypto] large: Bitcoin’s price crash may be nearing bottom as i
+  🌍 6/10 sans portée internationale : Award du jeu de l'année : les cotes des paris en l
+  📉 4/10: Climat : un budget pour le Giec mais toujours pas d'acc
+  📉 4/10: GTA 6 : une streameuse fait polémique après avoir deman
+  📉 5/10: PlayerUnknown Productions : le studio du créateur de PU
+  ✅ 7/10 [crypto] mondiale: Michael Saylor’s Strategy buys another 500 BTC d
+  📉 4/10: Coinbase to move European cash accounts to Luxembourg, 
+  🌍 6/10 sans portée internationale : Trois hommes soupçonnés de gérer Brixhub, un moteu
+  ✅ 6/10 [ai] large: Un théorème « un peu trop faible » au départ : O
+  📉 3/10: Le bras de fer continue : à peine rouverte, l’Universit
+  📉 4/10: Moquerie, rixe, profil des suspects : ce que l’on sait 
+  📉 2/10: Cette nouvelle fonctionnalité de l'application Photos d
+  📉 3/10: GTA 6 : notre guide pour trouver les voitures rares, ex
+  📉 3/10: INFO OUEST-FRANCE. À Brest, trois coups de feu tirés co
+  📉 3/10: « Nos enfants pourraient tomber malades » : à Nantes, i
+  📉 2/10: Un avocat en droit immobilier accusé de ne pas payer se
+  📉 4/10: "L'été de Bérénice", "Le Clan de Walden", "L'homme de f
+  🏁 Classement final (score · médias · âge) :
+     10/10 · 5 média(s) · 0.5h — "Vous avez volé Michel Rocard" : le milliard
+     10/10 · 3 média(s) · 0.3h — Elon Musk's Tesla and SpaceX call off talks 
+     10/10 · 3 média(s) · 0.5h — Tesla et SpaceX enterrent leur fusion, faute
+     10/10 · 3 média(s) · 1.4h — Tesla ends SpaceX merger talks after failing
+     10/10 · 2 média(s) · 2.8h — BTC price rebounds 19% from $40.8K low: Thre
+  ⚠️ Histoire échouée : 'histoire'
+  → 1 sélectionné(s) [world]
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✂️ Tweet resserré localement (189 → 155 car.)
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : sobre:1
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  🕒 Âge de l'article à la publication : 0.5h (frais ✅)
+  📤 Upload vidéo sur X...
+  ✅ Vidéo uploadée
+  ❌ Post X échoué : 402 Payment Required
+credits depleted
+  ⚠️ Vidéo FB échouée : HTTP Error 400: Bad Request → fallback photo
+  ❌ Post Facebook échoué : HTTP Error 400: Bad Request | détail : {"error":{"message":"Error validating access token: Session has expired on Tuesday, 21-Jul-26 10:00:00 PDT. The current time is Monday, 07-Dec-26 05:25:16 PST.","type":"OAuthException","code":190,"error_subcode":463,"fbtrace_id":"AODgEzmppX2rVHQFIACzQtw"}}
+  ⏸️ Instagram en pause (anti-blocage : min 90 min entre posts)
+  ⚠️ Aucune plateforme n'a publié — sujet NON consommé, réessai au prochain run : "Vous avez volé Michel Rocard" : le milliardaire Vincen
+
+  ── Bilan du cycle (362 s) ──
+     écartés : 3 sans portée internationale · 2 sujet banal
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         3. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         4. clé 1 × gemini-3.6-flash             ⚠️ Unterminated string st
+         5. clé 1 × gemini-3-flash               ⛔ inexistant
+         6. clé 2 × gemini-3.5-flash-lite        🚫 quota
+         7. clé 2 × gemini-3.1-flash-lite        🚫 quota
+         8. clé 2 × gemini-2.5-flash-lite        ⛔ inexistant
+         9. clé 2 × gemini-3.6-flash             🚫 quota
+        10. clé 2 × gemini-3-flash               ⛔ inexistant
+        11. clé 3 × gemini-3.5-flash-lite        ✅
+        12. clé 1 × gemini-3.6-flash             🚫 quota
+        13. clé 3 × gemini-3.5-flash-lite        ✅
+        14. clé 1 × gemini-embedding-001         🚫 quota
+        15. clé 2 × gemini-embedding-001         ✅
+        16. clé 3 × gemini-3.5-flash-lite        ✅
+        17. clé 3 × gemini-3.5-flash-lite        ✅
+        18. clé 3 × gemini-3.5-flash-lite        ✅
+        19. clé 3 × gemini-3.5-flash-lite        ✅
+        20. clé 3 × gemini-3.5-flash-lite        ✅
+        21. clé 3 × gemini-3.5-flash-lite        ✅
+        22. clé 3 × gemini-3.5-flash-lite        ✅
+        23. clé 3 × gemini-3.5-flash-lite        ✅
+        24. clé 3 × gemini-3.5-flash-lite        ✅
+        25. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        26. clé 3 × gemini-3.1-flash-lite        🚫 quota
+        27. clé 3 × gemini-3.6-flash             ⚠️ Unterminated string st
+        28. clé 4 × gemini-3.5-flash-lite        ✅
+        29. clé 3 × gemini-3.6-flash             🚫 quota
+        30. clé 4 × gemini-3.5-flash-lite        ✅
+        31. clé 4 × gemini-3.5-flash-lite        ✅
+        32. clé 4 × gemini-3.5-flash-lite        ✅
+        33. clé 4 × gemini-3.5-flash-lite        ✅
+        34. clé 4 × gemini-3.5-flash-lite        ✅
+        35. clé 4 × gemini-3.5-flash-lite        🚫 quota
+        36. clé 4 × gemini-3.1-flash-lite        🚫 quota
+        37. clé 4 × gemini-3.6-flash             🚫 quota
+        38. clé 5 × gemini-3.5-flash-lite        ✅
+        39. clé 5 × gemini-3.5-flash-lite        ✅
+        40. clé 5 × gemini-3.5-flash-lite        ✅
+        … et 1 autres
+     jamais essayé ce cycle : clé 3 × gemini-3-flash · clé 3 × gemini-2.5-flash-lite · clé 3 × gemini-embedding-001 · clé 4 × gemini-3-flash · clé 4 × gemini-2.5-flash-lite · clé 4 × gemini-embedding-001 · clé 5 × gemini-3.6-flash · clé 5 × gemini-3.1-flash-lite (+3)
+     clés Gemini : 5/5 disponible(s)
+     texte : 3/15 couple(s) clé+modèle disponible(s)
+        prochain : clé 5 × gemini-3.5-flash-lite
+     vecteurs : 4/5 couple(s) clé+modèle disponible(s)
+        prochain : clé 2 × gemini-embedding-001
+     vecteurs restants : gemini 001 0
+     modèles écartés (inexistants) : gemini-2.5-flash-lite, gemini-3-flash
+     jetons Gemini : 97,747 entrée · 2,625 sortie
+     ✅ aucun appel payant
