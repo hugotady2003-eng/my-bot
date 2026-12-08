@@ -1,0 +1,207 @@
+
+[08:36] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  → Scan RSS...
+  ❌ RSS L'Express: got more than 100 headers
+  📈 50 tendances lues sur trends24.in : Bekir BozdaÄ, Cowboys, Waspada Hoax Membunuh, #JagaPapuaIndonesia, æ¬ä¸¸ã®ç¸æ£åè£
+  🔎 « Cowboys » : 1 article(s) frais, le plus récent il y a 1.0 h (Touchdown Actu)
+  📋 Modèles de vecteurs du compte : gemini-embedding-001
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 4 → couple suivant
+  ⏭️  « Cowboys » écarté : trop secondaire (2/10)
+  🌍 « æ¬ä¸¸ã®ç¸æ£åè£ » : aucune reprise en français, source internationale retenue
+  🕐 8h (Paris) — rythme journée (39-81 min · 0 publié(s), 16 restant(s) sur 16.0 h) : 39-81 min
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  📖 4/5 articles lus en 1.0s (40 déjà en cache)
+  📄 9/45 article(s) sans corps lisible → recoupement sur titre et résumé seuls : CoinDesk · The Block · Libération · Ouest-France · Jeuxvideo.com · Blockworks
+  🛑 Aucun couple clé+modèle disponible pour les vecteurs (0 restant(s))
+  🧠 Même événement (jugé) : « Mort de Morgane à Grenoble après un ap… »
+  🧩 45 articles → 44 événement(s)
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : Mario Barravecchia, soutien de David Lisnard, chahut
+  🕒 Sujet chaud mais article ancien (7h) → pas de breaking sur du réchauffé → suivant
+  🚨 Sujet chaud (breaking, 1 médias) : Budget 2027 : Sébastien Lecornu en passe d’enclenc
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 50.0/100 = gravité 8/10 → 36 + frais 3.1h +4 + thème porteur +10
+  🕒 Âge de l'article : 3.1h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✂️ Tweet resserré localement (286 → 160 car.)
+  🖼️ 8 image(s) trouvée(s) mais aucune n'a pu être téléchargée
+  🖼️ miniature RSS trop petite, écartée
+  👤 Photo de Sébastien Lecornu (Wikipedia)
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : sobre:0
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 1 médias) : DIRECT VIDÉO. Réponse du gouvernement aux lycéens,
+  🧮 Score 22.5/100 = gravité 3/10 → 14 + frais 0.1h +16 + programmé 2/10 -15 + primeur absolue +8
+  → Sujet chaud pas assez fort (score 22) → suivant
+  🚨 Sujet chaud (breaking, 1 médias) : Des soldats retirés d’Europe, l’aide à l’Ukraine s
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 79.5/100 = gravité 9/10 → 40 + frais 0.7h +13 + primeur absolue +8 + portée mondiale +18
+  🕒 Âge de l'article : 0.7h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✂️ Tweet resserré localement (203 → 159 car.)
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : tension:1
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 1 médias) : Bitcoin devs pitch high-level design for upgrading
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 41.0/100 = gravité 6/10 → 27 + frais 2.7h +4 + portée internationale +10
+  → Sujet chaud pas assez fort (score 41) → suivant
+  🕒 Sujet chaud mais article ancien (7h) → pas de breaking sur du réchauffé → suivant
+  🚨 Sujet chaud (breaking, 2 médias) : Mort de Morgane à Grenoble : "Une situation d'une 
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 89.0/100 = gravité 8/10 → 36 + 2 médias +4 + frais 0.9h +13 + thème porteur +10 + primeur +5 + ⚡ décès d'un chef d'État → plancher 89
+  🔍 1 chiffre(s) confirmé(s) par plusieurs médias
+  🧩 6 affirmation(s) : 2 partagée(s) · 0 divergente(s) · 4 exclusive(s)
+      [2m] Le parquet de Grenoble a rouvert l'enquête préliminaire sur le décès de Morgan
+      [2m] Morgane, 28 ans, est décédée d'une embolie pulmonaire chez elle après avoir co
+      [1m] ⚡exclusif Le président de Samu-Urgences de France a qualifié la situation d'extrêmement 
+      [1m] ⚡exclusif Les parents de la victime ont exprimé leur soulagement face à la réouverture d
+      [1m] ⚡exclusif L'enregistrement de l'appel au Samu révèle que la victime a exprimé sa détress
+      [1m] ⚡exclusif L'enquête avait initialement été classée sans suite le 22 octobre.
+  🕒 Âge de l'article : 0.6h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : tension:0
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  ⚽ API football-data : 17 match(s) sur 48h, dont France : 0
+  → 45 articles à analyser...
+  ♻️ 8/10 [business] (déjà analysé, cache) : Budget 2027 : Sébastien Lecornu en passe d’enclenc
+  ♻️ 7/10 [business] (déjà analysé, cache) : L’UE s’apprête à valider la construction de six EP
+  ♻️ 8/10 [world] (déjà analysé, cache) : Le Royaume-Uni va bientôt interdire à son tour les
+  ♻️ 8/10 [world] (déjà analysé, cache) : Mort de Morgane à Grenoble : "Une situation d'une 
+  ♻️ 7/10 [ai] (déjà analysé, cache) : Pédocriminalité : le nombre de vidéos et de photos
+  ♻️ 7/10 [world] (déjà analysé, cache) : Mort de Morgane à Grenoble après un appel au Samu 
+  ♻️ 9/10 [world] (déjà analysé, cache) : Des soldats retirés d’Europe, l’aide à l’Ukraine s
+  ♻️ 8/10 [business] (déjà analysé, cache) : Fusion Tesla et SpaceX : Elon Musk voit s'effondre
+  ♻️ 8/10 [tech] (déjà analysé, cache) : Une cyberattaque suffit à mettre à plat les 15 usi
+  ♻️ 7/10 [tech] (déjà analysé, cache) : Plus de 220.000 appareils Android avec un malware 
+  ♻️ 8/10 [world] (déjà analysé, cache) : Pentagon prepares to pull troops from Europe and h
+  ♻️ 7/10 [world] (déjà analysé, cache) : U.S. Navy reports 14 suicides among service member
+  ♻️ 6/10 [markets] (déjà analysé, cache) : Fed's December rate hike is priced in. Projections
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Bitcoin crash prompted four firms to sell or hand 
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Ethereum Foundation warns Tornado Cash users to wi
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Bitcoin devs pitch high-level design for upgrading
+  ♻️ 8/10 [crypto] (déjà analysé, cache) : Musk says bitcoin holders needn’t panic over quant
+  ♻️ 7/10 [ai] (déjà analysé, cache) : Anthropic, OpenAI discover ‘serious’ weakness in e
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Bitcoin OG Who Called Craig Wright a Fraud Moves $
+  ♻️ 9/10 [crypto] (déjà analysé, cache) : Binance Moves $15 Billion in Bitcoin to New Wallet
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Venezuela’s sanctions are stablecoins’ proof of co
+  ♻️ 7/10 [ai] (déjà analysé, cache) : Joint statement from OpenAI and Anthropic on recen
+  ♻️ 8/10 [ai] (déjà analysé, cache) : Nvidia’s secret deal with Beijing regulators helpe
+  ♻️ 7/10 [space] (déjà analysé, cache) : Here are the first photos from NASA’s new Roman Sp
+  ♻️ 7/10 [space] (déjà analysé, cache) : NASA’s Roman Space Telescope First Images Revealed
+  ♻️ 6/10 [space] (déjà analysé, cache) : NASA Releases First Images From Nancy Grace Roman 
+  🧠 Batch analyse de 18 articles...
+  🌍 7/10 sans portée internationale : En Saxe-Anhalt, l’AFD sur le point de faire rentre
+  📉 5/10: Santé : contaminants et colorants alimentaires peuvent 
+  📉 5/10: Présidentielle 2027 : Lisnard vainqueur au second tour 
+  📉 2/10: Jusqu'à - 6 °C à Mende, - 2 °C à Pézenas... Le froid ga
+  📉 2/10: Mode Homme : du bracelet glissé sous la manche aux moca
+  📉 3/10: Écoles de commerce post-bac : face au boom des bachelor
+  📉 2/10: Deux mois après son lancement, le Fitbit Edge devient v
+  📉 2/10: Étienne de L'amour est dans le pré a retrouvé une chéri
+  📉 3/10: Mario Barravecchia, soutien de David Lisnard, chahuté s
+  📉 2/10: Les brises de décembre (Netflix) : fin de la saison 1 e
+  📉 2/10: Ici tout commence : cette nouvelle actrice est en coupl
+  📉 5/10: GTA Online 2 pourrait reprendre la tradition des événem
+  📉 2/10: Cake pops mignons DLC The Keepsake Sea : comment prépar
+  📉 5/10: Valorant : Riot s'associe de nouveau à Fortiche, le stu
+  🌍 7/10 sans portée internationale : Australia arrests citizen on suspicion of spying f
+  📉 4/10: Japan's Marubeni buys U.S. beauty brand Kitsch for $623
+  📉 4/10: Post-quantum SSH on the Hub
+  📉 3/10: What’s new in Android’s December 2026 Google System Upd
+  🏁 Classement final (score · médias · âge) :
+     10/10 · 2 média(s) · 0.6h — Mort de Morgane à Grenoble : "Une situation 
+     10/10 · 2 média(s) · 0.7h — Des soldats retirés d’Europe, l’aide à l’Ukr
+     9/10 · 1 média(s) · 0.5h — Le Royaume-Uni va bientôt interdire à son to
+     9/10 · 1 média(s) · -0.5h — Fusion Tesla et SpaceX : Elon Musk voit s'ef
+     9/10 · 1 média(s) · 0.2h — Une cyberattaque suffit à mettre à plat les 
+  ⚠️ Histoire échouée : 'histoire'
+  → 2 sélectionné(s) [world, gta6]
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : sobre:1
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  🕒 Âge de l'article à la publication : 0.6h (frais ✅)
+  📤 Upload vidéo sur X...
+  ✅ Vidéo uploadée
+  ❌ Post X échoué : 402 Payment Required
+credits depleted
+  📵 Meta ignoré (réservé aux rendez-vous : decryptage, recap, saviez)
+  ⏸️ Instagram en pause (anti-blocage : min 90 min entre posts)
+  ⚠️ Aucune plateforme n'a publié — sujet NON consommé, réessai au prochain run : Mort de Morgane à Grenoble : "Une situation d'une extrê
+
+  ── Bilan du cycle (347 s) ──
+     écartés : 2 sans portée internationale · 1 sujet banal
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         3. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         4. clé 1 × gemini-3.6-flash             🚫 quota
+         5. clé 1 × gemini-3-flash               ⛔ inexistant
+         6. clé 2 × gemini-3.5-flash-lite        🚫 quota
+         7. clé 2 × gemini-3.1-flash-lite        🚫 quota
+         8. clé 2 × gemini-2.5-flash-lite        ⛔ inexistant
+         9. clé 2 × gemini-3.6-flash             🚫 quota
+        10. clé 2 × gemini-3-flash               ⛔ inexistant
+        11. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        12. clé 3 × gemini-3.1-flash-lite        🚫 quota
+        13. clé 3 × gemini-2.5-flash-lite        ⛔ inexistant
+        14. clé 3 × gemini-3.6-flash             🚫 quota
+        15. clé 3 × gemini-3-flash               ⛔ inexistant
+        16. clé 4 × gemini-3.5-flash-lite        🚫 quota
+        17. clé 4 × gemini-3.1-flash-lite        ✅
+        18. clé 1 × gemini-embedding-001         🚫 quota
+        19. clé 2 × gemini-embedding-001         🚫 quota
+        20. clé 3 × gemini-embedding-001         🚫 quota
+        21. clé 4 × gemini-embedding-001         🚫 quota
+        22. clé 5 × gemini-embedding-001         🚫 quota
+        23. clé 4 × gemini-3.1-flash-lite        ✅
+        24. clé 4 × gemini-3.1-flash-lite        ✅
+        25. clé 4 × gemini-3.1-flash-lite        ✅
+        26. clé 4 × gemini-3.1-flash-lite        ✅
+        27. clé 4 × gemini-3.1-flash-lite        ✅
+        28. clé 4 × gemini-3.1-flash-lite        ✅
+        29. clé 4 × gemini-3.1-flash-lite        ✅
+        30. clé 4 × gemini-3.1-flash-lite        ✅
+        31. clé 4 × gemini-3.1-flash-lite        ✅
+        32. clé 4 × gemini-3.1-flash-lite        ✅
+        33. clé 4 × gemini-3.1-flash-lite        ✅
+        34. clé 4 × gemini-3.1-flash-lite        ✅
+        35. clé 4 × gemini-3.1-flash-lite        ✅
+        36. clé 4 × gemini-3.1-flash-lite        ✅
+        37. clé 4 × gemini-3.1-flash-lite        ✅
+        38. clé 4 × gemini-3.1-flash-lite        ✅
+        39. clé 4 × gemini-3.1-flash-lite        ✅
+        40. clé 4 × gemini-3.1-flash-lite        ✅
+        … et 4 autres
+     jamais essayé ce cycle : clé 4 × gemini-3-flash · clé 4 × gemini-3.6-flash · clé 4 × gemini-2.5-flash-lite · clé 5 × gemini-3-flash · clé 5 × gemini-3.1-flash-lite · clé 5 × gemini-3.6-flash · clé 5 × gemini-3.5-flash-lite · clé 5 × gemini-2.5-flash-lite
+     clés Gemini : 5/5 disponible(s)
+     texte : 5/15 couple(s) clé+modèle disponible(s)
+        prochain : clé 4 × gemini-3.1-flash-lite
+     vecteurs : 0/5 couple(s) clé+modèle disponible(s)
+     vecteurs restants : gemini 001 789
+     modèles écartés (inexistants) : gemini-2.5-flash-lite, gemini-3-flash
+     jetons Gemini : 63,650 entrée · 3,013 sortie
+     ✅ aucun appel payant
