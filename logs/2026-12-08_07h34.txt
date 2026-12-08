@@ -1,0 +1,145 @@
+
+[07:31] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  → Scan RSS...
+  ❌ RSS L'Express: got more than 100 headers
+  📈 50 tendances lues sur trends24.in : Cowboys, Jerry, #ãã¼ã²ã³ãããæ°ä½ã¯ãã ãã£ã¨èº, NET MAKABATA STAR GEHLEE, #ãã©ãã¯ãµã³ãã¼æ°ä½
+  🔎 « Cowboys » : 1 article(s) frais, le plus récent il y a 17.8 h (DAZN)
+  📋 Modèles de vecteurs du compte : gemini-embedding-001
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 4 → couple suivant
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 4 → couple suivant
+  ⏭️  « Cowboys » écarté : trop secondaire (3/10)
+  🔎 « Jerry » : 1 article(s) frais, le plus récent il y a 11.4 h (وكالة سوا الإخبارية)
+  ✅ « Jerry » retenu : Accusation historique d'un élu américain contre Israël (7/10) (+1 au score)
+  🔎 « Steph » : 1 article(s) frais, le plus récent il y a 13.2 h (CIME 103.9)
+  ⏭️  « Steph » écarté : Critique de film sans actualité majeure.
+  📈 1 sujet(s) en tendance trouvé(s) dans l'actualité du jour : #Jerry
+  🕐 7h (Paris) — rythme journée (41-86 min · 0 publié(s), 16 restant(s) sur 17.0 h) : 41-86 min
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  📖 6/9 articles lus en 0.9s (31 déjà en cache)
+  📄 10/40 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Ouest-France · CoinDesk · The Block · Libération · Blockworks
+  🛑 Aucun couple clé+modèle disponible pour les vecteurs (0 restant(s))
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 5 → couple suivant
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 5 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 5 → couple suivant
+  🧩 40 articles → 40 événement(s)
+  🚨 Sujet chaud (breaking, 1 médias) : Budget 2027 : Sébastien Lecornu en passe d’enclenc
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 50.0/100 = gravité 8/10 → 36 + frais 2.1h +4 + thème porteur +10
+  🕒 Âge de l'article : 2.1h (frais ✅)
+  ❌ Publication sujet chaud échouée : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChonvZBxT8krbEArqFHpN'}
+  🚨 Sujet chaud (breaking, 1 médias) : Espace : « falaises cosmiques », Voie lactée, amas
+  ⚠️ Note de gravité hors bornes (77) → ramenée dans 0-10
+  🧮 Score 89.0/100 = gravité 10/10 → 45 + frais 0.3h +16 + thème porteur +10 + primeur absolue +8 + portée internationale +10
+  🕒 Âge de l'article : 0.3h (frais ✅)
+  ❌ Breaking échoué : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Chonw3gi8tAG2ySB2heuU'}
+  🚨 Sujet chaud (breaking, 1 médias) : Bitcoin devs pitch high-level design for upgrading
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 50.0/100 = gravité 6/10 → 27 + frais 1.6h +8 + primeur +5 + portée internationale +10
+  🕒 Âge de l'article : 1.6h (frais ✅)
+  ❌ Publication sujet chaud échouée : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChonwJ1RYzc1Fv2SY3BzZ'}
+  🚨 Sujet chaud (breaking, 1 médias) : Guerre en Ukraine : Offensives, frappes en profond
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 53.5/100 = gravité 7/10 → 32 + frais 2.5h +4 + portée mondiale +18
+  🕒 Âge de l'article : 2.5h (frais ✅)
+  ❌ Publication sujet chaud échouée : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChonwYCT4FEhZLWNVJC25'}
+  🕒 Sujet chaud mais article ancien (6h) → pas de breaking sur du réchauffé → suivant
+  🕒 Sujet chaud mais article ancien (11h) → pas de breaking sur du réchauffé → suivant
+  ⚽ API football-data : 17 match(s) sur 48h, dont France : 0
+  → 40 articles à analyser...
+  ♻️ 8/10 [business] (déjà analysé, cache) : Budget 2027 : Sébastien Lecornu en passe d’enclenc
+  ♻️ 7/10 [ai] (déjà analysé, cache) : Pédocriminalité : le nombre de vidéos et de photos
+  ♻️ 7/10 [world] (déjà analysé, cache) : Mort de Morgane à Grenoble après un appel au Samu 
+  ♻️ 7/10 [world] (déjà analysé, cache) : Guerre en Ukraine : Offensives, frappes en profond
+  ♻️ 8/10 [world] (déjà analysé, cache) : Les réseaux sociaux seront interdits aux moins de 
+  ♻️ 7/10 [tech] (déjà analysé, cache) : Voici comment Google Chrome va forcer tous les sit
+  ♻️ 8/10 [world] (déjà analysé, cache) : Pentagon prepares to pull troops from Europe and h
+  ♻️ 7/10 [world] (déjà analysé, cache) : Trump demands ‘retribution’ over fatal subway atta
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Bitcoin slump is testing its 'Tinkerbell effect,' 
+  ♻️ 6/10 [markets] (déjà analysé, cache) : Fed's December rate hike is priced in. Projections
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Bitcoin crash prompted four firms to sell or hand 
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Ethereum Foundation warns Tornado Cash users to wi
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Bitcoin devs pitch high-level design for upgrading
+  ♻️ 8/10 [crypto] (déjà analysé, cache) : Musk says bitcoin holders needn’t panic over quant
+  ♻️ 7/10 [ai] (déjà analysé, cache) : Anthropic, OpenAI discover ‘serious’ weakness in e
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Bitcoin OG Who Called Craig Wright a Fraud Moves $
+  ♻️ 9/10 [crypto] (déjà analysé, cache) : Binance Moves $15 Billion in Bitcoin to New Wallet
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Venezuela’s sanctions are stablecoins’ proof of co
+  ♻️ 7/10 [ai] (déjà analysé, cache) : Joint statement from OpenAI and Anthropic on recen
+  ♻️ 8/10 [ai] (déjà analysé, cache) : Nvidia’s secret deal with Beijing regulators helpe
+  ♻️ 7/10 [space] (déjà analysé, cache) : Here are the first photos from NASA’s new Roman Sp
+  ♻️ 7/10 [space] (déjà analysé, cache) : NASA’s Roman Space Telescope First Images Revealed
+  ♻️ 6/10 [space] (déjà analysé, cache) : NASA Releases First Images From Nancy Grace Roman 
+  🧠 Batch analyse de 17 articles...
+  ❌ Batch analyse: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChonwqV1rQN8M1dD9Pi82'}
+  🏁 Classement final (score · médias · âge) :
+     10/10 · 4 média(s) · 0.9h — Musk says bitcoin holders needn’t panic over
+     9/10 · 1 média(s) · 0.7h — Les réseaux sociaux seront interdits aux moi
+     9/10 · 2 média(s) · 0.6h — Bitcoin slump is testing its 'Tinkerbell eff
+     8/10 · 1 média(s) · 0.2h — Pédocriminalité : le nombre de vidéos et de 
+     8/10 · 1 média(s) · 0.2h — Mort de Morgane à Grenoble après un appel au
+  ⚠️ Histoire échouée : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Chonx9kMzsXPBCYEZFCrB'}
+  → 1 sélectionné(s) [crypto]
+  ❌ Envoi 'Musk says bitcoin holders needn’t panic ': Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChonxPwPjFMFpCir4mJfj'}
+
+  ── Bilan du cycle (167 s) ──
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         3. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         4. clé 1 × gemini-3.6-flash             🚫 quota
+         5. clé 1 × gemini-3-flash               ⛔ inexistant
+         6. clé 2 × gemini-3.5-flash-lite        🚫 quota
+         7. clé 2 × gemini-3.1-flash-lite        🚫 quota
+         8. clé 2 × gemini-2.5-flash-lite        ⛔ inexistant
+         9. clé 2 × gemini-3.6-flash             🚫 quota
+        10. clé 2 × gemini-3-flash               ⛔ inexistant
+        11. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        12. clé 3 × gemini-3.1-flash-lite        🚫 quota
+        13. clé 3 × gemini-2.5-flash-lite        ⛔ inexistant
+        14. clé 3 × gemini-3.6-flash             🚫 quota
+        15. clé 3 × gemini-3-flash               ⛔ inexistant
+        16. clé 4 × gemini-3.5-flash-lite        🚫 quota
+        17. clé 4 × gemini-3.1-flash-lite        🚫 quota
+        18. clé 4 × gemini-2.5-flash-lite        ⛔ inexistant
+        19. clé 4 × gemini-3.6-flash             🚫 quota
+        20. clé 4 × gemini-3-flash               ⛔ inexistant
+        21. clé 5 × gemini-3.5-flash-lite        ✅
+        22. clé 5 × gemini-3.5-flash-lite        ✅
+        23. clé 5 × gemini-3.5-flash-lite        ✅
+        24. clé 1 × gemini-embedding-001         🚫 quota
+        25. clé 2 × gemini-embedding-001         🚫 quota
+        26. clé 3 × gemini-embedding-001         🚫 quota
+        27. clé 4 × gemini-embedding-001         🚫 quota
+        28. clé 5 × gemini-embedding-001         🚫 quota
+        29. clé 5 × gemini-3.5-flash-lite        ✅
+        30. clé 5 × gemini-3.5-flash-lite        🚫 quota
+        31. clé 5 × gemini-3.1-flash-lite        🚫 quota
+        32. clé 5 × gemini-3.6-flash             🚫 quota
+     jamais essayé ce cycle : clé 5 × gemini-2.5-flash-lite · clé 5 × gemini-3-flash
+     clés Gemini : 5/5 disponible(s)
+     texte : 0/15 couple(s) clé+modèle disponible(s)
+     vecteurs : 0/5 couple(s) clé+modèle disponible(s)
+     vecteurs restants : gemini 001 795
+     modèles écartés (inexistants) : gemini-2.5-flash-lite, gemini-3-flash
+     jetons Gemini : 1,443 entrée · 110 sortie
+     ⚠️ 16 appel(s) payés chez Claude (le gratuit n'a pas suffi)
