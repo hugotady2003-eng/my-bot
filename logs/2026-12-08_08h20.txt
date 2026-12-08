@@ -1,0 +1,203 @@
+
+[08:15] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  → Scan RSS...
+  ❌ RSS L'Express: got more than 100 headers
+  📈 50 tendances lues sur trends24.in : Bekir BozdaÄ, Cowboys, Waspada Hoax Membunuh, #JagaPapuaIndonesia, æ¬ä¸¸ã®ç¸æ£åè£
+  🔎 « Cowboys » : 1 article(s) frais, le plus récent il y a 0.6 h (Touchdown Actu)
+  📋 Modèles de vecteurs du compte : gemini-embedding-001
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 3 → couple suivant
+  ⏭️  « Cowboys » écarté : trop secondaire (2/10)
+  🌍 « æ¬ä¸¸ã®ç¸æ£åè£ » : aucune reprise en français, source internationale retenue
+  💰 2 sujets chauds analysés en UN seul appel (au lieu de 2)
+  🕐 8h (Paris) — rythme journée (39-81 min · 0 publié(s), 16 restant(s) sur 16.0 h) : 39-81 min
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  📖 4/6 articles lus en 1.5s (53 déjà en cache)
+  📄 13/60 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Ouest-France · CoinDesk · Libération · Jeuxvideo.com · The Block · Blockworks
+  🛑 Aucun couple clé+modèle disponible pour les vecteurs (0 restant(s))
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 4 → couple suivant
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 4 → couple suivant
+  🧩 60 articles → 60 événement(s)
+  🚨 Sujet chaud (breaking, 1 médias) : Nasa: les premières images du télescope Roman
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 65.5/100 = gravité 7/10 → 32 + frais 0.2h +16 + primeur absolue +8 + portée internationale +10
+  🕒 Âge de l'article : 0.2h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ⏱️ gemini-3.5-flash-lite : 15 requêtes/min atteintes → pause 30 s
+  ✂️ Tweet resserré localement (199 → 156 car.)
+  🖼️🤝 Image récupérée chez un média jumeau (The Verge) — même sujet
+  📺 BFMTV illustre en plateau → photo d'un autre média retenue
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : Présidentielle 2027 : Ces (trop ?) rares grands-pare
+  🚨 Sujet chaud (breaking, 1 médias) : Bitcoin devs pitch high-level design for upgrading
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 41.0/100 = gravité 6/10 → 27 + frais 2.3h +4 + portée internationale +10
+  → Sujet chaud pas assez fort (score 41) → suivant
+  🚨 Sujet chaud (breaking, 1 médias) : Budget 2027 : Sébastien Lecornu en passe d’enclenc
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 50.0/100 = gravité 8/10 → 36 + frais 2.8h +4 + thème porteur +10
+  🕒 Âge de l'article : 2.8h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  🖼️ 8 image(s) trouvée(s) mais aucune n'a pu être téléchargée
+  🖼️ miniature RSS trop petite, écartée
+  👤 Photo de Sébastien Lecornu (Wikipedia)
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : sobre:0
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 1 médias) : Des soldats retirés d’Europe, l’aide à l’Ukraine s
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 82.5/100 = gravité 9/10 → 40 + frais 0.3h +16 + primeur absolue +8 + portée mondiale +18
+  🕒 Âge de l'article : 0.3h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✂️ Tweet resserré localement (177 → 129 car.)
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : tension:0
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  🕒 Sujet chaud mais article ancien (7h) → pas de breaking sur du réchauffé → suivant
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : "On est en train de mettre des pansements sur des pl
+  ⚽ API football-data : 17 match(s) sur 48h, dont France : 0
+  → 60 articles à analyser...
+  ♻️ 8/10 [business] (déjà analysé, cache) : Budget 2027 : Sébastien Lecornu en passe d’enclenc
+  ♻️ 7/10 [space] (déjà analysé, cache) : Nasa: les premières images du télescope Roman
+  ♻️ 7/10 [ai] (déjà analysé, cache) : Pédocriminalité : le nombre de vidéos et de photos
+  ♻️ 7/10 [world] (déjà analysé, cache) : Mort de Morgane à Grenoble après un appel au Samu 
+  ♻️ 9/10 [world] (déjà analysé, cache) : Des soldats retirés d’Europe, l’aide à l’Ukraine s
+  ♻️ 8/10 [business] (déjà analysé, cache) : Fusion Tesla et SpaceX : Elon Musk voit s'effondre
+  ♻️ 8/10 [world] (déjà analysé, cache) : Pentagon prepares to pull troops from Europe and h
+  ♻️ 7/10 [world] (déjà analysé, cache) : U.S. Navy reports 14 suicides among service member
+  ♻️ 6/10 [markets] (déjà analysé, cache) : Fed's December rate hike is priced in. Projections
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Bitcoin crash prompted four firms to sell or hand 
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Ethereum Foundation warns Tornado Cash users to wi
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Bitcoin devs pitch high-level design for upgrading
+  ♻️ 8/10 [crypto] (déjà analysé, cache) : Musk says bitcoin holders needn’t panic over quant
+  ♻️ 7/10 [ai] (déjà analysé, cache) : Anthropic, OpenAI discover ‘serious’ weakness in e
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Bitcoin OG Who Called Craig Wright a Fraud Moves $
+  ♻️ 9/10 [crypto] (déjà analysé, cache) : Binance Moves $15 Billion in Bitcoin to New Wallet
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Venezuela’s sanctions are stablecoins’ proof of co
+  ♻️ 7/10 [ai] (déjà analysé, cache) : Joint statement from OpenAI and Anthropic on recen
+  ♻️ 8/10 [ai] (déjà analysé, cache) : Nvidia’s secret deal with Beijing regulators helpe
+  ♻️ 7/10 [space] (déjà analysé, cache) : Here are the first photos from NASA’s new Roman Sp
+  ♻️ 7/10 [space] (déjà analysé, cache) : NASA’s Roman Space Telescope First Images Revealed
+  ♻️ 6/10 [space] (déjà analysé, cache) : NASA Releases First Images From Nancy Grace Roman 
+  🎯 Pré-classement : 18 articles écartés, les 20 plus prometteurs partent en analyse
+  🧠 Batch analyse de 20 articles...
+  📉 3/10: "Les filles du défunt sont en colère et choquées" : la 
+  📉 5/10: Les autorités afghanes accusent le Pakistan d’avoir tué
+  📉 5/10: Sondage Présidentielle 2027. David Lisnard devance Édou
+  📉 3/10: Ce Lenovo IdeaPad Slim 3 15″ embarque la nouvelle puce 
+  📉 4/10: Mathieu Kassovitz : "Ma voix ira pour Dominique de Vill
+  📉 3/10: Présidentielle 2027 : Ces (trop ?) rares grands-parents
+  📉 4/10: Décharges, coups de poing, gaz… Sept policiers municipa
+  🌍 7/10 sans portée internationale : California sentences Park Fire arsonist to 34 year
+  🌍 7/10 sans portée internationale : À elles seules, les musiques de GTA 6 ont coûté 2 
+  📉 3/10: Toute l’info en 2 minutes : Le 49.3 en approche, des me
+  🌍 6/10 sans portée internationale : Australian man arrested on suspicion of spying for
+  📉 4/10: Attacks on water systems are now a common feature of wa
+  📉 3/10: Annonces de Lecornu pour la jeunesse : «le compte n’y e
+  📉 3/10: Budget et 49.3, réacteurs nucléaires, mobilisation de l
+  ✅ 6/10 [sports] mondiale: NBA. Le propriétaire des New York Knicks reçu pa
+  📉 5/10: Contre toute attente, Apple va laisser ChatGPT et Gemin
+  📉 4/10: On peut deviner la star de la prochaine BlizzCon
+  📉 3/10: Bouygues Telecom a trouvé comment booster sa 5G avec l’
+  📉 3/10: Cécile Guillou (Picard Surgelés) : Période des fêtes, P
+  📉 3/10: P’tite Planète : quelle est la date de sortie sur Switc
+  🏁 Classement final (score · médias · âge) :
+     10/10 · 3 média(s) · 0.2h — Nasa: les premières images du télescope Roma
+     10/10 · 3 média(s) · 0.4h — Des soldats retirés d’Europe, l’aide à l’Ukr
+     9/10 · 1 média(s) · -0.9h — Fusion Tesla et SpaceX : Elon Musk voit s'ef
+     10/10 · 3 média(s) · 1.7h — Musk says bitcoin holders needn’t panic over
+     8/10 · 2 média(s) · 0.2h — NBA. Le propriétaire des New York Knicks reç
+  ⚠️ Histoire échouée : 'histoire'
+  → 2 sélectionné(s) [gta6, space]
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 5 → couple suivant
+  ✂️ Tweet resserré localement (262 → 127 car.)
+  🖼️🤝 Image récupérée chez un média jumeau (The Verge) — même sujet
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  📺 BFMTV illustre en plateau → photo d'un autre média retenue
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : tech:0
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  🕒 Âge de l'article à la publication : 0.2h (frais ✅)
+  📤 Upload vidéo sur X...
+  ✅ Vidéo uploadée
+  ❌ Post X échoué : 402 Payment Required
+credits depleted
+  📵 Meta ignoré (réservé aux rendez-vous : decryptage, recap, saviez)
+  ⏸️ Instagram en pause (anti-blocage : min 90 min entre posts)
+  ⚠️ Aucune plateforme n'a publié — sujet NON consommé, réessai au prochain run : Nasa: les premières images du télescope Roman
+
+  ── Bilan du cycle (291 s) ──
+     écartés : 3 sans portée internationale · 2 sujet banal
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         3. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         4. clé 1 × gemini-3.6-flash             🚫 quota
+         5. clé 1 × gemini-3-flash               ⛔ inexistant
+         6. clé 2 × gemini-3.5-flash-lite        🚫 quota
+         7. clé 2 × gemini-3.1-flash-lite        🚫 quota
+         8. clé 2 × gemini-2.5-flash-lite        ⛔ inexistant
+         9. clé 2 × gemini-3.6-flash             🚫 quota
+        10. clé 2 × gemini-3-flash               ⛔ inexistant
+        11. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        12. clé 3 × gemini-3.1-flash-lite        🚫 quota
+        13. clé 3 × gemini-2.5-flash-lite        ⛔ inexistant
+        14. clé 3 × gemini-3.6-flash             🚫 quota
+        15. clé 3 × gemini-3-flash               ⛔ inexistant
+        16. clé 4 × gemini-3.5-flash-lite        ✅
+        17. clé 4 × gemini-3.5-flash-lite        ✅
+        18. clé 1 × gemini-embedding-001         🚫 quota
+        19. clé 2 × gemini-embedding-001         🚫 quota
+        20. clé 3 × gemini-embedding-001         🚫 quota
+        21. clé 4 × gemini-embedding-001         🚫 quota
+        22. clé 5 × gemini-embedding-001         🚫 quota
+        23. clé 4 × gemini-3.5-flash-lite        ✅
+        24. clé 4 × gemini-3.5-flash-lite        🚫 quota
+        25. clé 4 × gemini-3.1-flash-lite        ✅
+        26. clé 4 × gemini-3.1-flash-lite        🚫 quota
+        27. clé 4 × gemini-3.6-flash             🚫 quota
+        28. clé 5 × gemini-3.5-flash-lite        ✅
+        29. clé 5 × gemini-3.5-flash-lite        ✅
+        30. clé 5 × gemini-3.5-flash-lite        ✅
+        31. clé 5 × gemini-3.5-flash-lite        ✅
+        32. clé 5 × gemini-3.5-flash-lite        ✅
+        33. clé 5 × gemini-3.5-flash-lite        ✅
+        34. clé 5 × gemini-3.5-flash-lite        ✅
+        35. clé 5 × gemini-3.5-flash-lite        ✅
+        36. clé 5 × gemini-3.5-flash-lite        ✅
+        37. clé 5 × gemini-3.5-flash-lite        ✅
+        38. clé 5 × gemini-3.5-flash-lite        ✅
+        39. clé 5 × gemini-3.5-flash-lite        ✅
+        40. clé 5 × gemini-3.5-flash-lite        ✅
+        … et 6 autres
+     jamais essayé ce cycle : clé 4 × gemini-2.5-flash-lite · clé 4 × gemini-3-flash · clé 5 × gemini-2.5-flash-lite · clé 5 × gemini-3.6-flash · clé 5 × gemini-3-flash
+     clés Gemini : 5/5 disponible(s)
+     texte : 2/15 couple(s) clé+modèle disponible(s)
+        prochain : clé 5 × gemini-3.1-flash-lite
+     vecteurs : 0/5 couple(s) clé+modèle disponible(s)
+     vecteurs restants : gemini 001 791
+     modèles écartés (inexistants) : gemini-2.5-flash-lite, gemini-3-flash
+     jetons Gemini : 62,176 entrée · 1,865 sortie
+     ✅ aucun appel payant
