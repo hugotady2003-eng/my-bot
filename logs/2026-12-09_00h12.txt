@@ -1,0 +1,152 @@
+
+[00:10] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : #AEKvGS, Okan, Bayern, Adeyemi, #uefamafia
+  📈 3 sujet(s) en tendance trouvé(s) dans l'actualité du jour : #AstonVilla, #Bayern, #FrankMiller
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  📖 3/4 articles lus en 0.5s (39 déjà en cache)
+  📄 13/43 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Ouest-France · CoinDesk · The Block · Libération · Sciences et Avenir · IGN France
+  ⛔ text-embedding-004 n'existe pas sur ce compte — écarté pour la suite du run
+  ⛔ embedding-001 n'existe pas sur ce compte — écarté pour la suite du run
+  🧠 43 vecteurs calculés en 1 appel(s)
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  🧠 Même événement (jugé) : « Microsoft: AI agents evade humans, inv… »
+  🧩 43 articles → 17 événement(s), dont 3 suivi(s) par 3 médias ou plus
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  🚨 Sujet chaud (breaking, 2 médias) : Le célèbre auteur de comics Frank Miller est mort 
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧠 1 article(s) sur un autre sujet, écartés du dossier : BFMTV
+  🧮 Score 57.5/100 = gravité 9/10 → 40 + 2 médias +4 + frais 1.2h +8 + primeur +5
+  🕒 Âge de l'article : 2.2h (frais ✅)
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  🕊️ Hommage REFUSÉ par le modèle — Le décès n'est pas confirmé dans l'article.
+  ↩️ Hommage non confirmé → actualité normale [world]
+  📈 Hashtag(s) en tendance : #FrankMiller
+  🔎 2 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+     • VOIX DE FAN
+  📈 Hashtag(s) en tendance : #FrankMiller
+  ✂️ Tweet resserré localement (171 → 67 car.)
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : "On avait dit 'plus jamais ça' et maintenant, ils so
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : World on borrowed time with AI safety, Microsoft war
+  🚨 Sujet chaud (breaking, 17 médias) : Strategy says Bitcoin quantum upgrade could take u
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧠 16 article(s) sur un autre sujet, écartés du dossier : Al Jazeera, Blockworks, Challenges, CoinDesk, Cointelegraph
+  🧮 Score 89.0/100 = gravité 7/10 → 32 + 17 médias +18 + frais 2.6h +4 + thème porteur +10 + portée mondiale +18 + ⚡ démission politique → plancher 89
+  🧩 4 affirmation(s) : 2 partagée(s) · 0 divergente(s) · 2 exclusive(s)
+      [3m] Le Premier ministre Sébastien Lecornu a engagé la responsabilité du gouverneme
+      [2m] Des motions de censure ont été déposées par les groupes d'opposition de gauche
+      [1m] ⚡exclusif Le gouvernement a abandonné la mesure de désindexation des pensions de retrait
+      [1m] ⚡exclusif Le Rassemblement national conditionne sa position sur la motion de censure à l
+  🌙 Sujet fort (score 89) mais nuit → il attendra le matin
+  🚨 Sujet chaud (breaking, 3 médias) : Aston Villa - PSG. « Je ne sais pas si c’est mérit
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧠 2 article(s) sur un autre sujet, écartés du dossier : Al Jazeera, Libération
+  🧮 Score 71.5/100 = gravité 7/10 → 32 + 3 médias +7 + frais 0.6h +13 + thème porteur +10 + portée internationale +10
+  🌙 Sujet fort (score 72) mais nuit → il attendra le matin
+  🚨 Sujet chaud (breaking, 17 médias) : Budget 2027 : Sébastien Lecornu dégaine le 49.3, d
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 90.5/100 = gravité 9/10 → 40 + 17 médias +18 + frais 2.6h +4 + thème porteur +10 + portée mondiale +18
+  🧩 6 affirmation(s) : 3 partagée(s) · 0 divergente(s) · 3 exclusive(s)
+      [3m] Le Premier ministre Sébastien Lecornu a déclenché l'article 49.3 pour faire ad
+      [2m] Deux motions de censure ont été annoncées par les groupes d'opposition de gauc
+      [1m] ⚡exclusif Le gouvernement a abandonné la mesure de désindexation des pensions de retrait
+      [1m] ⚡exclusif Le Rassemblement national maintient le suspense sur son vote concernant la mot
+      [2m] Les votes sur les motions de censure sont prévus pour le vendredi suivant le d
+      [1m] ⚡exclusif Il s'agit de la quatrième fois que Sébastien Lecornu utilise le 49.3 depuis sa
+  🌙 Sujet fort (score 90) mais nuit → il attendra le matin
+  🚨 Sujet chaud (breaking, 17 médias) : 26 milliards de dollars d’actions Nvidia transféré
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 89.0/100 = gravité 7/10 → 32 + 17 médias +18 + frais 2.6h +4 + thème porteur +10 + portée mondiale +18 + ⚡ démission politique → plancher 89
+  🧩 5 affirmation(s) : 3 partagée(s) · 0 divergente(s) · 2 exclusive(s)
+      [3m] Le Premier ministre Sébastien Lecornu a engagé la responsabilité du gouverneme
+      [1m] ⚡exclusif Le gouvernement a abandonné la mesure de désindexation des pensions de retrait
+      [2m] Les groupes d'opposition de gauche ont annoncé le dépôt de motions de censure 
+      [2m] Les votes sur les motions de censure sont prévus pour le vendredi suivant l'en
+      [1m] ⚡exclusif Le Rassemblement national conditionne sa position sur la motion de censure à l
+  🌙 Sujet fort (score 89) mais nuit → il attendra le matin
+  🚨 Sujet chaud (breaking, 1 médias) : Incendie dans une résidence seniors à Perpignan : 
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 44.5/100 = gravité 7/10 → 32 + frais 1.9h +8 + primeur +5
+  → Sujet chaud pas assez fort (score 44) → suivant
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : Coup de tonnerre en Allemagne : l’AfD s’empare d’une
+  🚨 Sujet chaud (breaking, 4 médias) : Un BFM Award pour le président du PSG !
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧠 3 article(s) sur un autre sujet, écartés du dossier : BFMTV, Frandroid, Journal du Geek
+  🧮 Score 28.5/100 = gravité 3/10 → 14 + 4 médias +7 + frais 1.8h +8
+  → Sujet chaud pas assez fort (score 28) → suivant
+  🚨 Sujet chaud (breaking, 17 médias) : Ligue des champions. Le Bayern Munich en danger ap
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 89.0/100 = gravité 7/10 → 32 + 17 médias +18 + frais 2.6h +4 + thème porteur +10 + portée mondiale +18 + ⚡ démission politique → plancher 89
+  ⏱️ gemini-3.1-flash-lite : 15 requêtes/min atteintes → pause 37 s
+  🧩 5 affirmation(s) : 2 partagée(s) · 0 divergente(s) · 3 exclusive(s)
+      [3m] Le Premier ministre Sébastien Lecornu a engagé la responsabilité du gouverneme
+      [2m] Des motions de censure ont été annoncées par les groupes d'opposition de gauch
+      [1m] ⚡exclusif Le gouvernement a abandonné la mesure de désindexation des pensions de retrait
+      [1m] ⚡exclusif Le Rassemblement national conditionne sa position sur la motion de censure à l
+      [1m] ⚡exclusif L'engagement du 49.3 a eu lieu devant un hémicycle clairsemé.
+  🌙 Sujet fort (score 89) mais nuit → il attendra le matin
+  ⚽ API football-data : 17 match(s) sur 48h, dont France : 0
+  🌙 Nuit : actualités normales suspendues (seules les alertes vitales passent)
+  → 43 articles à analyser...
+  → Rien à publier.
+
+  ── Bilan du cycle (97 s) ──
+     écartés : 3 sujet banal · 1 hommage refusé
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-embedding-001         🚫 quota
+         2. clé 1 × text-embedding-004           ⛔ inexistant
+         3. clé 1 × embedding-001                ⛔ inexistant
+         4. clé 2 × gemini-embedding-001         🚫 quota
+         5. clé 2 × text-embedding-004           ⛔ inexistant
+         6. clé 2 × embedding-001                ⛔ inexistant
+         7. clé 3 × gemini-embedding-001         🚫 quota
+         8. clé 3 × text-embedding-004           ⛔ inexistant
+         9. clé 3 × embedding-001                ⛔ inexistant
+        10. clé 4 × gemini-embedding-001         🚫 quota
+        11. clé 4 × text-embedding-004           ⛔ inexistant
+        12. clé 4 × embedding-001                ⛔ inexistant
+        13. clé 5 × gemini-embedding-001         ✅
+        14. clé 1 × gemini-3.5-flash-lite        🚫 quota
+        15. clé 1 × gemini-3.1-flash-lite        🚫 quota
+        16. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+        17. clé 1 × gemini-3.6-flash             🚫 quota
+        18. clé 1 × gemini-3-flash               ⛔ inexistant
+        19. clé 2 × gemini-3.5-flash-lite        🚫 quota
+        20. clé 2 × gemini-3.1-flash-lite        ✅
+        21. clé 2 × gemini-3.1-flash-lite        ✅
+        22. clé 2 × gemini-3.1-flash-lite        ✅
+        23. clé 2 × gemini-3.1-flash-lite        🚫 quota
+        24. clé 2 × gemini-3.6-flash             🚫 quota
+        25. clé 3 × gemini-3.5-flash-lite        ✅
+        26. clé 3 × gemini-3.5-flash-lite        ✅
+        27. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        28. clé 3 × gemini-3.1-flash-lite        ✅
+        29. clé 3 × gemini-3.1-flash-lite        ✅
+        30. clé 3 × gemini-3.1-flash-lite        ✅
+        31. clé 3 × gemini-3.1-flash-lite        ✅
+        32. clé 3 × gemini-3.1-flash-lite        ✅
+        33. clé 3 × gemini-3.1-flash-lite        ✅
+        34. clé 3 × gemini-3.1-flash-lite        ✅
+        35. clé 3 × gemini-3.1-flash-lite        ✅
+        36. clé 3 × gemini-3.1-flash-lite        ✅
+        37. clé 3 × gemini-3.1-flash-lite        ✅
+     jamais essayé ce cycle : clé 2 × gemini-3-flash · clé 2 × gemini-2.5-flash-lite · clé 3 × gemini-3-flash · clé 3 × gemini-3.6-flash · clé 3 × gemini-2.5-flash-lite · clé 4 × gemini-3.1-flash-lite · clé 4 × gemini-3.5-flash-lite · clé 4 × gemini-3-flash (+7)
+     clés Gemini : 5/5 disponible(s)
+     texte : 8/15 couple(s) clé+modèle disponible(s)
+        prochain : clé 3 × gemini-3.1-flash-lite
+     vecteurs : 1/5 couple(s) clé+modèle disponible(s)
+        prochain : clé 5 × gemini-embedding-001
+     vecteurs restants : gemini 001 0
+     modèles écartés (inexistants) : embedding-001, gemini-2.5-flash-lite, gemini-3-flash, text-embedding-004
+     jetons Gemini : 21,536 entrée · 2,060 sortie
+     ✅ aucun appel payant
