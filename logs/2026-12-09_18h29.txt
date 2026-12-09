@@ -1,0 +1,221 @@
+
+[18:23] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  💾 Décryptage réutilisé (déjà généré aujourd'hui, 0 coût)
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ pas de miniature RSS fournie par le flux
+  🖼️ Aucune vraie photo exploitable pour cet article
+  ⚠️ Décryptage reporté (aucune image) — le run continue.
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  ⚠️ gemini-3.6-flash (clé 1) : Expecting value: line 3 column 15 (char 33) → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  ⚠️ gemini-2.5-flash-image indisponible (quota image épuisé)
+  ⚠️ gemini-3.1-flash-image indisponible (quota image épuisé)
+  🗓️ Aucun modèle d'image disponible → génération suspendue jusqu'à demain
+  🖼️ Image libre trouvée sur Commons « sea otters sleeping on back »
+  ❌ Post X échoué : 402 Payment Required
+credits depleted
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ❌ Sondage X échoué : 402 Payment Required
+credits depleted
+  ❌ Post Facebook échoué : HTTP Error 400: Bad Request | détail : {"error":{"message":"Error validating access token: Session has expired on Tuesday, 21-Jul-26 10:00:00 PDT. The current time is Wednesday, 09-Dec-26 09:24:19 PST.","type":"OAuthException","code":190,"error_subcode":463,"fbtrace_id":"AnDRKNi9WuFRY1g72PA1ft2"}}
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : #à¸£à¸±à¸à¹à¸«à¹à¸à¸ªà¸¢à¸²à¸¡TheMusicalGALA, JEOLEE A FAIRYTALE BALL, åæ¢åµæ´¥ç°, #ããªãã£ã«ã«ãã³, #é­æ³é¨å£«ã¬ã¤ã¢ã¼ã¹
+  ⛔ text-embedding-004 n'existe pas sur ce compte — écarté pour la suite du run
+  ⚠️ Embedding indisponible (modèle introuvable (models/text-embedding-004 is not found for API ver) → comparaison par mots-clés
+  ⛔ embedding-001 n'existe pas sur ce compte — écarté pour la suite du run
+  ⚠️ Embedding indisponible (modèle introuvable (models/embedding-001 is not found for API version ) → comparaison par mots-clés
+  💰 2 sujets chauds analysés en UN seul appel (au lieu de 2)
+  🕐 18h (Paris) — rythme journée (25-45 min · 0 publié(s), 16 restant(s) sur 6.0 h) : 25-45 min
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  ⚠️ fetch_article_text: HTTP Error 429: Too Many Requests
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  📖 7/12 articles lus en 1.9s (16 déjà en cache)
+  📄 8/28 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Ouest-France · Libération · Sciences et Avenir · CoinDesk · Blockworks
+  🧠 28 vecteurs calculés en 1 appel(s)
+  🧩 28 articles → 10 événement(s), dont 2 suivi(s) par 3 médias ou plus
+  🕒 Sujet chaud mais article ancien (14h) → pas de breaking sur du réchauffé → suivant
+  🚨 Sujet chaud (breaking, 1 médias) : Fed expected to raise rates as Trump demands a cut
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 62.5/100 = gravité 7/10 → 32 + frais 1.3h +8 + primeur +5 + portée mondiale +18
+  🕒 Âge de l'article : 1.3h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 1 médias) : Bitcoin reclaims $50K as markets await Fed rate de
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 75.0/100 = gravité 8/10 → 36 + frais 1.0h +13 + primeur absolue +8 + portée mondiale +18
+  🕒 Âge de l'article : 1.0h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✂️ Tweet resserré localement (204 → 164 car.)
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : energie:2
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 11 médias) : Le PSG mis en examen dans l’affaire dite des «barb
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧠 13 article(s) sur un autre sujet, écartés du dossier : BFMTV, Blockworks, Dexerto, France Info, Frandroid
+  🧮 Score 72.5/100 = gravité 7/10 → 32 + 11 médias +15 + frais 0.2h +16 + thème porteur +10
+  🕒 Âge de l'article : 0.1h (frais ✅)
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ pas de miniature RSS fournie par le flux
+  🖼️ Aucune vraie photo exploitable pour cet article
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ pas de miniature RSS fournie par le flux
+  🖼️ Aucune vraie photo exploitable pour cet article
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ miniature RSS trop petite, écartée
+  🖼️ Aucune vraie photo exploitable pour cet article
+  🚫 Aucune vraie photo → breaking SANS image (texte seul)
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : L’Union européenne veut interdire l’élevage en cage 
+  🚨 Sujet chaud (breaking, 11 médias) : Intelligence artificielle : la CIA prête à mettre 
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 72.5/100 = gravité 7/10 → 32 + 11 médias +15 + frais 0.2h +16 + thème porteur +10
+  🕒 Âge de l'article : 0.7h (frais ✅)
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 3 → couple suivant
+  ⚠️ Fetch image: HTTP Error 400: Bad Request
+  🖼️ 1 image(s) trouvée(s) mais aucune n'a pu être téléchargée
+  🖼️ miniature RSS trop petite, écartée
+  🖼️ Aucune vraie photo exploitable pour cet article
+  ⚠️ Fetch image: HTTP Error 400: Bad Request
+  🖼️ 1 image(s) trouvée(s) mais aucune n'a pu être téléchargée
+  🖼️ miniature RSS trop petite, écartée
+  🖼️ Aucune vraie photo exploitable pour cet article
+  🚫 Aucune vraie photo → breaking SANS image (texte seul)
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 11 médias) : Nicolas Sarkozy condamné dans l'affaire des financ
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 77.0/100 = gravité 8/10 → 36 + 11 médias +15 + frais 0.2h +16 + thème porteur +10
+  🕒 Âge de l'article : 0.1h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✂️ Tweet resserré localement (189 → 152 car.)
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  ⚽ API football-data : 14 match(s) sur 48h, dont France : 0
+  → 28 articles à analyser...
+  ♻️ 7/10 [sports] (déjà analysé, cache) : Le PSG mis en examen dans l’affaire dite des «barb
+  ♻️ 7/10 [world] (déjà analysé, cache) : L’Union européenne veut interdire l’élevage en cag
+  ♻️ 7/10 [ai] (déjà analysé, cache) : Intelligence artificielle : la CIA prête à mettre 
+  ♻️ 6/10 [world] (déjà analysé, cache) : Des candidats à la présidentielle ciblés par une c
+  ♻️ 8/10 [world] (déjà analysé, cache) : Nicolas Sarkozy condamné dans l'affaire des financ
+  ♻️ 6/10 [tech] (déjà analysé, cache) : Contrebande de puces Nvidia vers la Chine : un int
+  ♻️ 7/10 [tech] (déjà analysé, cache) : TikTok, Instagram, YouTube : le Royaume-Uni durcit
+  ♻️ 7/10 [world] (déjà analysé, cache) : Iran in public shutdown over flu outbreak and gas 
+  ♻️ 7/10 [world] (déjà analysé, cache) : Germany's Merz heavily criticised as far-right AfD
+  ♻️ 7/10 [markets] (déjà analysé, cache) : Fed expected to raise rates as Trump demands a cut
+  ♻️ 8/10 [markets] (déjà analysé, cache) : Trump aide Natalie Harp emailed Fed board members 
+  ♻️ 8/10 [crypto] (déjà analysé, cache) : Bitcoin reclaims $50K as markets await Fed rate de
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Google researchers’ Bitcoin quantum attack scenari
+  ♻️ 8/10 [crypto] (déjà analysé, cache) : Crypto’s Quantum Selloff
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Google Says 13 Quantum Computers Could Crack a Bit
+  ♻️ 9/10 [crypto] (déjà analysé, cache) : French Lawmakers Propose Five-Year Jail Terms for 
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Venezuela’s sanctions are stablecoins’ proof of co
+  ♻️ 7/10 [ai] (déjà analysé, cache) : The Malware Iran Used to Hack US Water Utilities W
+  🧠 Batch analyse de 10 articles...
+  🌍 6/10 sans portée internationale : En Angleterre, des influenceuses payées pour relay
+  📉 2/10: Un auditeur de BFM Bourse présent en direct !
+  📉 2/10: Manifestations, recours devant la justice, arbres abatt
+  📉 4/10: Un professeur d’EPS suspendu en Normandie après des acc
+  🌍 8/10 sans portée internationale : Football. Le PSG est mis en examen dans l’affaire 
+  📉 4/10: 24 heures avec le Muse Charm : comment le Tamagotchi-ag
+  🌍 6/10 sans portée internationale : Faut-il donner ou garder le colis Cellerica d’Andy
+  🌍 6/10 sans portée internationale : NI numbers stolen in Hargreaves Lansdown cyber att
+  ✅ 6/10 [crypto] mondiale: Solana aims to get ahead of quantum threats, wit
+  📉 5/10: Cloudflare Stock Slides as Bitcoin Backers Fight FUD Wi
+  🏁 Classement final (score · médias · âge) :
+     10/10 · 2 média(s) · 0.1h — Le PSG mis en examen dans l’affaire dite des
+     9/10 · 1 média(s) · 0.1h — Nicolas Sarkozy condamné dans l'affaire des 
+     9/10 · 1 média(s) · 0.4h — Crypto’s Quantum Selloff
+     10/10 · 1 média(s) · 1.5h — French Lawmakers Propose Five-Year Jail Term
+     8/10 · 1 média(s) · 0.3h — L’Union européenne veut interdire l’élevage 
+  ⚠️ Histoire échouée : 'histoire'
+  → 1 sélectionné(s) [sports]
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✂️ Tweet resserré localement (179 → 129 car.)
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ pas de miniature RSS fournie par le flux
+  🖼️ Aucune vraie photo exploitable pour cet article
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ pas de miniature RSS fournie par le flux
+  🖼️ Aucune vraie photo exploitable pour cet article
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ miniature RSS trop petite, écartée
+  🖼️ Aucune vraie photo exploitable pour cet article
+  🚫 Aucune vraie photo → publication SANS image (texte seul)
+  🕒 Âge de l'article à la publication : 0.1h (frais ✅)
+  ❌ Post X échoué : 402 Payment Required
+credits depleted
+  ❌ Post Facebook échoué : HTTP Error 400: Bad Request | détail : {"error":{"message":"Error validating access token: Session has expired on Tuesday, 21-Jul-26 10:00:00 PDT. The current time is Wednesday, 09-Dec-26 09:28:58 PST.","type":"OAuthException","code":190,"error_subcode":463,"fbtrace_id":"AFJ82VowH-Dy6Rtsl3JmuMP"}}
+  ⏸️ Instagram sauté pour ce post (pas d'image, texte seul)
+  ⚠️ Aucune plateforme n'a publié — sujet NON consommé, réessai au prochain run : Le PSG mis en examen dans l’affaire dite des «barbouzer
+
+  ── Bilan du cycle (330 s) ──
+     écartés : 4 sans portée internationale · 1 sujet banal
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         3. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         4. clé 1 × gemini-3.6-flash             ⚠️ Expecting value: line 
+         5. clé 1 × gemini-3-flash               ⛔ inexistant
+         6. clé 2 × gemini-3.5-flash-lite        ✅
+         7. clé 1 × gemini-3.6-flash             🚫 quota
+         8. clé 2 × gemini-3.5-flash-lite        ✅
+         9. clé 2 × gemini-3.5-flash-lite        ✅
+        10. clé 1 × gemini-embedding-001         🚫 quota
+        11. clé 2 × gemini-embedding-001         🚫 quota
+        12. clé 3 × gemini-embedding-001         ✅
+        13. clé 2 × gemini-3.5-flash-lite        ✅
+        14. clé 2 × gemini-3.5-flash-lite        ✅
+        15. clé 2 × gemini-3.5-flash-lite        ✅
+        16. clé 2 × gemini-3.5-flash-lite        ✅
+        17. clé 2 × gemini-3.5-flash-lite        ✅
+        18. clé 2 × gemini-3.5-flash-lite        ✅
+        19. clé 2 × gemini-3.5-flash-lite        ✅
+        20. clé 2 × gemini-3.5-flash-lite        ✅
+        21. clé 2 × gemini-3.5-flash-lite        ✅
+        22. clé 2 × gemini-3.5-flash-lite        🚫 quota
+        23. clé 2 × gemini-3.1-flash-lite        🚫 quota
+        24. clé 2 × gemini-3.6-flash             🚫 quota
+        25. clé 3 × gemini-3.5-flash-lite        ✅
+        26. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        27. clé 3 × gemini-3.1-flash-lite        🚫 quota
+        28. clé 3 × gemini-3.6-flash             🚫 quota
+        29. clé 4 × gemini-3.5-flash-lite        ✅
+        30. clé 4 × gemini-3.5-flash-lite        ✅
+        31. clé 4 × gemini-3.5-flash-lite        ✅
+        32. clé 4 × gemini-3.5-flash-lite        ✅
+        33. clé 4 × gemini-3.5-flash-lite        ✅
+        34. clé 4 × gemini-3.5-flash-lite        ✅
+        35. clé 4 × gemini-3.5-flash-lite        ✅
+     jamais essayé ce cycle : clé 2 × gemini-2.5-flash-lite · clé 2 × gemini-3-flash · clé 3 × gemini-2.5-flash-lite · clé 3 × gemini-3-flash · clé 4 × gemini-3.1-flash-lite · clé 4 × gemini-2.5-flash-lite · clé 4 × gemini-3.6-flash · clé 4 × gemini-embedding-001 (+7)
+     clés Gemini : 5/5 disponible(s)
+     texte : 6/15 couple(s) clé+modèle disponible(s)
+        prochain : clé 4 × gemini-3.5-flash-lite
+     vecteurs : 3/5 couple(s) clé+modèle disponible(s)
+        prochain : clé 3 × gemini-embedding-001
+     vecteurs restants : gemini 001 0
+     modèles écartés (inexistants) : embedding-001, gemini-2.5-flash-lite, gemini-3-flash, text-embedding-004
+     jetons Gemini : 82,147 entrée · 2,131 sortie
+     ✅ aucun appel payant
