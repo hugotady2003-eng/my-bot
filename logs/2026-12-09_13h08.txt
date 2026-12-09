@@ -1,0 +1,326 @@
+
+[12:55] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  💾 Décryptage réutilisé (déjà généré aujourd'hui, 0 coût)
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ pas de miniature RSS fournie par le flux
+  🖼️ Aucune vraie photo exploitable pour cet article
+  ⚠️ Décryptage reporté (aucune image) — le run continue.
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  ⏭️  Le Saviez-vous : « Origine de poser un lapin » n'explique pas vraiment → on ne publie pas
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🔎 Gemini 503 — This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.
+  ⚠️ gemini-3.1-flash-lite (clé 1) : 503 Server Error: Service Unavailable for url: https://gener → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  ⚠️ gemini-3.6-flash (clé 1) : Unterminated string starting at: line 1 column 50 (char 49) → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  ❌ Sondage X échoué : 402 Payment Required
+credits depleted
+  📵 Meta ignoré (réservé aux rendez-vous : decryptage, recap, saviez)
+  → Scan RSS...
+  ❌ RSS Est Républicain: The read operation timed out
+  📈 50 tendances lues sur trends24.in : #FNSæ­è¬¡ç¥­, #ã¿ã ã¨ã»ããã¨ã¯ãªã¹ãã¹ã¤ã, #å¤¢ä¸­ã«å¹¸ããè¶ ç¹æ¥, #ãã©ã¸ã£æ ã®POPSTAR, #é«æ ¡çå®¶æKIZUNAå ¨æ ¡å¿æ´
+  ⛔ text-embedding-004 n'existe pas sur ce compte — écarté pour la suite du run
+  ⚠️ Embedding indisponible (modèle introuvable (models/text-embedding-004 is not found for API ver) → comparaison par mots-clés
+  ⛔ embedding-001 n'existe pas sur ce compte — écarté pour la suite du run
+  ⚠️ Embedding indisponible (modèle introuvable (models/embedding-001 is not found for API version ) → comparaison par mots-clés
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  💰 2 sujets chauds analysés en UN seul appel (au lieu de 2)
+  🕐 12h (Paris) — rythme journée (29-60 min · 0 publié(s), 16 restant(s) sur 12.0 h) : 29-60 min
+  ⚠️ fetch_article_text: HTTP Error 429: Too Many Requests
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  📖 8/12 articles lus en 1.8s (27 déjà en cache)
+  📄 11/39 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Ouest-France · Sciences et Avenir · CoinDesk · Jeuxvideo.com · The Block · Decrypt
+  🧠 39 vecteurs calculés en 1 appel(s)
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  🧩 39 articles → 13 événement(s), dont 2 suivi(s) par 3 médias ou plus
+  🚨 Sujet chaud (breaking, 2 médias) : Présidentielle 2027 : Emmanuel Macron a demandé de
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 73.5/100 = gravité 7/10 → 32 + 2 médias +4 + frais 0.8h +13 + thème porteur +10 + primeur +5 + portée internationale +10
+  🔍 1 chiffre(s) confirmé(s) par plusieurs médias
+  🧩 6 affirmation(s) : 3 partagée(s) · 0 divergente(s) · 3 exclusive(s)
+      [2m] Emmanuel Macron a demandé au ministre de l'Intérieur de mener de nouvelles con
+      [2m] Les dates initialement prévues pour le scrutin sont le 18 avril pour le premie
+      [2m] Plusieurs candidats et responsables politiques contestent ces dates, notamment
+      [1m] ⚡exclusif Le président du Sénat Gérard Larcher conteste les dates prévues et plaide pour
+      [1m] ⚡exclusif Valérie Pécresse, Marylise Léon, David Lisnard et Raphaël Glucksmann ont publi
+      [1m] ⚡exclusif Les dates initiales avaient été définies en juillet après des consultations po
+  🕒 Âge de l'article : 1.3h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🕒 Sujet chaud mais article ancien (6h) → pas de breaking sur du réchauffé → suivant
+  🚨 Sujet chaud (breaking, 13 médias) : Anthropic tries to block Claude AI from being used
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧠 13 article(s) sur un autre sujet, écartés du dossier : ActuGaming, BBC, BBC Business, Challenges, Decrypt
+  🧮 Score 71.5/100 = gravité 7/10 → 32 + 13 médias +18 + frais 2.2h +4 + portée mondiale +18
+  🕒 Âge de l'article : 2.2h (frais ✅)
+  ⏱️ vision : API indisponible (503) → nouvelle tentative dans 8 s
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : tech:1
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🕒 Sujet chaud mais article ancien (15h) → pas de breaking sur du réchauffé → suivant
+  🚨 Sujet chaud (breaking, 1 médias) : Budget de la Sécurité sociale : Marine Le Pen déci
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 34.5/100 = gravité 7/10 → 32 + frais 1.5h +8 + thème porteur +10 + primeur +5 + fait local -20 + sous la barre des faits locaux (66)
+  → Sujet chaud pas assez fort (score 34) → suivant
+  🚨 Sujet chaud (breaking, 1 médias) : Mort de Morgane à Grenoble : la ministre de la San
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 45.5/100 = gravité 7/10 → 32 + frais 3.6h +4 + thème porteur +10
+  🕒 Âge de l'article : 3.6h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✂️ Tweet resserré localement (184 → 155 car.)
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 1 médias) : Israel’s Knesset overturns Netanyahu’s judicial re
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 74.5/100 = gravité 9/10 → 40 + frais 0.2h +16 + primeur absolue +8 + portée internationale +10
+  🕒 Âge de l'article : 0.2h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : tension:1
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 2 médias) : Emmanuel Macron a demandé au ministre de l'Intérie
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 78.0/100 = gravité 8/10 → 36 + 2 médias +4 + frais 0.8h +13 + thème porteur +10 + primeur +5 + portée internationale +10
+  🔍 1 chiffre(s) confirmé(s) par plusieurs médias
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  ⚠️ gemini-3.6-flash (clé 2) : Unterminated string starting at: line 1 column 234 (char 233 → couple suivant
+  🧩 6 affirmation(s) : 4 partagée(s) · 0 divergente(s) · 2 exclusive(s)
+      [2m] Emmanuel Macron a demandé au ministre de l'Intérieur de mener de nouvelles con
+      [2m] Les dates initialement prévues pour le scrutin sont le 18 avril et le 2 mai 20
+      [2m] Plusieurs candidats et le président du Sénat contestent ces dates et demandent
+      [2m] Le report au 2 mai fait craindre des tensions au lendemain des défilés du 1er 
+      [1m] ⚡exclusif Le président du Sénat, Gérard Larcher, appelle à avancer le premier tour au 11
+      [1m] ⚡exclusif Valérie Pécresse, Marylise Léon, David Lisnard et Raphaël Glucksmann ont appel
+  🕒 Âge de l'article : 0.4h (frais ✅)
+  ⚠️ gemini-3.6-flash (clé 2) : Expecting value: line 1 column 1 (char 0) → couple suivant
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ⚠️ gemini-3.6-flash (clé 2) : Unterminated string starting at: line 3 column 3 (char 91) → couple suivant
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : tension:0
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 13 médias) : « Les taux devraient baisser, pas monter » : Donal
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 71.5/100 = gravité 7/10 → 32 + 13 médias +18 + frais 2.2h +4 + portée mondiale +18
+  🕒 Âge de l'article : 3.5h (frais ✅)
+  ⚠️ gemini-3.6-flash (clé 2) : Unterminated string starting at: line 3 column 18 (char 103) → couple suivant
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ⚠️ gemini-3.6-flash (clé 2) : Unterminated string starting at: line 1 column 135 (char 134 → couple suivant
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 3 → couple suivant
+  ⚠️ gemini-3.6-flash (clé 3) : Expecting value: line 1 column 1 (char 0) → couple suivant
+  ✂️ Tweet resserré localement (170 → 124 car.)
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : sobre:0
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : Houthi projectile hits Riyadh skyscraper injuring at
+  🚨 Sujet chaud (breaking, 2 médias) : Bitcoin 'implied volatility' cools after a panic s
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  ⚠️ gemini-3.6-flash (clé 2) : Unterminated string starting at: line 2 column 3 (char 4) → couple suivant
+  ⚠️ gemini-3.6-flash (clé 3) : Expecting property name enclosed in double quotes: line 1 co → couple suivant
+  🧠 1 article(s) sur un autre sujet, écartés du dossier : CoinDesk
+  🧮 Score 62.0/100 = gravité 6/10 → 27 + 2 médias +4 + frais 1.4h +8 + primeur +5 + portée mondiale +18
+  🕒 Âge de l'article : 1.7h (frais ✅)
+  ⚠️ gemini-3.6-flash (clé 2) : Expecting property name enclosed in double quotes: line 2 co → couple suivant
+  ⚠️ gemini-3.6-flash (clé 3) : Unterminated string starting at: line 3 column 3 (char 80) → couple suivant
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ⚠️ gemini-3.6-flash (clé 2) : Invalid control character at: line 1 column 45 (char 44) → couple suivant
+  ⚠️ gemini-3.6-flash (clé 3) : Invalid control character at: line 1 column 24 (char 23) → couple suivant
+  ✂️ Tweet resserré localement (180 → 159 car.)
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : energie:2
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 11 médias) : « Deux passants sont entrés pour le secourir » : u
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  ⚠️ gemini-3.6-flash (clé 2) : Expecting property name enclosed in double quotes: line 1 co → couple suivant
+  🧠 11 article(s) sur un autre sujet, écartés du dossier : 9to5Mac, Blockworks, CNBC, CoinDesk, Cointelegraph
+  🧮 Score 48.5/100 = gravité 3/10 → 14 + 11 médias +15 + frais 4.8h +2 + portée mondiale +18
+  🕒 Âge de l'article : 0.2h (frais ✅)
+  ⚠️ gemini-3.6-flash (clé 2) : Expecting value: line 1 column 1 (char 0) → couple suivant
+  ⚠️ gemini-3.6-flash (clé 3) : Expecting property name enclosed in double quotes: line 2 co → couple suivant
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • ERREUR FACTUELLE
+  ⚠️ gemini-3.6-flash (clé 2) : Expecting property name enclosed in double quotes: line 2 co → couple suivant
+  ⚠️ gemini-3.6-flash (clé 3) : Unterminated string starting at: line 3 column 3 (char 95) → couple suivant
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ miniature RSS trop petite, écartée
+  🖼️ Aucune vraie photo exploitable pour cet article
+  ⚠️ gemini-2.5-flash-image indisponible (quota image épuisé)
+  ⚠️ gemini-3.1-flash-image indisponible (quota image épuisé)
+  🗓️ Aucun modèle d'image disponible → génération suspendue jusqu'à demain
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ miniature RSS trop petite, écartée
+  🖼️ Aucune vraie photo exploitable pour cet article
+  🚫 Aucune vraie photo → breaking SANS image (texte seul)
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 2 médias) : Bitcoin’s realized price fell for a month before c
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 75.5/100 = gravité 9/10 → 40 + 2 médias +4 + frais 1.4h +8 + primeur +5 + portée mondiale +18
+  🕒 Âge de l'article : 1.0h (frais ✅)
+  ⚠️ gemini-3.6-flash (clé 2) : Unterminated string starting at: line 3 column 18 (char 87) → couple suivant
+  ⚠️ gemini-3.6-flash (clé 3) : Unterminated string starting at: line 3 column 3 (char 80) → couple suivant
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 4 → couple suivant
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 4 → couple suivant
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ⚠️ gemini-3.6-flash (clé 2) : Unterminated string starting at: line 1 column 203 (char 202 → couple suivant
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : energie:1
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  ⚽ API football-data : 14 match(s) sur 48h, dont France : 0
+  → 39 articles à analyser...
+  ♻️ 8/10 [world] (déjà analysé, cache) : Guerre en Ukraine : Volodymyr Zelensky s’émeut de 
+  ♻️ 8/10 [world] (déjà analysé, cache) : Emmanuel Macron a demandé au ministre de l'Intérie
+  ♻️ 7/10 [world] (déjà analysé, cache) : Budget de la Sécurité sociale : Marine Le Pen déci
+  ♻️ 7/10 [world] (déjà analysé, cache) : Présidentielle 2027 : Emmanuel Macron a demandé de
+  ♻️ 7/10 [world] (déjà analysé, cache) : Mort de Morgane à Grenoble : la ministre de la San
+  ♻️ 7/10 [world] (déjà analysé, cache) : Guerre en Ukraine : « Les convois sont visés »… Le
+  ♻️ 8/10 [world] (déjà analysé, cache) : Budget de la Sécurité sociale : Lecornu siffle la 
+  ♻️ 7/10 [markets] (déjà analysé, cache) : « Les taux devraient baisser, pas monter » : Donal
+  ♻️ 7/10 [ai] (déjà analysé, cache) : Une IA capable de casser le chiffrement du Web ? A
+  ♻️ 6/10 [space] (déjà analysé, cache) : 2,8 milliards d'objets : le quatrième catalogue du
+  ♻️ 6/10 [science] (déjà analysé, cache) : La banquise arctique était à son plus bas niveau d
+  ♻️ 7/10 [gaming] (déjà analysé, cache) : J'ai suivi un PNJ pendant 24h dans GTA 6 : Jusqu'o
+  ♻️ 7/10 [gta6] (déjà analysé, cache) : Vous pouvez désormais jouer à GTA 6 sans avoir bes
+  ♻️ 7/10 [world] (déjà analysé, cache) : Iran in public shutdown over flu outbreak and gas 
+  ♻️ 9/10 [world] (déjà analysé, cache) : Houthi projectile hits Riyadh skyscraper injuring 
+  ♻️ 7/10 [ai] (déjà analysé, cache) : Anthropic tries to block Claude AI from being used
+  ♻️ 9/10 [breaking] (déjà analysé, cache) : Israel’s Knesset overturns Netanyahu’s judicial re
+  ♻️ 8/10 [markets] (déjà analysé, cache) : Trump aide Natalie Harp emailed Fed board members 
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Bitcoin 'implied volatility' cools after a panic s
+  ♻️ 9/10 [crypto] (déjà analysé, cache) : Bitcoin’s realized price fell for a month before c
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Hyperliquid weekly fees hit record $39M as HYPE pr
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Spot bitcoin ETFs scoop up $418 million in biggest
+  ♻️ 8/10 [crypto] (déjà analysé, cache) : GameStop Sells $329M in Bitcoin, Exiting the Treas
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Bitcoin Developers Have a Plan B if AI or Quantum 
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Venezuela’s sanctions are stablecoins’ proof of co
+  ♻️ 7/10 [ai] (déjà analysé, cache) : Microsoft calls for AI laws, warning that agents a
+  ♻️ 7/10 [ai] (déjà analysé, cache) : Anthropic blocks Claude from cybersecurity researc
+  ♻️ 7/10 [tech] (déjà analysé, cache) : Apple confirms ongoing outage affecting Apple TV, 
+  🧠 Batch analyse de 10 articles...
+  ⚠️ gemini-3.6-flash (clé 2) : Unterminated string starting at: line 2 column 20 (char 33) → couple suivant
+  ⚠️ gemini-3.6-flash (clé 3) : Expecting value: line 2 column 35 (char 48) → couple suivant
+  ⚠️ gemini-3.6-flash (clé 4) : Expecting ',' delimiter: line 2 column 32 (char 45) → couple suivant
+  ✅ 8/10 [tech] mondiale: Scandale Nvidia: plusieurs dirigeants de Megaspe
+  ✅ 6/10 [world] mondiale: L'Iran décrète un jour férié pour permettre de f
+  🌍 6/10 sans portée internationale : WhatsApp : une fonction « Alerte arnaque » bientôt
+  📉 5/10: « La loi permet de retirer votre consentement » : après
+  📉 3/10: Amazon brade ses produits phares pour Noël : jusqu’à -5
+  📉 3/10: Linux bat-il vraiment Windows sur l’IA locale ? On a me
+  🌍 7/10 sans portée internationale : Beirut roads reopen after ninth and largest day of
+  ✅ 6/10 [crypto] mondiale: With U.S. rate increase priced in, crypto market
+  📉 3/10: AirPods Pro 3 Are Still at Their Black Friday Price
+  📉 3/10: The Ex-Bot Saved Me From Hitting Up My Ex—and Annoying 
+  🏁 Classement final (score · médias · âge) :
+     10/10 · 3 média(s) · 0.4h — Une IA capable de casser le chiffrement du W
+     10/10 · 1 média(s) · 0.3h — Israel’s Knesset overturns Netanyahu’s judic
+     10/10 · 2 média(s) · 0.5h — Emmanuel Macron a demandé au ministre de l'I
+     9/10 · 1 média(s) · 0.2h — Scandale Nvidia: plusieurs dirigeants de Meg
+     10/10 · 1 média(s) · 1.6h — Houthi projectile hits Riyadh skyscraper inj
+  ⚠️ gemini-3.6-flash (clé 2) : Unterminated string starting at: line 1 column 38 (char 37) → couple suivant
+  ⚠️ gemini-3.6-flash (clé 3) : Expecting value: line 1 column 1 (char 0) → couple suivant
+  ⚠️ gemini-3.6-flash (clé 4) : Unterminated string starting at: line 3 column 3 (char 18) → couple suivant
+  ⚠️ Histoire échouée : 'histoire'
+  → 1 sélectionné(s) [ai]
+  ⚠️ gemini-3.6-flash (clé 2) : Unterminated string starting at: line 1 column 168 (char 167 → couple suivant
+  ⚠️ gemini-3.6-flash (clé 3) : Unterminated string starting at: line 3 column 18 (char 101) → couple suivant
+  ⚠️ gemini-3.6-flash (clé 4) : Unterminated string starting at: line 3 column 18 (char 101) → couple suivant
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  ⏱️ gemini-3.6-flash : 10 requêtes/min atteintes → pause 19 s
+  ⚠️ gemini-3.6-flash (clé 3) : Unterminated string starting at: line 3 column 18 (char 108) → couple suivant
+  ⚠️ gemini-3.6-flash (clé 4) : Unterminated string starting at: line 1 column 151 (char 150 → couple suivant
+  ✂️ Tweet resserré localement (184 → 151 car.)
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  🕒 Âge de l'article à la publication : 0.4h (frais ✅)
+  ❌ Post X échoué : 402 Payment Required
+credits depleted
+  📵 Meta ignoré (réservé aux rendez-vous : decryptage, recap, saviez)
+  ⏸️ Instagram en pause (anti-blocage : min 90 min entre posts)
+  ⚠️ Aucune plateforme n'a publié — sujet NON consommé, réessai au prochain run : Une IA capable de casser le chiffrement du Web ? Anthro
+
+  ── Bilan du cycle (805 s) ──
+     écartés : 2 sans portée internationale · 1 sujet banal
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        ✅
+         3. clé 1 × gemini-3.1-flash-lite        ⚠️ 503 Server Error: Serv
+         4. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         5. clé 1 × gemini-3.6-flash             ⚠️ Unterminated string st
+         6. clé 1 × gemini-3-flash               ⛔ inexistant
+         7. clé 2 × gemini-3.5-flash-lite        ✅
+         8. clé 1 × gemini-3.1-flash-lite        ✅
+         9. clé 1 × gemini-embedding-001         🚫 quota
+        10. clé 2 × gemini-embedding-001         ✅
+        11. clé 1 × gemini-3.1-flash-lite        ✅
+        12. clé 1 × gemini-3.1-flash-lite        🚫 quota
+        13. clé 1 × gemini-3.6-flash             🚫 quota
+        14. clé 2 × gemini-3.5-flash-lite        ✅
+        15. clé 2 × gemini-3.5-flash-lite        ✅
+        16. clé 2 × gemini-3.5-flash-lite        ✅
+        17. clé 2 × gemini-3.5-flash-lite        ✅
+        18. clé 2 × gemini-3.5-flash-lite        ✅
+        19. clé 2 × gemini-3.5-flash-lite        ✅
+        20. clé 2 × gemini-3.5-flash-lite        ✅
+        21. clé 2 × gemini-3.5-flash-lite        ✅
+        22. clé 2 × gemini-3.5-flash-lite        ✅
+        23. clé 2 × gemini-3.5-flash-lite        ✅
+        24. clé 2 × gemini-3.5-flash-lite        ✅
+        25. clé 2 × gemini-3.5-flash-lite        ✅
+        26. clé 2 × gemini-3.5-flash-lite        🚫 quota
+        27. clé 2 × gemini-3.1-flash-lite        🚫 quota
+        28. clé 2 × gemini-3.6-flash             ⚠️ Unterminated string st
+        29. clé 3 × gemini-3.5-flash-lite        ✅
+        30. clé 2 × gemini-3.6-flash             ⚠️ Expecting value: line 
+        31. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        32. clé 3 × gemini-3.1-flash-lite        ✅
+        33. clé 2 × gemini-3.6-flash             ⚠️ Unterminated string st
+        34. clé 3 × gemini-3.1-flash-lite        ✅
+        35. clé 2 × gemini-3.6-flash             ⚠️ Unterminated string st
+        36. clé 3 × gemini-3.1-flash-lite        ✅
+        37. clé 2 × gemini-3.6-flash             ⚠️ Unterminated string st
+        38. clé 3 × gemini-3.1-flash-lite        🚫 quota
+        39. clé 3 × gemini-3.6-flash             ⚠️ Expecting value: line 
+        40. clé 4 × gemini-3.5-flash-lite        ✅
+        … et 40 autres
+     jamais essayé ce cycle : clé 2 × gemini-3-flash · clé 2 × gemini-2.5-flash-lite · clé 3 × gemini-3-flash · clé 3 × gemini-2.5-flash-lite · clé 3 × gemini-embedding-001 · clé 4 × gemini-3-flash · clé 4 × gemini-2.5-flash-lite · clé 4 × gemini-embedding-001 (+5)
+     clés Gemini : 5/5 disponible(s)
+     texte : 5/15 couple(s) clé+modèle disponible(s)
+        prochain : clé 3 × gemini-3.6-flash
+     vecteurs : 4/5 couple(s) clé+modèle disponible(s)
+        prochain : clé 2 × gemini-embedding-001
+     vecteurs restants : gemini 001 0
+     modèles écartés (inexistants) : embedding-001, gemini-2.5-flash-lite, gemini-3-flash, text-embedding-004
+     jetons Gemini : 290,765 entrée · 5,235 sortie
+     ✅ aucun appel payant
