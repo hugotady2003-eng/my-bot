@@ -1,0 +1,253 @@
+
+[21:03] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  💾 Décryptage réutilisé (déjà généré aujourd'hui, 0 coût)
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ pas de miniature RSS fournie par le flux
+  🖼️ Aucune vraie photo exploitable pour cet article
+  ⚠️ Décryptage reporté (aucune image) — le run continue.
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  ⚠️ gemini-2.5-flash-image indisponible (quota image épuisé)
+  ⚠️ gemini-3.1-flash-image indisponible (quota image épuisé)
+  🗓️ Aucun modèle d'image disponible → génération suspendue jusqu'à demain
+  🖼️ Image libre trouvée sur Commons « Maripasoula map »
+  ❌ Post X échoué : 403 Forbidden
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  ❌ Sondage X échoué : 403 Forbidden
+  ❌ Post Facebook échoué : HTTP Error 400: Bad Request | détail : {"error":{"message":"Error validating access token: Session has expired on Tuesday, 21-Jul-26 10:00:00 PDT. The current time is Wednesday, 09-Dec-26 12:03:40 PST.","type":"OAuthException","code":190,"error_subcode":463,"fbtrace_id":"A3F_uPQYvr6SK1EJQjTKy3P"}}
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : Toluca, Sosa, Helinho, #à¸£à¸±à¸à¹à¸«à¹à¸à¸ªà¸¢à¸²à¸¡TheMusicalGALA, Bernardo
+  🔎 « Toluca » : 1 article(s) frais, le plus récent il y a 11.6 h (Goal.com)
+  ⏭️  « Toluca » écarté : trop secondaire (2/10)
+  🔎 « Bernardo » : 1 article(s) frais, le plus récent il y a 17.9 h (OneFootball)
+  ⏭️  « Bernardo » écarté : Anecdote sportive sans fait nouveau marquant.
+  🔎 « Sonic » : 1 article(s) frais, le plus récent il y a 5.0 h (BFM)
+  ⏭️  « Sonic » écarté : trop secondaire (5/10)
+  📈 2 sujet(s) en tendance trouvé(s) dans l'actualité du jour : #RealMadrid, #TheFed
+  ⛔ text-embedding-004 n'existe pas sur ce compte — écarté pour la suite du run
+  ⚠️ Embedding indisponible (modèle introuvable (models/text-embedding-004 is not found for API ver) → comparaison par mots-clés
+  ⛔ embedding-001 n'existe pas sur ce compte — écarté pour la suite du run
+  ⚠️ Embedding indisponible (modèle introuvable (models/embedding-001 is not found for API version ) → comparaison par mots-clés
+  💰 2 sujets chauds analysés en UN seul appel (au lieu de 2)
+  🕐 21h (Paris) — rythme journée (25-45 min · 0 publié(s), 16 restant(s) sur 3.0 h) : 25-45 min
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  📖 8/10 articles lus en 0.9s (22 déjà en cache)
+  📄 5/32 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Ouest-France · Libération · Sciences et Avenir · Blockworks
+  🧠 32 vecteurs calculés en 1 appel(s)
+  🧩 32 articles → 15 événement(s), dont 4 suivi(s) par 3 médias ou plus
+  🚨 Sujet chaud (breaking, 6 médias) : EN DIRECT, budget 2027 : le groupe RN ne votera pa
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧠 6 article(s) sur un autre sujet, écartés du dossier : Al Jazeera, BBC, France Info, Le Monde, Ouest-France
+  🧮 Score 60.0/100 = gravité 8/10 → 36 + 6 médias +11 + frais 0.5h +13
+  🕒 Âge de l'article : 0.7h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  ✂️ Tweet resserré localement (239 → 180 car.)
+  🖼️ 8 image(s) trouvée(s) mais aucune n'a pu être téléchargée
+  🖼️ miniature RSS trop petite, écartée
+  👤 Photo de Sébastien Lecornu (Wikipedia)
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 5 médias) : Mort de Ginette Kolinka, inlassable mémoire des ca
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧠 3 article(s) sur un autre sujet, écartés du dossier : France Bleu, France Info, Libération
+  🧮 Score 87.5/100 = gravité 9/10 → 40 + 5 médias +11 + frais 0.5h +16 + thème porteur +10 + portée internationale +10
+  ⚠️ Affirmations non analysables ('list' object has no attribute 'get')
+  ⚠️ Parcours Wikipédia indisponible pour Mort de Ginette Kolinka (HTTP Error 404: Not Found)
+  🕒 Âge de l'article : 0.5h (frais ✅)
+  🕊️ Hommage validé par le modèle — Décès naturel d'une personnalité publique connu. · décès : mercredi 9 décembre
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  🖼️ Portrait Wikipédia récupéré pour Ginette Kolinka (220 ko)
+  ⚠️ Repérage du visage indisponible (quota vision épuisé) → détection classique
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 6 médias) : Aux États-Unis, la Fed relève ses taux d’un cran p
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧠 5 article(s) sur un autre sujet, écartés du dossier : CNBC, Challenges, Decrypt, L'Express, Ouest-France
+  🧮 Score 91.0/100 = gravité 8/10 → 36 + 6 médias +11 + frais 0.4h +16 + thème porteur +10 + portée mondiale +18
+  🕒 Âge de l'article : 0.1h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ miniature RSS trop petite, écartée
+  👤 Photo de Donald Trump (Wikipedia)
+  ⚠️ Page article illisible pour vidéo (HTTP Error 403: Forbidden)
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 6 médias) : Intelligence artificielle : la CIA prête à mettre 
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 86.5/100 = gravité 7/10 → 32 + 6 médias +11 + frais 0.4h +16 + thème porteur +10 + portée mondiale +18
+  🕒 Âge de l'article : 3.3h (frais ✅)
+  ⚠️ Fetch image: HTTP Error 400: Bad Request
+  🖼️ 1 image(s) trouvée(s) mais aucune n'a pu être téléchargée
+  🖼️ miniature RSS trop petite, écartée
+  🖼️ Aucune vraie photo exploitable pour cet article
+  ⚠️ Fetch image: HTTP Error 400: Bad Request
+  🖼️ 1 image(s) trouvée(s) mais aucune n'a pu être téléchargée
+  🖼️ miniature RSS trop petite, écartée
+  🖼️ Aucune vraie photo exploitable pour cet article
+  🚫 Aucune vraie photo → breaking SANS image (texte seul)
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 6 médias) : "Il ne s'est jamais justifié" : au moins trois Fra
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 55.5/100 = gravité 7/10 → 32 + 6 médias +11 + frais 0.5h +13
+  🕒 Âge de l'article : 0.2h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🕒 Sujet chaud mais article ancien (16h) → pas de breaking sur du réchauffé → suivant
+  🚨 Sujet chaud (breaking, 6 médias) : Fed Raises Interest Rates by 25 Basis Points as Bi
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 95.5/100 = gravité 9/10 → 40 + 6 médias +11 + frais 0.4h +16 + thème porteur +10 + portée mondiale +18
+  🕒 Âge de l'article : 0.9h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ⏱️ gemini-3.5-flash-lite : 15 requêtes/min atteintes → pause 20 s
+  ✂️ Tweet resserré localement (226 → 188 car.)
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  🎥 Vidéo d'actu récupérée (1.1 Mo) chez cdn.decrypt.co → attachée au tweet
+  🎥 Vidéo éditoriale trouvée dans l'article → attachée
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 5 médias) : EN DIRECT Arsenal - Real Madrid : Mbappé titulaire
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 83.0/100 = gravité 8/10 → 36 + 5 médias +11 + frais 0.5h +16 + thème porteur +10 + portée internationale +10
+  🧩 4 affirmation(s) : 0 partagée(s) · 0 divergente(s) · 4 exclusive(s)
+      [1m] ⚡exclusif Kylian Mbappé est titulaire avec le Real Madrid pour affronter Arsenal en Ligu
+      [1m] ⚡exclusif La participation de Kylian Mbappé a longtemps été incertaine en raison d'une g
+      [1m] ⚡exclusif Lille affronte Stuttgart lors de cette 6e journée de Ligue des champions.
+      [1m] ⚡exclusif Ethan Mbappé estime que son transfert à Lille l'a aidé à s'émanciper de son fr
+  🕒 Âge de l'article : 2.1h (frais ✅)
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : tension:0
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 6 médias) : Fed raises rates: What it means for your credit ca
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 91.0/100 = gravité 8/10 → 36 + 6 médias +11 + frais 0.5h +16 + thème porteur +10 + portée mondiale +18
+  🕒 Âge de l'article : 0.4h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✂️ Tweet resserré localement (179 → 147 car.)
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  ⚽ API football-data : 14 match(s) sur 48h, dont France : 0
+  → 32 articles à analyser...
+  ♻️ 8/10 [world] (déjà analysé, cache) : EN DIRECT, budget 2027 : le groupe RN ne votera pa
+  ♻️ 8/10 [world] (déjà analysé, cache) : Présidentielle 2027 : sous pression, Emmanuel Macr
+  ♻️ 9/10 [hommage] (déjà analysé, cache) : Mort de Ginette Kolinka, inlassable mémoire des ca
+  ♻️ 7/10 [ai] (déjà analysé, cache) : Intelligence artificielle : la CIA prête à mettre 
+  ♻️ 7/10 [sports] (déjà analysé, cache) : Stuttgart-Lille: le LOSC croit encore à la qualif'
+  ♻️ 8/10 [world] (déjà analysé, cache) : Budget de la Sécurité sociale : le RN ne déposera 
+  ♻️ 7/10 [world] (déjà analysé, cache) : "Il ne s'est jamais justifié" : au moins trois Fra
+  ♻️ 9/10 [breaking] (déjà analysé, cache) : Ginette Kolinka, rescapée française d’Auschwitz-Bi
+  ♻️ 8/10 [sports] (déjà analysé, cache) : EN DIRECT Arsenal - Real Madrid : Mbappé titulaire
+  ♻️ 8/10 [markets] (déjà analysé, cache) : Aux États-Unis, la Fed relève ses taux d’un cran p
+  ♻️ 7/10 [world] (déjà analysé, cache) : Guerre en Ukraine : pas d'invitation au G20 pour V
+  ♻️ 6/10 [tech] (déjà analysé, cache) : Contrebande de puces Nvidia vers la Chine : un int
+  ♻️ 7/10 [tech] (déjà analysé, cache) : TikTok, Instagram, YouTube : le Royaume-Uni durcit
+  ♻️ 7/10 [gaming] (déjà analysé, cache) : Jusqu’à 165 000 dollars pour arrêter de jouer à GT
+  ♻️ 7/10 [world] (déjà analysé, cache) : Iran in public shutdown over flu outbreak and gas 
+  ♻️ 7/10 [tech] (déjà analysé, cache) : Businesses told to patch systems over vulnerabilit
+  ♻️ 8/10 [world] (déjà analysé, cache) : Rubio urges Zelenskyy to show US ‘gratitude’ after
+  ♻️ 8/10 [markets] (déjà analysé, cache) : Fed raises rates: What it means for your credit ca
+  ♻️ 6/10 [world] (déjà analysé, cache) : Rubio warns Venezuela opposition against cancellin
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Lagarde calls digital euro ‘much better’ than stab
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Coinbase, Ripple and a16z Among 83 Crypto Firms Pl
+  ♻️ 9/10 [crypto] (déjà analysé, cache) : Fed Raises Interest Rates by 25 Basis Points as Bi
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Venezuela’s sanctions are stablecoins’ proof of co
+  ♻️ 6/10 [space] (déjà analysé, cache) : The catastrophic New Glenn failure appears to have
+  🧠 Batch analyse de 8 articles...
+  ✅ 9/10 [world] neutre: Ginette Kolinka, rescapée d'Auschwitz devenue pa
+  🌍 6/10 sans portée internationale : Prix de l’abonnement, Canal+, Ligue 3… Les questio
+  ✅ 8/10 [markets] mondiale: « Tout sauf une marionnette » : sourde aux intim
+  📉 3/10: Chimène Badi en a ras-le-bol d'être vue comme "une nost
+  📉 2/10: « Pas en capacité d’allier TV et professionnalisme » : 
+  ✅ 7/10 [world] mondiale: Rubio calls Ukraine's Zelensky 'ungrateful' for 
+  📉 2/10: Singapore maker of portable water purifiers wins Nikkei
+  📉 2/10: Here are the shipping deadlines to send your holiday gi
+  🏁 Classement final (score · médias · âge) :
+     10/10 · 3 média(s) · 0.5h — Mort de Ginette Kolinka, inlassable mémoire 
+     10/10 · 3 média(s) · 0.4h — Ginette Kolinka, rescapée française d’Auschw
+     10/10 · 3 média(s) · 0.1h — Aux États-Unis, la Fed relève ses taux d’un 
+     10/10 · 2 média(s) · 0.4h — Fed raises rates: What it means for your cre
+     10/10 · 3 média(s) · 0.1h — Ginette Kolinka, rescapée d'Auschwitz devenu
+  📜 Aucun événement assez connu — skip.
+  → 1 sélectionné(s) [hommage]
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✂️ Tweet resserré localement (209 → 180 car.)
+  🖼️ Portrait Wikipédia récupéré pour Ginette Kolinka (220 ko)
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  ⚠️ Repérage du visage indisponible (quota vision épuisé) → détection classique
+  ⚠️ Repérage du visage indisponible (quota vision épuisé) → détection classique
+  🕊️ Carte hommage : Ginette Kolinka
+  🕒 Âge de l'article à la publication : 0.5h (frais ✅)
+  ❌ Post X échoué : 403 Forbidden
+  ❌ Post Facebook échoué : HTTP Error 400: Bad Request | détail : {"error":{"message":"Error validating access token: Session has expired on Tuesday, 21-Jul-26 10:00:00 PDT. The current time is Wednesday, 09-Dec-26 12:07:08 PST.","type":"OAuthException","code":190,"error_subcode":463,"fbtrace_id":"AlxRKsvbkej06YNjpjjvph6"}}
+  ⏸️ Instagram en pause (anti-blocage : min 90 min entre posts)
+  ⚠️ Aucune plateforme n'a publié — sujet NON consommé, réessai au prochain run : Mort de Ginette Kolinka, inlassable mémoire des camps
+
+  ── Bilan du cycle (245 s) ──
+     écartés : 1 sans portée internationale
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        ✅
+         3. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         4. clé 1 × gemini-3.6-flash             🚫 quota
+         5. clé 1 × gemini-3-flash               ⛔ inexistant
+         6. clé 2 × gemini-3.5-flash-lite        🚫 quota
+         7. clé 2 × gemini-3.1-flash-lite        ✅
+         8. clé 2 × gemini-3.1-flash-lite        ✅
+         9. clé 2 × gemini-3.1-flash-lite        ✅
+        10. clé 2 × gemini-3.1-flash-lite        ✅
+        11. clé 2 × gemini-3.1-flash-lite        ✅
+        12. clé 1 × gemini-embedding-001         🚫 quota
+        13. clé 2 × gemini-embedding-001         🚫 quota
+        14. clé 3 × gemini-embedding-001         🚫 quota
+        15. clé 4 × gemini-embedding-001         ✅
+        16. clé 2 × gemini-3.1-flash-lite        ✅
+        17. clé 2 × gemini-3.1-flash-lite        ✅
+        18. clé 2 × gemini-3.1-flash-lite        ✅
+        19. clé 2 × gemini-3.1-flash-lite        ✅
+        20. clé 2 × gemini-3.1-flash-lite        🚫 quota
+        21. clé 2 × gemini-3.6-flash             🚫 quota
+        22. clé 3 × gemini-3.5-flash-lite        ✅
+        23. clé 3 × gemini-3.5-flash-lite        ✅
+        24. clé 3 × gemini-3.5-flash-lite        ✅
+        25. clé 3 × gemini-3.5-flash-lite        ✅
+        26. clé 3 × gemini-3.5-flash-lite        ✅
+        27. clé 3 × gemini-3.5-flash-lite        ✅
+        28. clé 3 × gemini-3.5-flash-lite        ✅
+        29. clé 3 × gemini-3.5-flash-lite        ✅
+        30. clé 3 × gemini-3.5-flash-lite        ✅
+        31. clé 3 × gemini-3.5-flash-lite        ✅
+        32. clé 3 × gemini-3.5-flash-lite        ✅
+        33. clé 3 × gemini-3.5-flash-lite        ✅
+        34. clé 3 × gemini-3.5-flash-lite        ✅
+        35. clé 3 × gemini-3.5-flash-lite        ✅
+        36. clé 3 × gemini-3.5-flash-lite        ✅
+        37. clé 3 × gemini-3.5-flash-lite        ✅
+        38. clé 3 × gemini-3.5-flash-lite        ✅
+        39. clé 3 × gemini-3.5-flash-lite        ✅
+        40. clé 3 × gemini-3.5-flash-lite        ✅
+        … et 5 autres
+     jamais essayé ce cycle : clé 2 × gemini-2.5-flash-lite · clé 2 × gemini-3-flash · clé 3 × gemini-3.1-flash-lite · clé 3 × gemini-2.5-flash-lite · clé 3 × gemini-3.6-flash · clé 3 × gemini-3-flash · clé 4 × gemini-3.1-flash-lite · clé 4 × gemini-2.5-flash-lite (+9)
+     clés Gemini : 5/5 disponible(s)
+     texte : 9/15 couple(s) clé+modèle disponible(s)
+        prochain : clé 3 × gemini-3.5-flash-lite
+     vecteurs : 2/5 couple(s) clé+modèle disponible(s)
+        prochain : clé 4 × gemini-embedding-001
+     vecteurs restants : gemini 001 0
+     modèles écartés (inexistants) : embedding-001, gemini-2.5-flash-lite, gemini-3-flash, text-embedding-004
+     jetons Gemini : 113,422 entrée · 3,351 sortie
+     ✅ aucun appel payant
