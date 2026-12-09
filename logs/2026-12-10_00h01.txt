@@ -1,0 +1,152 @@
+
+[00:00] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : Arsenal, Mbappe, Konsa, Saliba, Arteta
+  🔎 « Konsa » : 1 article(s) frais, le plus récent il y a 0.1 h (L'Équipe)
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  ⏭️  « Konsa » écarté : trop secondaire (5/10)
+  🔎 « Saliba » : 1 article(s) frais, le plus récent il y a 3.8 h (L'Équipe)
+  ✅ « Saliba » retenu : Choc de Ligue des champions avec Mbappé. (7/10) (+1 au score)
+  📈 3 sujet(s) en tendance trouvé(s) dans l'actualité du jour : #Arsenal, #TheFed, #Saliba
+  ⛔ text-embedding-004 n'existe pas sur ce compte — écarté pour la suite du run
+  ⚠️ Embedding indisponible (modèle introuvable (models/text-embedding-004 is not found for API ver) → comparaison par mots-clés
+  ⛔ embedding-001 n'existe pas sur ce compte — écarté pour la suite du run
+  ⚠️ Embedding indisponible (modèle introuvable (models/embedding-001 is not found for API version ) → comparaison par mots-clés
+  💰 2 sujets chauds analysés en UN seul appel (au lieu de 2)
+  📖 4/4 articles lus en 0.3s (32 déjà en cache)
+  📄 8/37 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Ouest-France · Libération · Sciences et Avenir · Jeuxvideo.com · CoinDesk · The Block
+  🧠 36 vecteurs calculés en 1 appel(s)
+  🧩 37 articles → 12 événement(s), dont 3 suivi(s) par 3 médias ou plus
+  🚨 Sujet chaud (breaking, 3 médias) : Ginette Kolinka, survivante d'Auschwitz-Birkenau, 
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  🧮 Score 60.5/100 = gravité 9/10 → 40 + 3 médias +7 + frais 0.6h +13
+  🔍 2 chiffre(s) confirmé(s) par plusieurs médias
+  🧩 8 affirmation(s) : 6 partagée(s) · 1 divergente(s) · 2 exclusive(s)
+      [3m] Ginette Kolinka, survivante d'Auschwitz-Birkenau, est décédée à l'âge de 101 a
+      [2m] Le décès a été annoncé par la famille à France Télévisions.
+      [2m] Ginette Kolinka a été arrêtée en 1944 à l'âge de 19 ans et déportée à Auschwit
+         ↳ France Info, France Bleu : France Info indique une arrestation en avril 1944, tandis que Fr
+         motif : Incohérence dans les sources historiques citées par les rédactions.
+      [2m] Le père et le frère de Ginette Kolinka ont été assassinés à leur arrivée à Aus
+      [2m] Ginette Kolinka a consacré sa vie à transmettre la mémoire de la Shoah auprès 
+      [2m] Le président Emmanuel Macron a rendu hommage à Ginette Kolinka sur le réseau s
+      [1m] ⚡exclusif Ginette Kolinka a survécu à d'autres camps, notamment Bergen-Belsen et Theresi
+      [1m] ⚡exclusif Ginette Kolinka est la mère du batteur Richard Kolinka et la grand-mère du com
+  📖 Parcours trouvé pour Ginette Kolinka
+  🕒 Âge de l'article : 0.3h (frais ✅)
+  🕊️ Hommage validé par le modèle — Survivante d'Auschwitz et figure historique de la mémoire · décès : non précisée
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  🖼️ Portrait Wikipédia récupéré pour Ginette Kolinka (220 ko)
+  ⚠️ Repérage du visage indisponible (quota vision épuisé) → détection classique
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 11 médias) : Guerre en Ukraine: "Il n'y a pas de fin rapide et 
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧠 10 article(s) sur un autre sujet, écartés du dossier : BFMTV, Blockworks, Challenges, CoinDesk, Journal du Geek
+  🧮 Score 89.0/100 = gravité 8/10 → 36 + 11 médias +15 + frais 3.2h +4 + thème porteur +10 + portée mondiale +18 + ⚡ démission politique → plancher 89
+  🌙 Sujet fort (score 89) mais nuit → il attendra le matin
+  🚨 Sujet chaud (breaking, 10 médias) : Nvidia cuts Jensen Huang's salary to $1 and warns 
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 3 → couple suivant
+  🧠 11 article(s) sur un autre sujet, écartés du dossier : 9to5Google, 9to5Mac, BBC Business, Jeuxvideo.com, Le Monde
+  🧮 Score 87.0/100 = gravité 8/10 → 36 + 10 médias +15 + frais 1.1h +8 + thème porteur +10 + portée mondiale +18
+  🌙 Sujet fort (score 87) mais nuit → il attendra le matin
+  🚨 Sujet chaud (breaking, 11 médias) : Fed raises interest rates by 25 basis points, expe
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 89.0/100 = gravité 9/10 → 40 + 11 médias +15 + frais 3.2h +4 + thème porteur +10 + portée mondiale +18 + ⚡ démission politique → plancher 89
+  🌙 Sujet fort (score 89) mais nuit → il attendra le matin
+  🚨 Sujet chaud (breaking, 1 médias) : Budget de la Sécurité sociale : le RN ne déposera 
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 89.0/100 = gravité 8/10 → 36 + frais 4.5h +2 + thème porteur +10 + fait local -20 + ⚡ démission politique → plancher 89
+  🌙 Sujet fort (score 89) mais nuit → il attendra le matin
+  🚨 Sujet chaud (breaking, 11 médias) : Budget de la Sécurité sociale 2027 : après plus de
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 89.0/100 = gravité 8/10 → 36 + 11 médias +15 + frais 3.2h +4 + thème porteur +10 + portée mondiale +18 + ⚡ démission politique → plancher 89
+  🌙 Sujet fort (score 89) mais nuit → il attendra le matin
+  🚨 Sujet chaud (breaking, 2 médias) : Federal Reserve hikes US interest rate and signals
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 67.5/100 = gravité 9/10 → 40 + 2 médias +4 + frais 2.0h +8 + primeur +5 + portée internationale +10
+  🧩 5 affirmation(s) : 5 partagée(s) · 0 divergente(s) · 0 exclusive(s)
+      [2m] La Réserve fédérale américaine a augmenté ses taux d'intérêt pour les porter e
+      [2m] Le président Donald Trump a exercé des pressions pour que la banque centrale b
+      [2m] Le président de la Fed, Kevin Warsh, a indiqué que d'autres hausses de taux ét
+      [2m] L'inflation annuelle a atteint 3,8 % en octobre, soit près du double de l'obje
+      [2m] La décision de relever les taux a été adoptée à l'unanimité par le comité de p
+  🌙 Sujet fort (score 68) mais nuit → il attendra le matin
+  🚨 Sujet chaud (breaking, 10 médias) : Le choc tient ses promesses, Lens et Lille rayonne
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 82.5/100 = gravité 7/10 → 32 + 10 médias +15 + frais 1.1h +8 + thème porteur +10 + portée mondiale +18
+  🌙 Sujet fort (score 82) mais nuit → il attendra le matin
+  🚨 Sujet chaud (breaking, 11 médias) : Affaire Nvidia : le secrétaire d’État Marco Rubio 
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 89.0/100 = gravité 8/10 → 36 + 11 médias +15 + frais 3.2h +4 + thème porteur +10 + portée mondiale +18 + ⚡ démission politique → plancher 89
+  🌙 Sujet fort (score 89) mais nuit → il attendra le matin
+  🕒 Sujet chaud mais article ancien (19h) → pas de breaking sur du réchauffé → suivant
+  🚨 Sujet chaud (breaking, 1 médias) : Here are the five key takeaways from the Fed rate 
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 67.0/100 = gravité 8/10 → 36 + frais 0.8h +13 + primeur absolue +8 + portée internationale +10
+  🌙 Sujet fort (score 67) mais nuit → il attendra le matin
+  🚨 Sujet chaud (breaking, ? médias) : Kylian Mbappé titulaire pour le choc de Ligue des 
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  📈 Sujet en tendance : score 8 → 9 (+1)
+  → Sujet chaud pas assez fort (score 9) → suivant
+  ⚽ API football-data : 14 match(s) sur 48h, dont France : 0
+  🌙 Nuit : actualités normales suspendues (seules les alertes vitales passent)
+  → 37 articles à analyser...
+  → Rien à publier.
+
+  ── Bilan du cycle (76 s) ──
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         3. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         4. clé 1 × gemini-3.6-flash             🚫 quota
+         5. clé 1 × gemini-3-flash               ⛔ inexistant
+         6. clé 2 × gemini-3.5-flash-lite        🚫 quota
+         7. clé 2 × gemini-3.1-flash-lite        🚫 quota
+         8. clé 2 × gemini-2.5-flash-lite        ⛔ inexistant
+         9. clé 2 × gemini-3.6-flash             🚫 quota
+        10. clé 2 × gemini-3-flash               ⛔ inexistant
+        11. clé 3 × gemini-3.5-flash-lite        ✅
+        12. clé 3 × gemini-3.5-flash-lite        ✅
+        13. clé 3 × gemini-3.5-flash-lite        ✅
+        14. clé 1 × gemini-embedding-001         🚫 quota
+        15. clé 2 × gemini-embedding-001         🚫 quota
+        16. clé 3 × gemini-embedding-001         🚫 quota
+        17. clé 4 × gemini-embedding-001         🚫 quota
+        18. clé 5 × gemini-embedding-001         ✅
+        19. clé 3 × gemini-3.5-flash-lite        ✅
+        20. clé 3 × gemini-3.5-flash-lite        ✅
+        21. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        22. clé 3 × gemini-3.1-flash-lite        ✅
+        23. clé 3 × gemini-3.1-flash-lite        ✅
+        24. clé 3 × gemini-3.1-flash-lite        ✅
+        25. clé 3 × gemini-3.1-flash-lite        ✅
+        26. clé 3 × gemini-3.1-flash-lite        ✅
+        27. clé 3 × gemini-3.1-flash-lite        ✅
+        28. clé 3 × gemini-3.1-flash-lite        🚫 quota
+        29. clé 3 × gemini-3.6-flash             🚫 quota
+        30. clé 4 × gemini-3.5-flash-lite        ✅
+        31. clé 4 × gemini-3.5-flash-lite        ✅
+        32. clé 4 × gemini-3.5-flash-lite        ✅
+     jamais essayé ce cycle : clé 3 × gemini-2.5-flash-lite · clé 3 × gemini-3-flash · clé 4 × gemini-3.6-flash · clé 4 × gemini-3.1-flash-lite · clé 4 × gemini-2.5-flash-lite · clé 4 × gemini-3-flash · clé 5 × gemini-3.6-flash · clé 5 × gemini-3.1-flash-lite (+3)
+     clés Gemini : 5/5 disponible(s)
+     texte : 6/15 couple(s) clé+modèle disponible(s)
+        prochain : clé 4 × gemini-3.5-flash-lite
+     vecteurs : 1/5 couple(s) clé+modèle disponible(s)
+        prochain : clé 5 × gemini-embedding-001
+     vecteurs restants : gemini 001 0
+     modèles écartés (inexistants) : embedding-001, gemini-2.5-flash-lite, gemini-3-flash, text-embedding-004
+     jetons Gemini : 23,178 entrée · 1,766 sortie
+     ✅ aucun appel payant
