@@ -1,0 +1,263 @@
+
+[10:12] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  🧠 2 article(s) sur un autre sujet, écartés du dossier : BFMTV, L'Express
+  ⚠️ Fetch image: HTTP Error 400: Bad Request
+  🖼️ 1 image(s) trouvée(s) mais aucune n'a pu être téléchargée
+  🖼️ pas de miniature RSS fournie par le flux
+  🖼️ Aucune vraie photo exploitable pour cet article
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🖼️ Image libre trouvée sur Commons « Tirs »
+  🖼️ Image libre trouvée sur Commons « missiles »
+  🖼️ Image libre trouvée sur Commons « balistiques »
+  🖼️ Décryptage illustré par 3 image(s) différente(s) sur 6 plans
+  ⛔ gemini-3.1-flash-tts n'existe pas sur ce compte — écarté pour la suite du run
+  ⚠️ Voix de synthèse indisponible (modèle introuvable (models/gemini-3.1-flash-tts is not found for API v) → vidéo sans voix
+  ⚠️ Voix de synthèse indisponible (modèle introuvable (gemini-3.1-flash-tts, déjà constaté)) → vidéo sans voix
+  ⚠️ Voix de synthèse indisponible (modèle introuvable (gemini-3.1-flash-tts, déjà constaté)) → vidéo sans voix
+  ⚠️ Voix de synthèse indisponible (modèle introuvable (gemini-3.1-flash-tts, déjà constaté)) → vidéo sans voix
+  ⚠️ Voix de synthèse indisponible (modèle introuvable (gemini-3.1-flash-tts, déjà constaté)) → vidéo sans voix
+  🎞️ Montage : 6 plans, 31.6s
+  🎬 Carrousel vidéo (54s, 6 slides, sans son)
+  🚦 Vidéo TikTok NON VALIDÉE — 1 défaut(s) :
+     • RÉPÉTITION entre les plans 1 et 2
+  🚫 Défauts éditoriaux → version TikTok abandonnée ce jour
+  📤 Upload vidéo sur X...
+  ✅ Vidéo uploadée
+  ❌ Post X échoué : 402 Payment Required
+credits depleted
+  ❌ Post Facebook échoué : HTTP Error 400: Bad Request | détail : {"error":{"message":"Error validating access token: Session has expired on Tuesday, 21-Jul-26 10:00:00 PDT. The current time is Thursday, 10-Dec-26 01:14:34 PST.","type":"OAuthException","code":190,"error_subcode":463,"fbtrace_id":"AVQKZTswym0EzrMutmiK3U4"}}
+  🛑 X n'a pas publié → le décryptage retentera au prochain run (contenu en cache)
+  ⚠️ gemini-2.5-flash-image indisponible (quota image épuisé)
+  ⚠️ gemini-3.1-flash-image indisponible (quota image épuisé)
+  🗓️ Aucun modèle d'image disponible → génération suspendue jusqu'à demain
+  🖼️ Image libre trouvée sur Commons « plastic pen cap »
+  ⏱️ vision : API indisponible (503) → nouvelle tentative dans 8 s
+  ⏱️ vision : API indisponible (503) → nouvelle tentative dans 8 s
+  🔎 Gemini 503 — This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.
+  ⚠️ Contrôle visuel indisponible (503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent) → image conservée
+  ❌ Post X échoué : 402 Payment Required
+credits depleted
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : #DMMGAMES15å¨å¹´, #AFairXOrmKornnaphat, #LoveAndWar, #LotussAppXPerthSanta, #KhanSir
+  🌍 « LoveAndWar » : aucune reprise en français, source internationale retenue
+  🕐 10h (Paris) — rythme journée (34-70 min · 0 publié(s), 16 restant(s) sur 14.0 h) : 34-70 min
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  📖 12/13 articles lus en 1.8s (21 déjà en cache)
+  📄 6/36 article(s) sans corps lisible → recoupement sur titre et résumé seuls : The Block · Libération · Ouest-France · CoinDesk · Blockworks
+  🧠 34 vecteurs calculés en 1 appel(s)
+  🧩 36 articles → 21 événement(s), dont 4 suivi(s) par 3 médias ou plus
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : L’UE officialise l’euro numérique : gratuit, utilisa
+  🚨 Sujet chaud (breaking, 2 médias) : "Elle était la conscience d'un siècle" : après la 
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 56.5/100 = gravité 9/10 → 40 + 2 médias +4 + frais 7.5h +2 + thème porteur +10
+  🔍 1 chiffre(s) confirmé(s) par plusieurs médias
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  ⚠️ Affirmations non analysables ('list' object has no attribute 'get')
+  📖 Parcours trouvé pour Ginette Kolinka
+  🕒 Âge de l'article : 2.8h (frais ✅)
+  🕊️ Hommage validé par le modèle — Décès d'une personnalité publique connu, passeuse de mémoire · décès : mercredi 8 décembre
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ⚠️ Fetch image: HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reporting this message (01f0bde)
+  ⚠️ Portrait Wikipédia illisible pour Ginette Kolinka
+  ⏱️ vision : API indisponible (503) → nouvelle tentative dans 8 s
+  ⏱️ vision : API indisponible (503) → nouvelle tentative dans 8 s
+  🔎 Gemini 503 — This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.
+  ⚠️ Contrôle visuel indisponible (503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent) → image conservée
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  ⚪ Écarté (-5, pénalisé par « \b(?:téléréalité ») : En Israël, Gadi Eisenkot s’apprête à tourner la page
+  🚨 Sujet chaud (breaking, 1 médias) : Budget 2027 : Sébastien Lecornu refait ses comptes
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 28.0/100 = gravité 8/10 → 36 + frais 4.3h +2 + thème porteur +10 + fait local -20 + sous la barre des faits locaux (66)
+  → Sujet chaud pas assez fort (score 28) → suivant
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : Soumission chimique : « un enjeu d’image et de notor
+  🚨 Sujet chaud (breaking, 1 médias) : La Fed relève ses taux et défie les pressions de D
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 67.0/100 = gravité 8/10 → 36 + frais 1.7h +8 + primeur +5 + portée mondiale +18
+  🕒 Âge de l'article : 1.7h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✂️ Tweet resserré localement (186 → 147 car.)
+  ⚠️ Fetch image: HTTP Error 404: Not Found
+  ⚠️ Fetch image: HTTP Error 404: Not Found
+  ⚠️ Fetch image: HTTP Error 404: Not Found
+  ⚠️ Fetch image: HTTP Error 404: Not Found
+  📺 Bandeau d'information détecté sur l'image → écartée
+  ⚠️ Fetch image: HTTP Error 404: Not Found
+  ⚠️ Fetch image: HTTP Error 404: Not Found
+  ⚠️ Fetch image: HTTP Error 404: Not Found
+  ⚠️ Fetch image: HTTP Error 404: Not Found
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 2 médias) : PlayStation Plus Extra et Premium : l’un des meill
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 52.0/100 = gravité 6/10 → 27 + 2 médias +4 + frais 0.2h +16 + primeur +5
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🧩 4 affirmation(s) : 4 partagée(s) · 0 divergente(s) · 0 exclusive(s)
+      [2m] Neuf nouveaux jeux rejoignent les catalogues PlayStation Plus Extra et Premium
+      [2m] Astro Bot intègre le catalogue Extra du PlayStation Plus le 15 décembre 2026.
+      [2m] Le catalogue Premium s'enrichit de Tetris Forever et du premier Ratchet and Cl
+      [2m] Les abonnements PlayStation Plus se déclinent en trois formules : Essential à 
+  🕒 Âge de l'article : 0.2h (frais ✅)
+  ⏱️ gemini-3.5-flash-lite : 15 requêtes/min atteintes → pause 4 s
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  ✂️ Tweet resserré localement (167 → 117 car.)
+  ⏱️ vision : API indisponible (503) → nouvelle tentative dans 8 s
+  ⏱️ vision : API indisponible (503) → nouvelle tentative dans 8 s
+  🔎 Gemini 503 — This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.
+  ⚠️ Contrôle visuel indisponible (503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent) → image conservée
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : energie:1
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 3 médias) : Nvidia : Jensen Huang réduit sa rémunération à un 
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 46.0/100 = gravité 6/10 → 27 + 3 médias +7 + frais 5.3h +2 + portée internationale +10
+  🧩 4 affirmation(s) : 3 partagée(s) · 0 divergente(s) · 1 exclusive(s)
+      [3m] Jensen Huang voit sa rémunération fixée à un dollar symbolique par an et renon
+      [2m] Nvidia fait l'objet d'enquêtes gouvernementales américaines et internes suite 
+      [3m] Nvidia avertit qu'elle pourrait écoper d'amendes importantes et devoir réviser
+      [1m] ⚡exclusif Jensen Huang reste l'un des plus grands actionnaires individuels de Nvidia, av
+  🕒 Âge de l'article : 0.1h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  📺 Bandeau d'information détecté sur l'image → écartée
+  🖼️🤝 Image récupérée chez un média jumeau (BBC) — même sujet
+  ⏱️ vision : API indisponible (503) → nouvelle tentative dans 8 s
+  ⏱️ vision : API indisponible (503) → nouvelle tentative dans 8 s
+  🔎 Gemini 503 — This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.
+  ⚠️ Contrôle visuel indisponible (503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent) → image conservée
+  🤝 Image d'origine hors-sujet → photo d'un autre média retenue
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🕒 Sujet chaud mais article ancien (12h) → pas de breaking sur du réchauffé → suivant
+  🚨 Sujet chaud (breaking, 1 médias) : «Le trafic de drogue doit cesser pour que cessent 
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 89.0/100 = gravité 7/10 → 32 + frais 0.3h +16 + thème porteur +10 + primeur absolue +8 + ⚡ crise institutionnelle → plancher 89
+  🕒 Âge de l'article : 0.3h (frais ✅)
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  ✂️ Tweet resserré localement (196 → 145 car.)
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ miniature RSS trop petite, écartée
+  🖼️ Aucune vraie photo exploitable pour cet article
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ miniature RSS trop petite, écartée
+  🖼️ Aucune vraie photo exploitable pour cet article
+  🚫 Aucune vraie photo → breaking SANS image (texte seul)
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  ⚽ API football-data : 0 match(s) sur 48h, dont France : 0
+  → 36 articles à analyser...
+  ♻️ 7/10 [world] (déjà analysé, cache) : En Israël, Gadi Eisenkot s’apprête à tourner la pa
+  ♻️ 8/10 [world] (déjà analysé, cache) : Budget 2027 : Sébastien Lecornu refait ses comptes
+  ♻️ 7/10 [world] (déjà analysé, cache) : Russie-Etats-Unis : la discrète visite du patron d
+  ♻️ 9/10 [hommage] (déjà analysé, cache) : "Elle était la conscience d'un siècle" : après la 
+  ♻️ 9/10 [breaking] (déjà analysé, cache) : Ginette Kolinka, rescapée française d’Auschwitz-Bi
+  ♻️ 7/10 [ai] (déjà analysé, cache) : L'IA de Google surcharge les centres de régulation
+  ♻️ 7/10 [world] (déjà analysé, cache) : «Le trafic de drogue doit cesser pour que cessent 
+  ♻️ 8/10 [markets] (déjà analysé, cache) : La Fed relève ses taux et défie les pressions de D
+  ♻️ 6/10 [gaming] (déjà analysé, cache) : PlayStation Plus Extra et Premium : l’un des meill
+  ♻️ 6/10 [tech] (déjà analysé, cache) : Nvidia : Jensen Huang réduit sa rémunération à un 
+  ♻️ 6/10 [gaming] (déjà analysé, cache) : PlayStation Plus Extra et Premium : l’un des meill
+  ♻️ 8/10 [world] (déjà analysé, cache) : Israeli parliament expected to approve new governm
+  ♻️ 8/10 [business] (déjà analysé, cache) : Nvidia cuts Jensen Huang's pay to $1 and warns of 
+  ♻️ 8/10 [business] (déjà analysé, cache) : Nvidia cuts Jensen Huang's pay to $1 and warns of 
+  ♻️ 9/10 [markets] (déjà analysé, cache) : Federal Reserve hikes US interest rate and signals
+  ♻️ 7/10 [world] (déjà analysé, cache) : U.S. cannot bring troops back home as Iran must no
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : New Lummis bill would bar bitcoin ETFs from ditchi
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Hong Kong passes crypto tax break, courting funds 
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : CryptoQuant says Bitcoin’s quantum upgrade could t
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : SEC’s Trading and Markets Division to prioritize f
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Ethereum Foundation Enters 'War Mode' Against Quan
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Venezuela’s sanctions are stablecoins’ proof of co
+  ♻️ 7/10 [space] (déjà analysé, cache) : NASA's Mars Odyssey orbiter runs out of fuel after
+  🧠 Batch analyse de 13 articles...
+  🌍 6/10 sans portée internationale : Le prix de référence du gaz va encore augmenter en
+  ✅ 7/10 [world] mondiale: La Corée du Nord tire des missiles balistiques p
+  ✅ 7/10 [world] mondiale: Il faut parfois 45 jours pour envoyer un train m
+  🌍 7/10 sans portée internationale : Virus hivernaux : l’épidémie de grippe s’étend dés
+  ✅ 6/10 [business] large: Monnaie : pourquoi Victor Hugo va remplacer Mari
+  🌍 6/10 sans portée internationale : Soumission chimique : « un enjeu d’image et de not
+  📉 5/10: Présidentielle 2027 - sondage : les Français sont les E
+  📉 3/10: "Tant que je serai maire, il n'y aura pas Master Poulet
+  📉 3/10: "Pas le bienvenu chez les ch’tis" : la venue du député 
+  ✅ 8/10 [business] large: L’UE officialise l’euro numérique : gratuit, uti
+  📉 4/10: « Un million de téléchargements par semaine » : la popu
+  📉 3/10: Sony Music Entertainment devient le premier actionnaire
+  📉 3/10: The Elder Scrolls 3: Morrowind rejoint le club des jeux
+  🏁 Classement final (score · médias · âge) :
+     9/10 · 3 média(s) · 0.1h — Nvidia : Jensen Huang réduit sa rémunération
+     9/10 · 1 média(s) · 0.1h — L’UE officialise l’euro numérique : gratuit,
+     10/10 · 2 média(s) · 2.9h — "Elle était la conscience d'un siècle" : apr
+     8/10 · 1 média(s) · 0.3h — «Le trafic de drogue doit cesser pour que ce
+     8/10 · 2 média(s) · 0.2h — PlayStation Plus Extra et Premium : l’un des
+  ⚠️ Histoire échouée : 'histoire'
+  → 1 sélectionné(s) [tech]
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✂️ Tweet resserré localement (278 → 241 car.)
+  📺 Bandeau d'information détecté sur l'image → écartée
+  🖼️🤝 Image récupérée chez un média jumeau (BBC) — même sujet
+  ⏱️ vision : API indisponible (503) → nouvelle tentative dans 8 s
+  ⏱️ vision : API indisponible (503) → nouvelle tentative dans 8 s
+  🔎 Gemini 503 — This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.
+  ⚠️ Contrôle visuel indisponible (503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent) → image conservée
+  🤝 Image d'origine hors-sujet → photo d'un autre média retenue
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : tech:1
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  🕒 Âge de l'article à la publication : 0.1h (frais ✅)
+  📤 Upload vidéo sur X...
+  ✅ Vidéo uploadée
+  ❌ Post X échoué : 402 Payment Required
+credits depleted
+  ⚠️ Vidéo FB échouée : HTTP Error 400: Bad Request → fallback photo
+  ❌ Post Facebook échoué : HTTP Error 400: Bad Request | détail : {"error":{"message":"Error validating access token: Session has expired on Tuesday, 21-Jul-26 10:00:00 PDT. The current time is Thursday, 10-Dec-26 01:19:55 PST.","type":"OAuthException","code":190,"error_subcode":463,"fbtrace_id":"AOzmvXed9BgkLodq0e8-yGk"}}
+  ⏸️ Instagram en pause (anti-blocage : min 90 min entre posts)
+  ⚠️ Aucune plateforme n'a publié — sujet NON consommé, réessai au prochain run : Nvidia : Jensen Huang réduit sa rémunération à un dolla
+
+  ── Bilan du cycle (467 s) ──
+     écartés : 3 sujet banal · 3 sans portée internationale
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        ✅
+         2. clé 1 × gemini-3.5-flash-lite        ✅
+         3. clé 1 × gemini-3.5-flash-lite        ✅
+         4. clé 1 × gemini-3.5-flash-lite        ✅
+         5. clé 1 × gemini-embedding-001         ✅
+         6. clé 1 × gemini-3.5-flash-lite        ✅
+         7. clé 1 × gemini-3.5-flash-lite        ✅
+         8. clé 1 × gemini-3.5-flash-lite        ✅
+         9. clé 1 × gemini-3.5-flash-lite        ✅
+        10. clé 1 × gemini-3.5-flash-lite        ✅
+        11. clé 1 × gemini-3.5-flash-lite        ✅
+        12. clé 1 × gemini-3.5-flash-lite        ✅
+        13. clé 1 × gemini-3.5-flash-lite        ✅
+        14. clé 1 × gemini-3.5-flash-lite        ✅
+        15. clé 1 × gemini-3.5-flash-lite        ✅
+        16. clé 1 × gemini-3.5-flash-lite        ✅
+        17. clé 1 × gemini-3.5-flash-lite        ✅
+        18. clé 1 × gemini-3.5-flash-lite        ✅
+        19. clé 1 × gemini-3.5-flash-lite        ✅
+        20. clé 1 × gemini-3.5-flash-lite        ✅
+        21. clé 1 × gemini-3.5-flash-lite        ✅
+        22. clé 1 × gemini-3.5-flash-lite        ✅
+        23. clé 1 × gemini-3.5-flash-lite        ✅
+        24. clé 1 × gemini-3.5-flash-lite        ✅
+        25. clé 1 × gemini-3.5-flash-lite        ✅
+        26. clé 1 × gemini-3.5-flash-lite        ✅
+        27. clé 1 × gemini-3.5-flash-lite        ✅
+        28. clé 1 × gemini-3.5-flash-lite        ✅
+        29. clé 1 × gemini-3.5-flash-lite        ✅
+     jamais essayé ce cycle : clé 1 × gemini-3-flash · clé 1 × embedding-001 · clé 1 × text-embedding-004 · clé 1 × gemini-3.1-flash-lite · clé 1 × gemini-2.5-flash-lite · clé 1 × gemini-3.6-flash · clé 2 × gemini-3-flash · clé 2 × embedding-001 (+30)
+     clés Gemini : 5/5 disponible(s)
+     texte : 25/25 couple(s) clé+modèle disponible(s)
+     vecteurs : 15/15 couple(s) clé+modèle disponible(s)
+     vecteurs restants : gemini 001 320 · text 004 800 · legacy 001 800
+     modèles écartés (inexistants) : gemini-3.1-flash-tts
+     jetons Gemini : 93,011 entrée · 4,119 sortie
+     ✅ aucun appel payant
