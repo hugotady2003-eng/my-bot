@@ -1,0 +1,149 @@
+
+[16:03] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  🧠 2 article(s) sur un autre sujet, écartés du dossier : Sud Ouest
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 3 → couple suivant
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 4 → couple suivant
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 5 → couple suivant
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 5 → couple suivant
+  ⚠️ gemini-3.6-flash (clé 5) : Unterminated string starting at: line 4 column 5 (char 98) → couple suivant
+  ⚠️ gen_carousel: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChtFf2mcBBsn128voxxJM'}
+  🚫 gemini-3.6-flash épuisé sur la clé 5 → couple suivant
+  ⚠️ Le Saviez-vous ignoré (Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request)
+  ⚠️ Sondage échoué : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChtFhqM6u7drTvJ3LAbRp'}
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : #FoolInLoveEP19, I Don&#39;t Get It, #THEå¤ä¼, #å¥½ãã·ãã¥ã¾ã¨ã¡ã¼ã«ã¼, #ããã¨æ¥å
+  🌍 « FoolInLoveEP19 » : aucune reprise en français, source internationale retenue
+  🌍 « I Don&#39;t Get It » : aucune reprise en français, source internationale retenue
+  ⛔ text-embedding-004 n'existe pas sur ce compte — écarté pour la suite du run
+  ⚠️ Embedding indisponible (modèle introuvable (models/text-embedding-004 is not found for API ver) → comparaison par mots-clés
+  ⛔ embedding-001 n'existe pas sur ce compte — écarté pour la suite du run
+  ⚠️ Embedding indisponible (modèle introuvable (models/embedding-001 is not found for API version ) → comparaison par mots-clés
+  🕐 16h (Paris) — rythme journée (25-45 min · 0 publié(s), 16 restant(s) sur 8.0 h) : 25-45 min
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  📖 18/25 articles lus en 3.8s (60 déjà en cache)
+  📄 12/85 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Libération · Ouest-France · The Block · Sciences et Avenir · Jeuxvideo.com · Blockworks
+  🛑 Aucun couple clé+modèle disponible pour les vecteurs (0 restant(s))
+  🧩 85 articles → 85 événement(s)
+  🚨 Sujet chaud (breaking, 1 médias) : Vladimir Poutine se dit prêt à établir des relatio
+  ⚠️ Note de gravité hors bornes (77) → ramenée dans 0-10
+  🧮 Score 79.0/100 = gravité 10/10 → 45 + frais 0.1h +16 + primeur absolue +8 + portée internationale +10
+  🕒 Âge de l'article : 0.1h (frais ✅)
+  ❌ Breaking échoué : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChtFoXL3s13vBFkZQ3JKn'}
+  🚨 Sujet chaud (breaking, 1 médias) : Nvidia cuts Jensen Huang's pay to $1 and warns of 
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 48.0/100 = gravité 8/10 → 36 + frais 5.0h +2 + portée internationale +10
+  🕒 Âge de l'article : 5.0h (frais ✅)
+  ❌ Publication sujet chaud échouée : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChtFomP9SVfDjrFbXfYej'}
+  ⚪ Écarté (1, pénalisé par « pourrait ») : Selon ce leak, Disney pourrait frapper fort aux Game
+  ⚪ Écarté (-3, pénalisé par « pourrait ») : Qui est Gadi Eisenkot, l’anti-Nétanyahou qui pourrai
+  🕒 Sujet chaud mais article ancien (6h) → pas de breaking sur du réchauffé → suivant
+  ⚪ Écarté (-5, pénalisé par « pourrait, comment  ») : Rachat de M6 par TF1, le retour… Pourquoi ça pourrai
+  🚨 Sujet chaud (breaking, 1 médias) : IA : le magazine « Time » nomme le patron d’Anthro
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 83.5/100 = gravité 7/10 → 32 + frais 0.3h +16 + thème porteur +10 + primeur absolue +8 + portée mondiale +18
+  🕒 Âge de l'article : 0.3h (frais ✅)
+  ❌ Breaking échoué : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChtFp1VxQNQHxWR9ov8rU'}
+  🚨 Sujet chaud (breaking, 1 médias) : Le nombre de loups bondit de 25 % en France, mais 
+  ⚠️ second avis de catégorie indisponible : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChtFpVVCq5aQRztz14Mhj'}
+  ⚠️ Note de gravité hors bornes (77) → ramenée dans 0-10
+  🧮 Score 79.0/100 = gravité 10/10 → 45 + frais 0.1h +16 + thème porteur +10 + primeur absolue +8
+  🕒 Âge de l'article : 0.1h (frais ✅)
+  ❌ Breaking échoué : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChtFpjZnWd37AuVJiNJoF'}
+  🚨 Sujet chaud (breaking, 1 médias) : Procès de Jean-Vincent Placé : l’ancien secrétaire
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 65.5/100 = gravité 7/10 → 32 + frais 0.4h +16 + thème porteur +10 + primeur absolue +8
+  🕒 Âge de l'article : 0.4h (frais ✅)
+  ❌ Publication sujet chaud échouée : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChtFq1TFwbkJwjtmnBKZB'}
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : Twin Peaks en jeu vidéo devient enfin une réalité, a
+  ⚪ Écarté (-2, pénalisé par « comment  ») : Si vous glissez des billets à vos petits-enfants à N
+  ⚽ API football-data : 0 match(s) sur 48h, dont France : 0
+  → 85 articles à analyser...
+  ♻️ 8/10 [world] (déjà analysé, cache) : Israël : le sort du futur gouvernement Eisenkot en
+  ♻️ 7/10 [business] (déjà analysé, cache) : Énergie : le prix du gaz va augmenter de 3,9 % le 
+  ♻️ 7/10 [world] (déjà analysé, cache) : EN DIRECT Guerre en Ukraine : Poutine refuse de s'
+  ♻️ 7/10 [ai] (déjà analysé, cache) : IA : le magazine « Time » nomme le patron d’Anthro
+  ♻️ 7/10 [world] (déjà analysé, cache) : Procès de Jean-Vincent Placé : l’ancien secrétaire
+  ♻️ 7/10 [world] (déjà analysé, cache) : Vladimir Poutine : fin de la guerre en Ukraine, ar
+  ♻️ 8/10 [markets] (déjà analysé, cache) : La Fed relève ses taux et défie les pressions de D
+  ♻️ 7/10 [business] (déjà analysé, cache) : Washington riposte au « fentanyl automobile » de P
+  ♻️ 8/10 [business] (déjà analysé, cache) : Nvidia cuts Jensen Huang's pay to $1 and warns of 
+  ♻️ 6/10 [markets] (déjà analysé, cache) : U.S. consumer prices dip in November, but annual r
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : OG Bitcoin Miner Wakes After 15 Years to Move $27M
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Venezuela’s sanctions are stablecoins’ proof of co
+  ♻️ 7/10 [space] (déjà analysé, cache) : NASA's Mars Odyssey orbiter runs out of fuel after
+  🎯 Pré-classement : 52 articles écartés, les 20 plus prometteurs partent en analyse
+  🧠 Batch analyse de 20 articles...
+  ❌ Batch analyse: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChtFqHLjQfXRspXfGddBE'}
+  🏁 Classement final (score · médias · âge) :
+     9/10 · 1 média(s) · 0.3h — Israël : le sort du futur gouvernement Eisen
+     9/10 · 2 média(s) · 0.3h — IA : le magazine « Time » nomme le patron d’
+     10/10 · 3 média(s) · 2.9h — Vladimir Poutine : fin de la guerre en Ukrai
+     8/10 · 1 média(s) · 0.4h — Procès de Jean-Vincent Placé : l’ancien secr
+     10/10 · 2 média(s) · 5.0h — Nvidia cuts Jensen Huang's pay to $1 and war
+  ⚠️ Histoire échouée : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChtFqf3hXvuUYC2QP4dSb'}
+  → 1 sélectionné(s) [world]
+  ❌ Envoi 'Israël : le sort du futur gouvernement E': Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChtFqu7nci1tZ9RDjBt52'}
+
+  ── Bilan du cycle (368 s) ──
+     écartés : 5 sujet banal
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         3. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         4. clé 1 × gemini-3.6-flash             🚫 quota
+         5. clé 1 × gemini-3-flash               ⛔ inexistant
+         6. clé 2 × gemini-3.5-flash-lite        ✅
+         7. clé 2 × gemini-3.5-flash-lite        ✅
+         8. clé 2 × gemini-3.5-flash-lite        🚫 quota
+         9. clé 2 × gemini-3.1-flash-lite        🚫 quota
+        10. clé 2 × gemini-3.6-flash             🚫 quota
+        11. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        12. clé 3 × gemini-3.1-flash-lite        🚫 quota
+        13. clé 3 × gemini-3.6-flash             🚫 quota
+        14. clé 4 × gemini-3.5-flash-lite        🚫 quota
+        15. clé 4 × gemini-3.1-flash-lite        🚫 quota
+        16. clé 4 × gemini-3.6-flash             🚫 quota
+        17. clé 5 × gemini-3.5-flash-lite        🚫 quota
+        18. clé 5 × gemini-3.1-flash-lite        🚫 quota
+        19. clé 5 × gemini-3.6-flash             ⚠️ Unterminated string st
+        20. clé 5 × gemini-3.6-flash             🚫 quota
+        21. clé 1 × gemini-embedding-001         🚫 quota
+        22. clé 2 × gemini-embedding-001         🚫 quota
+        23. clé 3 × gemini-embedding-001         🚫 quota
+        24. clé 4 × gemini-embedding-001         🚫 quota
+        25. clé 5 × gemini-embedding-001         🚫 quota
+     jamais essayé ce cycle : clé 2 × gemini-2.5-flash-lite · clé 2 × gemini-3-flash · clé 3 × gemini-2.5-flash-lite · clé 3 × gemini-3-flash · clé 4 × gemini-2.5-flash-lite · clé 4 × gemini-3-flash · clé 5 × gemini-2.5-flash-lite · clé 5 × gemini-3-flash
+     clés Gemini : 5/5 disponible(s)
+     texte : 0/15 couple(s) clé+modèle disponible(s)
+     vecteurs : 0/5 couple(s) clé+modèle disponible(s)
+     vecteurs restants : gemini 001 0
+     modèles écartés (inexistants) : embedding-001, gemini-2.5-flash-lite, gemini-3-flash, text-embedding-004
+     jetons Gemini : 6,326 entrée · 155 sortie
+     ⚠️ 24 appel(s) payés chez Claude (le gratuit n'a pas suffi)
