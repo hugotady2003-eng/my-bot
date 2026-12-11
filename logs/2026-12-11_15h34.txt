@@ -1,0 +1,268 @@
+
+[15:27] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  💾 Décryptage réutilisé (déjà généré aujourd'hui, 0 coût)
+  ⚠️ Fetch image: HTTP Error 400: Bad Request
+  🖼️ 1 image(s) trouvée(s) mais aucune n'a pu être téléchargée
+  🖼️ pas de miniature RSS fournie par le flux
+  🖼️ Aucune vraie photo exploitable pour cet article
+  ⚠️ Décryptage reporté (aucune image) — le run continue.
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  ⚠️ gemini-2.5-flash-image indisponible (quota image épuisé)
+  ⚠️ gemini-3.1-flash-image indisponible (quota image épuisé)
+  🗓️ Aucun modèle d'image disponible → génération suspendue jusqu'à demain
+  🖼️ Image libre trouvée sur Commons « fusilli pasta texture »
+  ❌ Post X échoué : 402 Payment Required
+credits depleted
+  ❌ Sondage X échoué : 402 Payment Required
+credits depleted
+  ❌ Post Facebook échoué : HTTP Error 400: Bad Request | détail : {"error":{"message":"Error validating access token: Session has expired on Tuesday, 21-Jul-26 10:00:00 PDT. The current time is Friday, 11-Dec-26 06:27:52 PST.","type":"OAuthException","code":190,"error_subcode":463,"fbtrace_id":"A11tTY5-xZbbeRoh7Ao4ddI"}}
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : #ã¿ã¤ã ã¬ã¹ãã³, Punch, #äºæ¨å·¦äº¬3D, ì´ì¥ëì, ãã³ããã
+  🔎 « Punch » : 1 article(s) frais, le plus récent il y a 4.3 h (Le Monde.fr)
+  ⏭️  « Punch » écarté : trop secondaire (2/10)
+  🌍 « LOST10 » : aucune reprise en français, source internationale retenue
+  🕐 15h (Paris) — rythme journée (25-45 min · 0 publié(s), 16 restant(s) sur 9.0 h) : 25-45 min
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  📖 9/11 articles lus en 1.2s (27 déjà en cache)
+  📄 9/38 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Ouest-France · CoinDesk · The Block · Libération · Jeuxvideo.com · Blockworks
+  ⛔ text-embedding-004 n'existe pas sur ce compte — écarté pour la suite du run
+  ⛔ embedding-001 n'existe pas sur ce compte — écarté pour la suite du run
+  🧠 38 vecteurs calculés en 1 appel(s)
+  🧠 Même événement (jugé) : « Trump congratulates new Israeli PM Eis… »
+  🧩 38 articles → 14 événement(s), dont 1 suivi(s) par 3 médias ou plus
+  🚨 Sujet chaud (breaking, 17 médias) : EN DIRECT, budget 2027 : rejet des premières motio
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧠 18 article(s) sur un autre sujet, écartés du dossier : Al Jazeera, BBC, Blockworks, CNBC, CoinDesk
+  🧮 Score 77.0/100 = gravité 8/10 → 36 + 17 médias +18 + frais 0.9h +13 + thème porteur +10
+  🕒 Âge de l'article : 2.0h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  🖼️ 8 image(s) trouvée(s) mais aucune n'a pu être téléchargée
+  🖼️ miniature RSS trop petite, écartée
+  👤 Photo de Sébastien Lecornu (Wikipedia)
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : Israël : Eisenkot fait ses premiers pas au pouvoir, 
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : Game awards 2026 - Persona 6 : on espère que vous av
+  🚨 Sujet chaud (breaking, 2 médias) : Le député LFI Sébastien Delogu condamné à deux ans
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧠 1 article(s) sur un autre sujet, écartés du dossier : Ouest-France
+  🧮 Score 45/100 = gravité 8/10 → 36 + 2 médias +4 + frais 0.4h +16 + thème porteur +10 + primeur +5 + fait local -20 + sous la barre des faits locaux (66)
+  → Sujet chaud pas assez fort (score 45) → suivant
+  🕒 Sujet chaud mais article ancien (8h) → pas de breaking sur du réchauffé → suivant
+  🚨 Sujet chaud (breaking, 1 médias) : Anthropic vient de lancer sa nouvelle application 
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 83.5/100 = gravité 7/10 → 32 + frais 0.5h +16 + thème porteur +10 + primeur absolue +8 + portée mondiale +18
+  🕒 Âge de l'article : 0.5h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✂️ Tweet resserré localement (194 → 150 car.)
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 17 médias) : Le vapotage et les sachets de nicotine bientôt tax
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 72.5/100 = gravité 7/10 → 32 + 17 médias +18 + frais 0.9h +13 + thème porteur +10
+  🕒 Âge de l'article : 0.4h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  ✂️ Tweet resserré localement (169 → 144 car.)
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ pas de miniature RSS fournie par le flux
+  🖼️ Aucune vraie photo exploitable pour cet article
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ pas de miniature RSS fournie par le flux
+  🖼️ Aucune vraie photo exploitable pour cet article
+  🖼️🤝 Image récupérée chez un média jumeau (Sud Ouest) — même sujet
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : Soupçons d’agressions sexuelles dans une école mater
+  🚨 Sujet chaud (breaking, 17 médias) : Nvidia CEO 'Jensen Huang was focused on one thing:
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 72.5/100 = gravité 7/10 → 32 + 17 médias +18 + frais 0.9h +13 + thème porteur +10
+  🕒 Âge de l'article : 0.4h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  ✂️ Tweet resserré localement (181 → 145 car.)
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  ⚠️ Vidéo actu trop lourde (55 Mo) → vidéo Pulse
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 17 médias) : Bitcoin nears record losing streak as quantum comp
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 72.5/100 = gravité 7/10 → 32 + 17 médias +18 + frais 1.0h +13 + thème porteur +10
+  🕒 Âge de l'article : 3.5h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : energie:2
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 17 médias) : Ledger confirms flaw in older Bitcoin app versions
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 77.0/100 = gravité 8/10 → 36 + 17 médias +18 + frais 1.0h +13 + thème porteur +10
+  🕒 Âge de l'article : 1.3h (frais ✅)
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✂️ Tweet resserré localement (178 → 151 car.)
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  ⚠️ Page article illisible pour vidéo (HTTP Error 403: Forbidden)
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : tension:1
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 2 médias) : Guerre en Ukraine : explosion de voiture, missiles
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧠 1 article(s) sur un autre sujet, écartés du dossier : Midi Libre
+  🧮 Score 83.5/100 = gravité 9/10 → 40 + 2 médias +4 + frais 0.4h +16 + primeur +5 + portée mondiale +18
+  🔍 3 chiffre(s) confirmé(s) par plusieurs médias
+  🧩 6 affirmation(s) : 2 partagée(s) · 2 divergente(s) · 2 exclusive(s)
+      [2m] Une explosion de voiture dans le centre de Kiev a causé la mort de quatre pers
+      [1m] Des attaques russes par missiles et drones ont causé la mort de 11 personnes d
+         ↳ 20 Minutes : Cinq personnes ont été tuées et sept blessées dans une frappe ru
+         motif : Périmètre géographique et événements distincts rapportés.
+      [2m] L'explosion de la voiture à Kiev est considérée comme une attaque terroriste o
+      [1m] Les victimes de l'explosion de la voiture à Kiev incluent trois militaires hau
+         ↳ Midi Libre : La police n'a pas donné de détails sur l'identité des victimes.
+         motif : Prudence de la source officielle citée par Midi Libre.
+      [1m] ⚡exclusif L'armée ukrainienne a démenti les rumeurs sur l'identité des victimes de l'exp
+      [1m] ⚡exclusif Le maire de Kiev a précisé que l'explosion de la voiture n'était pas liée aux 
+  🕒 Âge de l'article : 0.4h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  ⚽ API football-data : 6 match(s) sur 48h, dont France : 0
+  → 38 articles à analyser...
+  ♻️ 8/10 [world] (déjà analysé, cache) : EN DIRECT, budget 2027 : rejet des premières motio
+  ♻️ 8/10 [world] (déjà analysé, cache) : Le député LFI Sébastien Delogu condamné à deux ans
+  ♻️ 7/10 [business] (déjà analysé, cache) : Le vapotage et les sachets de nicotine bientôt tax
+  ♻️ 7/10 [world] (déjà analysé, cache) : Le gouvernement Lecornu surmonte deux premières mo
+  ♻️ 6/10 [ai] (déjà analysé, cache) : Faux sites, faux livres, faux témoins : attention 
+  ♻️ 8/10 [world] (déjà analysé, cache) : Tabac : achat d’une seule cartouche dans un autre 
+  ♻️ 8/10 [world] (déjà analysé, cache) : Présidentielle 2027 : Marine Le Pen inéligible ava
+  ♻️ 9/10 [world] (déjà analysé, cache) : Guerre en Ukraine : explosion de voiture, missiles
+  ♻️ 7/10 [world] (déjà analysé, cache) : Israël : Eisenkot fait ses premiers pas au pouvoir
+  ♻️ 8/10 [markets] (déjà analysé, cache) : La Fed relève ses taux et défie les pressions de D
+  ♻️ 6/10 [markets] (déjà analysé, cache) : Elles avaient été imposées au lendemain de la cris
+  ♻️ 7/10 [ai] (déjà analysé, cache) : Anthropic vient de lancer sa nouvelle application 
+  ♻️ 6/10 [gta6] (déjà analysé, cache) : GTA 6 : est-il possible de sauver ce PNJ censé mou
+  ♻️ 7/10 [gaming] (déjà analysé, cache) : Microsoft réagit au discours du développeur de « B
+  ♻️ 9/10 [breaking] (déjà analysé, cache) : Car bomb kills three senior Ukrainian military fig
+  ♻️ 10/10 [world] (déjà analysé, cache) : Trump congratulates new Israeli PM Eisenkot, as Ne
+  ♻️ 8/10 [markets] (déjà analysé, cache) : Oil price falls to lowest since August on US-Iran 
+  ♻️ 7/10 [ai] (déjà analysé, cache) : Bill Gates says cyberattacks will be ‘happening ev
+  ♻️ 7/10 [tech] (déjà analysé, cache) : Nvidia CEO 'Jensen Huang was focused on one thing:
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Bitcoin nears record losing streak as quantum comp
+  ♻️ 8/10 [crypto] (déjà analysé, cache) : Live news: Oil slides 4% on Iran peace hopes as bi
+  ♻️ 8/10 [crypto] (déjà analysé, cache) : Ledger confirms flaw in older Bitcoin app versions
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : FDIC board approves final rule implementing GENIUS
+  ♻️ 8/10 [tech] (déjà analysé, cache) : 'I Don't Think He Should Be CEO': Lawmakers Rebuke
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Morning Minute: Crypto’s Race to Post-Quantum Acce
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Venezuela’s sanctions are stablecoins’ proof of co
+  ♻️ 6/10 [markets] (déjà analysé, cache) : Nvidia’s stock gives back its Huang bump entirely
+  🧠 Batch analyse de 11 articles...
+  ✅ 9/10 [world] mondiale: EN DIRECT Guerre en Ukraine : Trois militaires h
+  📉 3/10: Soupçons d’agressions sexuelles dans une école maternel
+  📉 3/10: Nord. Un couple de surveillants pénitentiaires agressé 
+  ⏩ Doublon: Guerre en Ukraine : une attaque "purement terroriste, c
+  📉 2/10: Un Velo de Ville tout-suspendu à 2 149 € au lieu de 5 7
+  🌍 6/10 sans portée internationale : Écoutez les radios de GTA 6 sur Chrome, Firefox ou
+  📉 2/10: Débuter la simu sur PC sans se ruiner : le volant Logit
+  📉 5/10: Après Cyberpunk Edgerunners 2, une nouvelle série ressu
+  📉 5/10: Game awards 2026 - Persona 6 : on espère que vous avez 
+  📉 4/10: Man City boss Maresca ‘cannot speak’ about Chelsea exit
+  ✅ 6/10 [world] large: Why is Canada launching its first foreign spy ag
+  🏁 Classement final (score · médias · âge) :
+     10/10 · 2 média(s) · 0.4h — Guerre en Ukraine : explosion de voiture, mi
+     10/10 · 1 média(s) · 0.2h — Car bomb kills three senior Ukrainian milita
+     10/10 · 3 média(s) · 0.5h — Nvidia CEO 'Jensen Huang was focused on one 
+     10/10 · 2 média(s) · 0.7h — Oil price falls to lowest since August on US
+     10/10 · 2 média(s) · 0.5h — 'I Don't Think He Should Be CEO': Lawmakers 
+  ⚠️ Histoire échouée : 'histoire'
+  → 1 sélectionné(s) [world]
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : sobre:1
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  🕒 Âge de l'article à la publication : 0.4h (frais ✅)
+  📤 Upload vidéo sur X...
+  ✅ Vidéo uploadée
+  ❌ Post X échoué : 402 Payment Required
+credits depleted
+  ⚠️ Vidéo FB échouée : HTTP Error 400: Bad Request → fallback photo
+  ❌ Post Facebook échoué : HTTP Error 400: Bad Request | détail : {"error":{"message":"Error validating access token: Session has expired on Tuesday, 21-Jul-26 10:00:00 PDT. The current time is Friday, 11-Dec-26 06:34:02 PST.","type":"OAuthException","code":190,"error_subcode":463,"fbtrace_id":"Ap2rJnQzMXyt18k7itrhbz6"}}
+  ⏸️ Instagram en pause (anti-blocage : min 90 min entre posts)
+  ⚠️ Aucune plateforme n'a publié — sujet NON consommé, réessai au prochain run : Guerre en Ukraine : explosion de voiture, missiles, dro
+
+  ── Bilan du cycle (423 s) ──
+     écartés : 3 sujet banal · 1 sans portée internationale
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         3. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         4. clé 1 × gemini-3.6-flash             🚫 quota
+         5. clé 1 × gemini-3-flash               ⛔ inexistant
+         6. clé 2 × gemini-3.5-flash-lite        🚫 quota
+         7. clé 2 × gemini-3.1-flash-lite        ✅
+         8. clé 2 × gemini-3.1-flash-lite        ✅
+         9. clé 2 × gemini-3.1-flash-lite        ✅
+        10. clé 1 × gemini-embedding-001         🚫 quota
+        11. clé 1 × text-embedding-004           ⛔ inexistant
+        12. clé 1 × embedding-001                ⛔ inexistant
+        13. clé 2 × gemini-embedding-001         ✅
+        14. clé 2 × gemini-3.1-flash-lite        ✅
+        15. clé 2 × gemini-3.1-flash-lite        ✅
+        16. clé 2 × gemini-3.1-flash-lite        ✅
+        17. clé 2 × gemini-3.1-flash-lite        ✅
+        18. clé 2 × gemini-3.1-flash-lite        ✅
+        19. clé 2 × gemini-3.1-flash-lite        ✅
+        20. clé 2 × gemini-3.1-flash-lite        ✅
+        21. clé 2 × gemini-3.1-flash-lite        ✅
+        22. clé 2 × gemini-3.1-flash-lite        ✅
+        23. clé 2 × gemini-3.1-flash-lite        ✅
+        24. clé 2 × gemini-3.1-flash-lite        ✅
+        25. clé 2 × gemini-3.1-flash-lite        ✅
+        26. clé 2 × gemini-3.1-flash-lite        🚫 quota
+        27. clé 2 × gemini-3.6-flash             🚫 quota
+        28. clé 3 × gemini-3.5-flash-lite        ✅
+        29. clé 3 × gemini-3.5-flash-lite        ✅
+        30. clé 3 × gemini-3.5-flash-lite        ✅
+        31. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        32. clé 3 × gemini-3.1-flash-lite        ✅
+        33. clé 3 × gemini-3.1-flash-lite        ✅
+        34. clé 3 × gemini-3.1-flash-lite        ✅
+        35. clé 3 × gemini-3.1-flash-lite        ✅
+        36. clé 3 × gemini-3.1-flash-lite        ✅
+        37. clé 3 × gemini-3.1-flash-lite        ✅
+        38. clé 3 × gemini-3.1-flash-lite        ✅
+        39. clé 3 × gemini-3.1-flash-lite        ✅
+        40. clé 3 × gemini-3.1-flash-lite        ✅
+        … et 1 autres
+     jamais essayé ce cycle : clé 2 × gemini-2.5-flash-lite · clé 2 × gemini-3-flash · clé 3 × gemini-3.6-flash · clé 3 × gemini-embedding-001 · clé 3 × gemini-2.5-flash-lite · clé 3 × gemini-3-flash · clé 4 × gemini-3.6-flash · clé 4 × gemini-embedding-001 (+10)
+     clés Gemini : 5/5 disponible(s)
+     texte : 8/15 couple(s) clé+modèle disponible(s)
+        prochain : clé 3 × gemini-3.1-flash-lite
+     vecteurs : 4/5 couple(s) clé+modèle disponible(s)
+        prochain : clé 2 × gemini-embedding-001
+     vecteurs restants : gemini 001 0
+     modèles écartés (inexistants) : embedding-001, gemini-2.5-flash-lite, gemini-3-flash, text-embedding-004
+     jetons Gemini : 111,771 entrée · 3,638 sortie
+     ✅ aucun appel payant
