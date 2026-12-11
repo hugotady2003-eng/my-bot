@@ -1,0 +1,150 @@
+
+[19:35] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  💾 Décryptage réutilisé (déjà généré aujourd'hui, 0 coût)
+  ⚠️ Fetch image: HTTP Error 400: Bad Request
+  🖼️ 1 image(s) trouvée(s) mais aucune n'a pu être téléchargée
+  🖼️ pas de miniature RSS fournie par le flux
+  🖼️ Aucune vraie photo exploitable pour cet article
+  ⚠️ Décryptage reporté (aucune image) — le run continue.
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  ⚠️ gemini-2.5-flash-image indisponible (quota image épuisé)
+  ⚠️ gemini-3.1-flash-image indisponible (quota image épuisé)
+  🗓️ Aucun modèle d'image disponible → génération suspendue jusqu'à demain
+  🖼️ Image libre trouvée sur Commons « vintage frigidaire refrigerator »
+  ❌ Post X échoué : 402 Payment Required
+credits depleted
+  ❌ Sondage X échoué : 402 Payment Required
+credits depleted
+  ❌ Post Facebook échoué : HTTP Error 400: Bad Request | détail : {"error":{"message":"Error validating access token: Session has expired on Tuesday, 21-Jul-26 10:00:00 PDT. The current time is Friday, 11-Dec-26 10:36:37 PST.","type":"OAuthException","code":190,"error_subcode":463,"fbtrace_id":"AiQRMfHpNF-x5IFWLfTqAaa"}}
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : #Ø§ÙÙÙØ§Ù_Ø§ÙØ®ÙÙØ¯, Ø§ÙØ²Ø§ØºÙ, Punch, #Ø§ÙØ§ØªØ­Ø§Ø¯_Ø§ÙØ§ÙÙÙ, #YineHaklÄ±ÃÄ±ktÄ±
+  🌍 « Ø§ÙÙÙØ§Ù_Ø§ÙØ®ÙÙØ¯ » : aucune reprise en français, source internationale retenue
+  🔎 « Punch » : 1 article(s) frais, le plus récent il y a 8.4 h (Le Monde.fr)
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  ⚠️ gemini-3.6-flash (clé 2) : Expecting value: line 1 column 1 (char 0) → couple suivant
+  ⏭️  « Punch » écarté : trop secondaire (3/10)
+  🌍 « Ø³Ø§ÙÙØªØ´ » : aucune reprise en français, source internationale retenue
+  🌍 « Ø³Ø§ÙÙ » : aucune reprise en français, source internationale retenue
+  🕐 19h (Paris) — rythme journée (25-45 min · 0 publié(s), 16 restant(s) sur 5.0 h) : 25-45 min
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  📖 5/6 articles lus en 0.9s (18 déjà en cache)
+  📄 3/24 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Ouest-France · The Block · Blockworks
+  ⛔ text-embedding-004 n'existe pas sur ce compte — écarté pour la suite du run
+  ⛔ embedding-001 n'existe pas sur ce compte — écarté pour la suite du run
+  🧠 24 vecteurs calculés en 1 appel(s)
+  ⚠️ gemini-3.6-flash (clé 2) : 'parts' → couple suivant
+  🧠 Même événement (jugé) : « Budget 2027: "Cette année, très claire… »
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  🧩 24 articles → 13 événement(s), dont 2 suivi(s) par 3 médias ou plus
+  🕒 Sujet chaud mais article ancien (12h) → pas de breaking sur du réchauffé → suivant
+  🚨 Sujet chaud (breaking, 5 médias) : Budget 2027 : la copie finale de Sébastien Lecornu
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧠 3 article(s) sur un autre sujet, écartés du dossier : Frandroid, Numerama, Ouest-France
+  🧮 Score 45/100 = gravité 8/10 → 36 + 5 médias +11 + frais 0.1h +16 + thème porteur +10 + fait local -20 + sous la barre des faits locaux (66)
+  ⚠️ Affirmations non analysables ('list' object has no attribute 'get')
+  → Sujet chaud pas assez fort (score 45) → suivant
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : 'I Don't Think He Should Be CEO': Lawmakers Rebuke J
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : Présidentielle 2027. Accusations d’antisémitisme : l
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : « J’ai cru à une attaque » : un développeur déniche 
+  ⚽ API football-data : 6 match(s) sur 48h, dont France : 0
+  → 24 articles à analyser...
+  ♻️ 8/10 [business] (déjà analysé, cache) : Budget 2027 : la copie finale de Sébastien Lecornu
+  ♻️ 7/10 [world] (déjà analysé, cache) : Si l'examen du pourvoi en cassation de Marine Le P
+  ♻️ 7/10 [sports] (déjà analysé, cache) : Mondial 2027 : les Bleues affronteront l'Islande, 
+  ♻️ 9/10 [breaking] (déjà analysé, cache) : EN DIRECT Guerre en Ukraine : Poutine accepte deux
+  ♻️ 9/10 [world] (déjà analysé, cache) : Guerre en Ukraine : Donald Trump affirme que Vladi
+  ♻️ 7/10 [world] (déjà analysé, cache) : Israël : Eisenkot fait ses premiers pas au pouvoir
+  ♻️ 6/10 [ai] (déjà analysé, cache) : « J’ai cru à une attaque » : un développeur dénich
+  ♻️ 7/10 [space] (déjà analysé, cache) : À 26 milliards de km, la Nasa sauve Voyager 1 en r
+  ♻️ 9/10 [breaking] (déjà analysé, cache) : Car bomb kills three senior Ukrainian military fig
+  ♻️ 10/10 [world] (déjà analysé, cache) : Trump congratulates new Israeli PM Eisenkot, as Ne
+  ♻️ 8/10 [markets] (déjà analysé, cache) : Oil price falls to lowest since August on US-Iran 
+  ♻️ 6/10 [markets] (déjà analysé, cache) : Chicago Fed President Goolsbee worries that inflat
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Bitcoin eyes $45K as oil tumbles, tech stocks rebo
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Bitcoin miners face revenue squeeze as hashprice f
+  ♻️ 8/10 [crypto] (déjà analysé, cache) : Bitcoin Slides Under $46K as Dollar Strength and F
+  ♻️ 8/10 [tech] (déjà analysé, cache) : 'I Don't Think He Should Be CEO': Lawmakers Rebuke
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Morning Minute: Crypto’s Race to Post-Quantum Acce
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Venezuela’s sanctions are stablecoins’ proof of co
+  🧠 Batch analyse de 6 articles...
+  ✅ 9/10 [world] mondiale: A Kiev, un attentat à la voiture piégée tue quat
+  🌍 6/10 sans portée internationale : Budget 2027: "Cette année, très clairement, le Pre
+  📉 5/10: Motion de censure: "Nous pouvons être les faiseurs de r
+  📉 5/10: Présidentielle 2027. Accusations d’antisémitisme : le g
+  📉 2/10: À moins de 850 €, ce pack Marshall (barre de son 5.1 Do
+  ✅ 7/10 [ai] large: Anthropic co-founder Tom Brown is giving kids a 
+  🏁 Classement final (score · médias · âge) :
+     10/10 · 2 média(s) · 0.4h — Guerre en Ukraine : Donald Trump affirme que
+     10/10 · 1 média(s) · 0.1h — A Kiev, un attentat à la voiture piégée tue 
+     10/10 · 2 média(s) · 2.3h — Budget 2027 : la copie finale de Sébastien L
+     8/10 · 1 média(s) · 0.0h — Anthropic co-founder Tom Brown is giving kid
+     10/10 · 1 média(s) · 4.3h — Car bomb kills three senior Ukrainian milita
+  📜 Aucun événement assez connu — skip.
+  → 1 sélectionné(s) [world]
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  🕒 Âge de l'article à la publication : 0.4h (frais ✅)
+  ❌ Post X échoué : 402 Payment Required
+credits depleted
+  ❌ Post Facebook échoué : HTTP Error 400: Bad Request | détail : {"error":{"message":"Error validating access token: Session has expired on Tuesday, 21-Jul-26 10:00:00 PDT. The current time is Friday, 11-Dec-26 10:38:35 PST.","type":"OAuthException","code":190,"error_subcode":463,"fbtrace_id":"A2z3C9iP2F7_N2-LE12p-qB"}}
+  ⏸️ Instagram en pause (anti-blocage : min 90 min entre posts)
+  ⚠️ Aucune plateforme n'a publié — sujet NON consommé, réessai au prochain run : Guerre en Ukraine : Donald Trump affirme que Vladimir P
+
+  ── Bilan du cycle (166 s) ──
+     écartés : 3 sujet banal · 1 sans portée internationale
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         3. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         4. clé 1 × gemini-3.6-flash             🚫 quota
+         5. clé 1 × gemini-3-flash               ⛔ inexistant
+         6. clé 2 × gemini-3.5-flash-lite        ✅
+         7. clé 2 × gemini-3.5-flash-lite        ✅
+         8. clé 2 × gemini-3.5-flash-lite        🚫 quota
+         9. clé 2 × gemini-3.1-flash-lite        🚫 quota
+        10. clé 2 × gemini-3.6-flash             ⚠️ Expecting value: line 
+        11. clé 3 × gemini-3.5-flash-lite        ✅
+        12. clé 1 × gemini-embedding-001         🚫 quota
+        13. clé 1 × text-embedding-004           ⛔ inexistant
+        14. clé 1 × embedding-001                ⛔ inexistant
+        15. clé 2 × gemini-embedding-001         🚫 quota
+        16. clé 2 × text-embedding-004           ⛔ inexistant
+        17. clé 2 × embedding-001                ⛔ inexistant
+        18. clé 3 × gemini-embedding-001         🚫 quota
+        19. clé 3 × text-embedding-004           ⛔ inexistant
+        20. clé 3 × embedding-001                ⛔ inexistant
+        21. clé 4 × gemini-embedding-001         ✅
+        22. clé 2 × gemini-3.6-flash             ⚠️ 'parts'
+        23. clé 3 × gemini-3.5-flash-lite        ✅
+        24. clé 2 × gemini-3.6-flash             🚫 quota
+        25. clé 3 × gemini-3.5-flash-lite        ✅
+        26. clé 3 × gemini-3.5-flash-lite        ✅
+        27. clé 3 × gemini-3.5-flash-lite        ✅
+        28. clé 3 × gemini-3.5-flash-lite        ✅
+        29. clé 3 × gemini-3.5-flash-lite        ✅
+        30. clé 3 × gemini-3.5-flash-lite        ✅
+        31. clé 3 × gemini-3.5-flash-lite        ✅
+        32. clé 3 × gemini-3.5-flash-lite        ✅
+        33. clé 3 × gemini-3.5-flash-lite        ✅
+        34. clé 3 × gemini-3.5-flash-lite        ✅
+        35. clé 3 × gemini-3.5-flash-lite        ✅
+        36. clé 3 × gemini-3.5-flash-lite        ✅
+     jamais essayé ce cycle : clé 2 × gemini-2.5-flash-lite · clé 2 × gemini-3-flash · clé 3 × gemini-2.5-flash-lite · clé 3 × gemini-3.6-flash · clé 3 × gemini-3-flash · clé 3 × gemini-3.1-flash-lite · clé 4 × gemini-2.5-flash-lite · clé 4 × gemini-3.6-flash (+9)
+     clés Gemini : 5/5 disponible(s)
+     texte : 9/15 couple(s) clé+modèle disponible(s)
+        prochain : clé 3 × gemini-3.5-flash-lite
+     vecteurs : 2/5 couple(s) clé+modèle disponible(s)
+        prochain : clé 4 × gemini-embedding-001
+     vecteurs restants : gemini 001 0
+     modèles écartés (inexistants) : embedding-001, gemini-2.5-flash-lite, gemini-3-flash, text-embedding-004
+     jetons Gemini : 25,367 entrée · 1,187 sortie
+     ✅ aucun appel payant
