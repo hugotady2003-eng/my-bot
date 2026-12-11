@@ -1,0 +1,203 @@
+
+[12:56] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  💾 Décryptage réutilisé (déjà généré aujourd'hui, 0 coût)
+  ⚠️ Fetch image: HTTP Error 400: Bad Request
+  🖼️ 1 image(s) trouvée(s) mais aucune n'a pu être téléchargée
+  🖼️ pas de miniature RSS fournie par le flux
+  🖼️ Aucune vraie photo exploitable pour cet article
+  ⚠️ Décryptage reporté (aucune image) — le run continue.
+  ⚠️ gemini-2.5-flash-image indisponible (quota image épuisé)
+  ⚠️ gemini-3.1-flash-image indisponible (quota image épuisé)
+  🗓️ Aucun modèle d'image disponible → génération suspendue jusqu'à demain
+  🖼️ Image libre trouvée sur Commons « vintage frigidaire refrigerator »
+  ❌ Post X échoué : 402 Payment Required
+credits depleted
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  ❌ Sondage X échoué : 402 Payment Required
+credits depleted
+  ❌ Post Facebook échoué : HTTP Error 400: Bad Request | détail : {"error":{"message":"Error validating access token: Session has expired on Tuesday, 21-Jul-26 10:00:00 PDT. The current time is Friday, 11-Dec-26 03:57:36 PST.","type":"OAuthException","code":190,"error_subcode":463,"fbtrace_id":"AhVlADeyvfeDxfEpzQOzlq2"}}
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : ãã³ããã, Punch, #ãããæ­è¬¡ç¥­, ãã³ãå, æ¥½å¤©è¨¼å¸
+  🔎 « Punch » : 1 article(s) frais, le plus récent il y a 1.8 h (Le Monde.fr)
+  ⏭️  « Punch » écarté : trop secondaire (2/10)
+  ⛔ text-embedding-004 n'existe pas sur ce compte — écarté pour la suite du run
+  ⚠️ Embedding indisponible (modèle introuvable (models/text-embedding-004 is not found for API ver) → comparaison par mots-clés
+  ⛔ embedding-001 n'existe pas sur ce compte — écarté pour la suite du run
+  ⚠️ Embedding indisponible (modèle introuvable (models/embedding-001 is not found for API version ) → comparaison par mots-clés
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  ⚠️ gemini-3.6-flash (clé 1) : Expecting value: line 2 column 14 (char 27) → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  💰 2 sujets chauds analysés en UN seul appel (au lieu de 2)
+  🕐 12h (Paris) — rythme journée (29-60 min · 0 publié(s), 16 restant(s) sur 12.0 h) : 29-60 min
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  📖 5/6 articles lus en 1.0s (40 déjà en cache)
+  📄 9/46 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Libération · Ouest-France · CoinDesk · Jeuxvideo.com · The Block · Blockworks
+  🧠 46 vecteurs calculés en 1 appel(s)
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  🧠 Même événement (jugé) : « Unseated Israeli PM Netanyahu calls fo… »
+  🧩 46 articles → 17 événement(s), dont 4 suivi(s) par 3 médias ou plus
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : Game awards 2026 - The Duskbloods : l'exclusivité Sw
+  🚨 Sujet chaud (breaking, 5 médias) : Le gouvernement Lecornu surmonte deux premières mo
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧠 4 article(s) sur un autre sujet, écartés du dossier : IGN France, Jeuxvideo.com, The Verge
+  🧮 Score 89.0/100 = gravité 7/10 → 32 + 5 médias +11 + frais 2.5h +4 + thème porteur +10 + ⚡ démission politique → plancher 89
+  ⚠️ Affirmations non analysables ('list' object has no attribute 'get')
+  🕒 Âge de l'article : 0.2h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✂️ Tweet resserré localement (168 → 117 car.)
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  🕒 Sujet chaud mais article ancien (7h) → pas de breaking sur du réchauffé → suivant
+  🕒 Sujet chaud mais article ancien (11h) → pas de breaking sur du réchauffé → suivant
+  🚨 Sujet chaud (breaking, 9 médias) : Décès de Ginette Kolinka : son petit fils Mathis v
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧠 11 article(s) sur un autre sujet, écartés du dossier : France Bleu, Journal du Geek, Le Monde, Libération, Melty
+  🧮 Score 62.5/100 = gravité 7/10 → 32 + 9 médias +15 + frais 0.5h +16
+  🕒 Âge de l'article : 2.2h (frais ✅)
+  🕊️ Hommage validé par le modèle — Décès récent d'une personnalité publique connue de tous. · décès : 9 décembre 2026
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  🖼️ Portrait Wikipédia récupéré pour Ginette Kolinka (220 ko)
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 6 médias) : Bitcoin nears record losing streak as quantum comp
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧠 7 article(s) sur un autre sujet, écartés du dossier : Al Jazeera, BBC, CoinDesk, Cointelegraph, Decrypt
+  🧮 Score 68.5/100 = gravité 7/10 → 32 + 6 médias +11 + frais 1.7h +8 + portée mondiale +18
+  🕒 Âge de l'article : 0.9h (frais ✅)
+  ⏱️ gemini-3.5-flash-lite : 15 requêtes/min atteintes → pause 40 s
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ⏱️ gemini-3.5-flash-lite : 15 requêtes/min atteintes → pause 2 s
+  ✂️ Tweet resserré localement (191 → 164 car.)
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  ⚪ Écarté (-5, pénalisé par « \b(?:téléréalité ») : Miss France 2027 : qui sera élue cette année ? Deux 
+  ⚪ Écarté (2, pénalisé par « horoscope ») : EN DIRECT, budget 2027 : Sébastien Lecornu engage la
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : "The Office": le casting de la série réuni sur scène
+  🚨 Sujet chaud (breaking, 1 médias) : Cinq personnes sont mortes dans une frappe russe s
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 73.5/100 = gravité 7/10 → 32 + frais 0.5h +16 + primeur absolue +8 + portée mondiale +18
+  🕒 Âge de l'article : 0.5h (frais ✅)
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🕒 Sujet chaud mais article ancien (28h) → pas de breaking sur du réchauffé → suivant
+  ⚪ Écarté (-2, pénalisé par « comment  ») : Noël 2026 : chaise gaming, webcam, micro… Voici les 
+  🚨 Sujet chaud (breaking, 9 médias) : Ils ont porté secours aux victimes : cinq témoins 
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 40.0/100 = gravité 2/10 → 9 + 9 médias +15 + frais 0.5h +16
+  → Sujet chaud pas assez fort (score 40) → suivant
+  ⚽ API football-data : 6 match(s) sur 48h, dont France : 0
+  → 46 articles à analyser...
+  ♻️ 8/10 [world] (déjà analysé, cache) : EN DIRECT, budget 2027 : Sébastien Lecornu engage 
+  ♻️ 8/10 [world] (déjà analysé, cache) : Marine Le Pen menacée par le couperet judiciaire a
+  ♻️ 7/10 [world] (déjà analysé, cache) : Le gouvernement Lecornu surmonte deux premières mo
+  ♻️ 7/10 [world] (déjà analysé, cache) : Cinq personnes sont mortes dans une frappe russe s
+  ♻️ 6/10 [ai] (déjà analysé, cache) : Faux sites, faux livres, faux témoins : attention 
+  ♻️ 7/10 [business] (déjà analysé, cache) : La taxation sur le tabac bientôt étendue au vapota
+  ♻️ 8/10 [markets] (déjà analysé, cache) : La Fed relève ses taux et défie les pressions de D
+  ♻️ 6/10 [tech] (déjà analysé, cache) : Le Google Play Store passe à la biométrie par défa
+  ♻️ 7/10 [world] (déjà analysé, cache) : Décès de Ginette Kolinka : son petit fils Mathis v
+  ♻️ 7/10 [gta6] (déjà analysé, cache) : GTA 6 : vous pouvez désormais profiter du jeu sans
+  ♻️ 6/10 [gaming] (déjà analysé, cache) : Game awards 2026 - The Duskbloods : l'exclusivité 
+  ♻️ 10/10 [world] (déjà analysé, cache) : Trump congratulates new Israeli PM Eisenkot, as Ne
+  ♻️ 7/10 [world] (déjà analysé, cache) : Gadi Eisenkot is Israel's new PM – how could it ch
+  ♻️ 6/10 [tech] (déjà analysé, cache) : Huang testimony angers US lawmakers despite vow to
+  ♻️ 7/10 [world] (déjà analysé, cache) : Unseated Israeli PM Netanyahu calls for protests a
+  ♻️ 8/10 [world] (déjà analysé, cache) : Iran’s 24-month Hormuz ban on ships visiting Israe
+  ♻️ 6/10 [markets] (déjà analysé, cache) : Oil prices fall 4% as political shifts in the U.S.
+  ♻️ 7/10 [ai] (déjà analysé, cache) : Bill Gates says cyberattacks will be ‘happening ev
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Bitcoin nears record losing streak as quantum comp
+  ♻️ 8/10 [crypto] (déjà analysé, cache) : Live news: Oil slides 4% as bitcoin trades around 
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Washington state judge rules Coinbase staking is n
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : FDIC board approves final rule implementing GENIUS
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Ledger Confirms Taproot Flaw in Older Bitcoin App,
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Venezuela’s sanctions are stablecoins’ proof of co
+  ♻️ 6/10 [markets] (déjà analysé, cache) : Nvidia’s stock gives back its Huang bump entirely
+  ♻️ 7/10 [gaming] (déjà analysé, cache) : Big Walk developer says ‘Free Palestine’ and calls
+  ♻️ 6/10 [tech] (déjà analysé, cache) : Fallout season 3 streams in the summer
+  ♻️ 8/10 [tech] (déjà analysé, cache) : Critical Windows vulnerability is under mass explo
+  🧠 Batch analyse de 17 articles...
+  🌍 8/10 sans portée internationale : Budget 2027 : les deux premières motions de censur
+  🌍 6/10 sans portée internationale : Poêles à bois : les risques sanitaires remettent e
+  🌍 7/10 sans portée internationale : "The Office": le casting de la série réuni sur scè
+  🌍 7/10 sans portée internationale : Marine Le Pen veut que les comptes courants rappor
+  🌍 6/10 sans portée internationale : Ski : retardé par le manque de neige, le début de 
+  📉 5/10: Miss France 2027 : qui sera élue cette année ? Deux exp
+  📉 5/10: « Le marché n’a plus rien à voir avec celui d’il y a qu
+  📉 4/10: "Je commence vraiment à en avoir ras-le-bol !", Jordan 
+  📉 3/10: Laure Calamy : « On voit ton string en photo », l’actri
+  📉 4/10: Vous n’avez pas encore la fibre, votre Freebox est déso
+  🌍 7/10 sans portée internationale : Ce bouton présent sur votre box internet est une p
+  🌍 6/10 sans portée internationale : Navigo à 1 027 € par an : combien vaut-il de traje
+  📉 3/10: Noël 2026 : chaise gaming, webcam, micro… Voici les cad
+  🌍 6/10 sans portée internationale : La nouvelle extension de Forza Horizon 6 se déroul
+  📉 2/10: Forza Horizon 6: Racers Paradise - Captures
+  📉 5/10: Sections of huge medieval church are unearthed in Sudan
+  📉 4/10: ‘Tis the season for cord adding. Why are some TV viewer
+  🏁 Classement final (score · médias · âge) :
+     10/10 · 3 média(s) · 0.3h — Le gouvernement Lecornu surmonte deux premiè
+     10/10 · 2 média(s) · 0.3h — Trump congratulates new Israeli PM Eisenkot,
+     9/10 · 2 média(s) · 0.6h — Unseated Israeli PM Netanyahu calls for prot
+     9/10 · 1 média(s) · 0.9h — Iran’s 24-month Hormuz ban on ships visiting
+     8/10 · 1 média(s) · 0.5h — Cinq personnes sont mortes dans une frappe r
+  ⚠️ Histoire échouée : 'histoire'
+  → 1 sélectionné(s) [world]
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✂️ Tweet resserré localement (202 → 152 car.)
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  🕒 Âge de l'article à la publication : 0.3h (frais ✅)
+  ❌ Post X échoué : 402 Payment Required
+credits depleted
+  ❌ Post Facebook échoué : HTTP Error 400: Bad Request | détail : {"error":{"message":"Error validating access token: Session has expired on Tuesday, 21-Jul-26 10:00:00 PDT. The current time is Friday, 11-Dec-26 03:59:45 PST.","type":"OAuthException","code":190,"error_subcode":463,"fbtrace_id":"AfyGp-PLaK5EGfWBx6vQfyp"}}
+  ⏸️ Instagram en pause (anti-blocage : min 90 min entre posts)
+  ⚠️ Aucune plateforme n'a publié — sujet NON consommé, réessai au prochain run : Le gouvernement Lecornu surmonte deux premières motions
+
+  ── Bilan du cycle (173 s) ──
+     écartés : 8 sans portée internationale · 5 sujet banal
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        ✅
+         2. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         3. clé 1 × gemini-3.1-flash-lite        ✅
+         4. clé 1 × gemini-3.1-flash-lite        ✅
+         5. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         6. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         7. clé 1 × gemini-3.6-flash             ⚠️ Expecting value: line 
+         8. clé 1 × gemini-3-flash               ⛔ inexistant
+         9. clé 2 × gemini-3.5-flash-lite        ✅
+        10. clé 1 × gemini-embedding-001         🚫 quota
+        11. clé 2 × gemini-embedding-001         ✅
+        12. clé 1 × gemini-3.6-flash             🚫 quota
+        13. clé 2 × gemini-3.5-flash-lite        ✅
+        14. clé 2 × gemini-3.5-flash-lite        ✅
+        15. clé 2 × gemini-3.5-flash-lite        ✅
+        16. clé 2 × gemini-3.5-flash-lite        ✅
+        17. clé 2 × gemini-3.5-flash-lite        ✅
+        18. clé 2 × gemini-3.5-flash-lite        ✅
+        19. clé 2 × gemini-3.5-flash-lite        ✅
+        20. clé 2 × gemini-3.5-flash-lite        ✅
+        21. clé 2 × gemini-3.5-flash-lite        ✅
+        22. clé 2 × gemini-3.5-flash-lite        ✅
+        23. clé 2 × gemini-3.5-flash-lite        ✅
+        24. clé 2 × gemini-3.5-flash-lite        ✅
+        25. clé 2 × gemini-3.5-flash-lite        ✅
+        26. clé 2 × gemini-3.5-flash-lite        ✅
+        27. clé 2 × gemini-3.5-flash-lite        ✅
+        28. clé 2 × gemini-3.5-flash-lite        ✅
+        29. clé 2 × gemini-3.5-flash-lite        ✅
+        30. clé 2 × gemini-3.5-flash-lite        ✅
+        31. clé 2 × gemini-3.5-flash-lite        ✅
+     jamais essayé ce cycle : clé 2 × gemini-3.6-flash · clé 2 × gemini-2.5-flash-lite · clé 2 × gemini-3.1-flash-lite · clé 2 × gemini-3-flash · clé 3 × gemini-embedding-001 · clé 3 × gemini-3.6-flash · clé 3 × gemini-2.5-flash-lite · clé 3 × gemini-3.5-flash-lite (+14)
+     clés Gemini : 5/5 disponible(s)
+     texte : 12/15 couple(s) clé+modèle disponible(s)
+        prochain : clé 2 × gemini-3.5-flash-lite
+     vecteurs : 4/5 couple(s) clé+modèle disponible(s)
+        prochain : clé 2 × gemini-embedding-001
+     vecteurs restants : gemini 001 0
+     modèles écartés (inexistants) : embedding-001, gemini-2.5-flash-lite, gemini-3-flash, text-embedding-004
+     jetons Gemini : 78,301 entrée · 2,240 sortie
+     ✅ aucun appel payant
