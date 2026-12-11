@@ -1,0 +1,221 @@
+
+[08:15] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  → Scan RSS...
+  ❌ RSS Decrypt: The read operation timed out
+  📈 50 tendances lues sur trends24.in : #TheGameAwards, ãã£ãã¡, ãªã¡ã¤ã¯, ã¢ã¼ãã¼ãã³ã¢, GOTY
+  📈 3 sujet(s) en tendance trouvé(s) dans l'actualité du jour : #AceAttorney, #BigWalk, #Xbox
+  ⚠️ Embedding indisponible (quota texte épuisé) → comparaison par mots-clés
+  🕐 8h (Paris) — rythme journée (39-81 min · 0 publié(s), 16 restant(s) sur 16.0 h) : 39-81 min
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  📖 9/12 articles lus en 0.8s (26 déjà en cache)
+  📄 8/38 article(s) sans corps lisible → recoupement sur titre et résumé seuls : The Block · Libération · Ouest-France · Jeuxvideo.com · CoinDesk · Blockworks
+  ⛔ text-embedding-004 n'existe pas sur ce compte — écarté pour la suite du run
+  ⛔ embedding-001 n'existe pas sur ce compte — écarté pour la suite du run
+  🛑 Aucun couple clé+modèle disponible pour les vecteurs (0 restant(s))
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 4 → couple suivant
+  🧠 Même événement (jugé) : « Emmanuel Macron va présider une cérémo… »
+  🧩 38 articles → 37 événement(s)
+  🚨 Sujet chaud (breaking, 1 médias) : The Game Awards 2026 : GTA 6 sacré Jeu de l’Année,
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 63.5/100 = gravité 9/10 → 40 + frais 1.3h +8 + thème porteur +10 + primeur +5
+  🕒 Âge de l'article : 1.3h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : energie:0
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🕒 Sujet chaud mais article ancien (7h) → pas de breaking sur du réchauffé → suivant
+  🕒 Sujet chaud mais article ancien (6h) → pas de breaking sur du réchauffé → suivant
+  🚨 Sujet chaud (breaking, 2 médias) : Mort de Ginette Kolinka, survivante d’Auschwitz : 
+  🧮 Score 93.5/100 = gravité 9/10 → 40 + 2 médias +4 + frais 0.2h +16 + imprévu 9/10 +18 + primeur +5 + portée internationale +10
+  🧩 4 affirmation(s) : 2 partagée(s) · 0 divergente(s) · 2 exclusive(s)
+      [2m] L'Elysée annonce une cérémonie d'hommage national présidée par Emmanuel Macron
+      [2m] Ginette Kolinka est morte mercredi à l'âge de 101 ans.
+      [1m] ⚡exclusif Ginette Kolinka se rendait régulièrement dans les écoles pour partager son his
+      [1m] ⚡exclusif La présidence de la République a annoncé la tenue de la cérémonie tôt vendredi
+  ⚠️ Parcours Wikipédia indisponible pour Mort de Ginette Kolinka (HTTP Error 404: Not Found)
+  🕒 Âge de l'article : 0.2h (frais ✅)
+  ↩️ Pas un décès malgré le classement du modèle → actualité normale [world]
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  ⏱️ gemini-3.5-flash-lite : 15 requêtes/min atteintes → pause 18 s
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ pas de miniature RSS fournie par le flux
+  🖼️ Aucune vraie photo exploitable pour cet article
+  ⚠️ gemini-2.5-flash-image indisponible (quota image épuisé)
+  ⚠️ gemini-3.1-flash-image indisponible (quota image épuisé)
+  🗓️ Aucun modèle d'image disponible → génération suspendue jusqu'à demain
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ pas de miniature RSS fournie par le flux
+  🖼️ Aucune vraie photo exploitable pour cet article
+  🖼️🤝 Image récupérée chez un média jumeau (France Info) — même sujet
+  ⚠️ Page article illisible pour vidéo (HTTP Error 403: Forbidden)
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 1 médias) : Budget : Sébastien Lecornu affronte deux motions d
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 45/100 = gravité 8/10 → 36 + frais 0.7h +13 + thème porteur +10 + primeur absolue +8 + fait local -20 + sous la barre des faits locaux (66)
+  → Sujet chaud pas assez fort (score 45) → suivant
+  🚨 Sujet chaud (breaking, 1 médias) : Guerre en Ukraine : « La Russie confirme qu’elle n
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 78.0/100 = gravité 8/10 → 36 + frais 0.4h +16 + primeur absolue +8 + portée mondiale +18
+  🕒 Âge de l'article : 0.4h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : Ace Attorney : Capcom annonce un nouvel épisode avec
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : Quantumania: How quantum computers work and why they
+  🚨 Sujet chaud (breaking, 1 médias) : Suite au soutien envers la Palestine et de l’appel
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 62.5/100 = gravité 7/10 → 32 + frais 0.7h +13 + primeur absolue +8 + portée internationale +10
+  🕒 Âge de l'article : 0.7h (frais ✅)
+  📈 Hashtag(s) en tendance : #Xbox
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  📈 Hashtag(s) en tendance : #Xbox
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 1 médias) : Big Walk developer says ‘Free Palestine’ and calls
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 33.5/100 = gravité 7/10 → 32 + frais 4.4h +2
+  → Sujet chaud pas assez fort (score 34) → suivant
+  ⚽ API football-data : 6 match(s) sur 48h, dont France : 0
+  → 38 articles à analyser...
+  ♻️ 8/10 [world] (déjà analysé, cache) : « Nous ne pouvons pas changer le passé, ni effacer
+  ♻️ 9/10 [hommage] (déjà analysé, cache) : Mort de Ginette Kolinka, survivante d’Auschwitz : 
+  ♻️ 9/10 [world] (déjà analysé, cache) : Israël : Gadi Eisenkot nouveau Premier ministre, B
+  ♻️ 9/10 [hommage] (déjà analysé, cache) : Emmanuel Macron va présider une cérémonie d'hommag
+  ♻️ 8/10 [world] (déjà analysé, cache) : Budget : Sébastien Lecornu affronte deux motions d
+  ♻️ 8/10 [world] (déjà analysé, cache) : Israël : Les réactions internationales après la no
+  ♻️ 8/10 [world] (déjà analysé, cache) : Guerre en Ukraine : « La Russie confirme qu’elle n
+  ♻️ 8/10 [markets] (déjà analysé, cache) : La Fed relève ses taux et défie les pressions de D
+  ♻️ 7/10 [tech] (déjà analysé, cache) : Un paiement en retard et votre iPhone peut vous fe
+  ♻️ 9/10 [gaming] (déjà analysé, cache) : The Game Awards 2026 : GTA 6 sacré Jeu de l’Année,
+  ♻️ 7/10 [gaming] (déjà analysé, cache) : Suite au soutien envers la Palestine et de l’appel
+  ♻️ 9/10 [gaming] (déjà analysé, cache) : Game Awards 2026 : voici la liste complète des gag
+  ♻️ 10/10 [world] (déjà analysé, cache) : Israeli PM Gadi Eisenkot chairs first cabinet meet
+  ♻️ 7/10 [world] (déjà analysé, cache) : Gadi Eisenkot is Israel's new PM – how could it ch
+  ♻️ 6/10 [world] (déjà analysé, cache) : Modi’s Canada visit signals sharp break from Trude
+  ♻️ 6/10 [world] (déjà analysé, cache) : U.S. House advances resolution to halt Iran war as
+  ♻️ 9/10 [tech] (déjà analysé, cache) : Lawmakers slam Nvidia CEO Jensen Huang after close
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Goldman pulls the plug on its Bitcoin income ETF b
+  ♻️ 8/10 [ai] (déjà analysé, cache) : Anthropic warns it may be unable to stop AI from d
+  ♻️ 9/10 [crypto] (déjà analysé, cache) : Washington judge rules Coinbase staking is not a s
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Bitcoin long liquidations near $10 billion in Q4, 
+  ♻️ 8/10 [crypto] (déjà analysé, cache) : Bitcoin developer issues ‘urgent security warning’
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Venezuela’s sanctions are stablecoins’ proof of co
+  ♻️ 6/10 [markets] (déjà analysé, cache) : Nvidia’s stock gives back its Huang bump entirely
+  ♻️ 7/10 [gaming] (déjà analysé, cache) : Big Walk developer says ‘Free Palestine’ and calls
+  ♻️ 6/10 [tech] (déjà analysé, cache) : Fallout season 3 streams in the summer
+  ♻️ 8/10 [tech] (déjà analysé, cache) : Critical Windows vulnerability is under mass explo
+  🧠 Batch analyse de 10 articles...
+  📉 3/10: Jean-Noël Galzain (Hexatrust) : Les cyberattaques se mu
+  🌍 7/10 sans portée internationale : L'ÉDITO ÉCO - Budget: Sébastien Lecornu va demande
+  🌍 7/10 sans portée internationale : Une policière grièvement blessée par balle jeudi d
+  📉 2/10: Boulanger divise par plus de deux le prix du JBL Quantu
+  📉 4/10: Avengers Doomsday : tous nos articles pour comprendre l
+  🌍 7/10 sans portée internationale : Le meilleur jeu Simpson fait revenir son monde ouv
+  🌍 6/10 sans portée internationale : Game awards 2026 - God of War Laufey nous ouvre le
+  🌍 6/10 sans portée internationale : Ace Attorney : Capcom annonce un nouvel épisode av
+  📉 4/10: UK economy sees no growth in October
+  📉 4/10: Quantumania: How quantum computers work and why they co
+  🏁 Classement final (score · médias · âge) :
+     10/10 · 2 média(s) · 0.2h — Mort de Ginette Kolinka, survivante d’Auschw
+     10/10 · 2 média(s) · 0.3h — Emmanuel Macron va présider une cérémonie d'
+     10/10 · 2 média(s) · 0.7h — Budget : Sébastien Lecornu affronte deux mot
+     10/10 · 5 média(s) · 0.7h — Suite au soutien envers la Palestine et de l
+     9/10 · 1 média(s) · 0.4h — Guerre en Ukraine : « La Russie confirme qu’
+  📜 Aucun événement assez connu — skip.
+  → 2 sélectionné(s) [gta6, hommage]
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ pas de miniature RSS fournie par le flux
+  🖼️ Aucune vraie photo exploitable pour cet article
+  🖼️🤝 Image récupérée chez un média jumeau (France Info) — même sujet
+  🤝 Portrait trouvé chez un autre média
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  ⏱️ gemini-3.5-flash-lite : 15 requêtes/min atteintes → pause 18 s
+  ⚠️ Repérage du visage indisponible (quota vision épuisé) → détection classique
+  ⚠️ Repérage du visage indisponible (quota vision épuisé) → détection classique
+  🕊️ Carte hommage : Ginette Kolinka
+  🕒 Âge de l'article à la publication : 0.2h (frais ✅)
+  ❌ Post X échoué : 402 Payment Required
+credits depleted
+  📵 Meta ignoré (réservé aux rendez-vous : decryptage, recap, saviez)
+  ⏸️ Instagram en pause (anti-blocage : min 90 min entre posts)
+  ⚠️ Aucune plateforme n'a publié — sujet NON consommé, réessai au prochain run : Mort de Ginette Kolinka, survivante d’Auschwitz : l’Ely
+
+  ── Bilan du cycle (217 s) ──
+     écartés : 5 sans portée internationale · 2 sujet banal
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × text-embedding-004           ⛔ inexistant
+         2. clé 1 × embedding-001                ⛔ inexistant
+         3. clé 2 × gemini-embedding-001         🚫 quota
+         4. clé 2 × text-embedding-004           ⛔ inexistant
+         5. clé 2 × embedding-001                ⛔ inexistant
+         6. clé 3 × gemini-embedding-001         🚫 quota
+         7. clé 3 × text-embedding-004           ⛔ inexistant
+         8. clé 3 × embedding-001                ⛔ inexistant
+         9. clé 4 × gemini-embedding-001         🚫 quota
+        10. clé 4 × text-embedding-004           ⛔ inexistant
+        11. clé 4 × embedding-001                ⛔ inexistant
+        12. clé 5 × gemini-embedding-001         🚫 quota
+        13. clé 5 × text-embedding-004           ⛔ inexistant
+        14. clé 5 × embedding-001                ⛔ inexistant
+        15. clé 1 × gemini-3.5-flash-lite        🚫 quota
+        16. clé 1 × gemini-3.1-flash-lite        🚫 quota
+        17. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+        18. clé 1 × gemini-3.6-flash             🚫 quota
+        19. clé 1 × gemini-3-flash               ⛔ inexistant
+        20. clé 2 × gemini-3.5-flash-lite        🚫 quota
+        21. clé 2 × gemini-3.1-flash-lite        🚫 quota
+        22. clé 2 × gemini-2.5-flash-lite        ⛔ inexistant
+        23. clé 2 × gemini-3.6-flash             🚫 quota
+        24. clé 2 × gemini-3-flash               ⛔ inexistant
+        25. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        26. clé 3 × gemini-3.1-flash-lite        🚫 quota
+        27. clé 3 × gemini-2.5-flash-lite        ⛔ inexistant
+        28. clé 3 × gemini-3.6-flash             🚫 quota
+        29. clé 3 × gemini-3-flash               ⛔ inexistant
+        30. clé 4 × gemini-3.5-flash-lite        🚫 quota
+        31. clé 4 × gemini-3.1-flash-lite        🚫 quota
+        32. clé 4 × gemini-2.5-flash-lite        ⛔ inexistant
+        33. clé 4 × gemini-3.6-flash             🚫 quota
+        34. clé 4 × gemini-3-flash               ⛔ inexistant
+        35. clé 5 × gemini-3.5-flash-lite        ✅
+        36. clé 5 × gemini-3.5-flash-lite        ✅
+        37. clé 5 × gemini-3.5-flash-lite        ✅
+        38. clé 5 × gemini-3.5-flash-lite        ✅
+        39. clé 5 × gemini-3.5-flash-lite        ✅
+        40. clé 5 × gemini-3.5-flash-lite        ✅
+        … et 20 autres
+     jamais essayé ce cycle : clé 1 × gemini-embedding-001 · clé 5 × gemini-3.1-flash-lite · clé 5 × gemini-3-flash · clé 5 × gemini-2.5-flash-lite · clé 5 × gemini-3.6-flash
+     clés Gemini : 5/5 disponible(s)
+     texte : 3/15 couple(s) clé+modèle disponible(s)
+        prochain : clé 5 × gemini-3.5-flash-lite
+     vecteurs : 0/5 couple(s) clé+modèle disponible(s)
+     vecteurs restants : gemini 001 795
+     modèles écartés (inexistants) : embedding-001, gemini-2.5-flash-lite, gemini-3-flash, text-embedding-004
+     jetons Gemini : 72,550 entrée · 2,069 sortie
+     ✅ aucun appel payant
