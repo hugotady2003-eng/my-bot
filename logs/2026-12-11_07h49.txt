@@ -1,0 +1,172 @@
+
+[07:47] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  → Scan RSS...
+  ❌ RSS Decrypt: The read operation timed out
+  📈 50 tendances lues sur trends24.in : #TheGameAwards, ãã£ãã¡, ãªã¡ã¤ã¯, ã¢ã¼ãã¼ãã³ã¢, GOTY
+  📈 3 sujet(s) en tendance trouvé(s) dans l'actualité du jour : #Bioshock, #BigWalk, #Xbox
+  ⚠️ Embedding indisponible (quota texte épuisé) → comparaison par mots-clés
+  🕐 7h (Paris) — rythme journée (41-86 min · 0 publié(s), 16 restant(s) sur 17.0 h) : 41-86 min
+  ⚠️ fetch_article_text: HTTP Error 429: Too Many Requests
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  ⚠️ fetch_article_text: The read operation timed out
+  ⚠️ fetch_article_text: The read operation timed out
+  📖 4/10 articles lus en 20.8s (29 déjà en cache)
+  📄 13/39 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Ouest-France · CoinDesk · The Block · ZDNet · Libération · Blockworks
+  ⛔ text-embedding-004 n'existe pas sur ce compte — écarté pour la suite du run
+  ⛔ embedding-001 n'existe pas sur ce compte — écarté pour la suite du run
+  🛑 Aucun couple clé+modèle disponible pour les vecteurs (0 restant(s))
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 4 → couple suivant
+  🧩 39 articles → 39 événement(s)
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 5 → couple suivant
+  🚨 Sujet chaud (breaking, 1 médias) : The Game Awards 2026 : GTA 6 sacré Jeu de l’Année,
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 71.5/100 = gravité 9/10 → 40 + frais 0.8h +13 + thème porteur +10 + primeur absolue +8
+  🕒 Âge de l'article : 0.8h (frais ✅)
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 5 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 5 → couple suivant
+  ❌ Publication sujet chaud échouée : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChuVXryvkwb8rajubbEj4'}
+  🕒 Sujet chaud mais article ancien (7h) → pas de breaking sur du réchauffé → suivant
+  ⚪ Écarté (-3, pénalisé par « pourrait ») : Cyclisme. La formation Picnic PostNL sous le choc, e
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : Affaires judiciaires, commission d'enquête sur le 7-
+  🚨 Sujet chaud (breaking, 1 médias) : Nvidia’s stock gives back its Huang bump entirely
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 39.0/100 = gravité 6/10 → 27 + frais 5.9h +2 + portée internationale +10
+  → Sujet chaud pas assez fort (score 39) → suivant
+  🚨 Sujet chaud (breaking, 1 médias) : Israël : Gadi Eisenkot nouveau Premier ministre, B
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 81.5/100 = gravité 9/10 → 40 + frais 1.7h +8 + thème porteur +10 + primeur +5 + portée mondiale +18
+  🕒 Âge de l'article : 1.7h (frais ✅)
+  ❌ Breaking échoué : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChuVY6u5uaD2RUBUV6TrP'}
+  🚨 Sujet chaud (breaking, 1 médias) : Budget : Sébastien Lecornu affronte deux motions d
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 45/100 = gravité 8/10 → 36 + frais 0.2h +16 + thème porteur +10 + primeur absolue +8 + fait local -20 + sous la barre des faits locaux (66)
+  → Sujet chaud pas assez fort (score 45) → suivant
+  🚨 Sujet chaud (breaking, 1 médias) : Ligue 2, tirage au sort de la Coupe du monde, pati
+  ⚠️ Note de gravité hors bornes (77) → ramenée dans 0-10
+  🧮 Score 79.0/100 = gravité 10/10 → 45 + frais 0.1h +16 + primeur absolue +8 + portée internationale +10
+  🕒 Âge de l'article : 0.1h (frais ✅)
+  ❌ Breaking échoué : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChuVYakeT75rD6PG4WX4b'}
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : Game awards 2026 - Véritable arlésienne de Ken Levin
+  🚨 Sujet chaud (breaking, 1 médias) : Suite au soutien envers la Palestine et de l’appel
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 65.5/100 = gravité 7/10 → 32 + frais 0.2h +16 + primeur absolue +8 + portée internationale +10
+  🕒 Âge de l'article : 0.2h (frais ✅)
+  ❌ Publication sujet chaud échouée : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChuVYpiXtiCwqoK1x5t6u'}
+  🚨 Sujet chaud (breaking, 1 médias) : Big Walk developer says ‘Free Palestine’ and calls
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 35.5/100 = gravité 7/10 → 32 + frais 3.9h +4
+  → Sujet chaud pas assez fort (score 36) → suivant
+  ⚽ API football-data : 6 match(s) sur 48h, dont France : 0
+  → 39 articles à analyser...
+  ♻️ 8/10 [world] (déjà analysé, cache) : « Nous ne pouvons pas changer le passé, ni effacer
+  ♻️ 7/10 [world] (déjà analysé, cache) : Marseille : le patron du Mucem Pierre-Olivier Cost
+  ♻️ 9/10 [world] (déjà analysé, cache) : Israël : Gadi Eisenkot nouveau Premier ministre, B
+  ♻️ 6/10 [world] (déjà analysé, cache) : Affaires judiciaires, commission d'enquête sur le 
+  ♻️ 8/10 [world] (déjà analysé, cache) : Budget : Sébastien Lecornu affronte deux motions d
+  ♻️ 8/10 [world] (déjà analysé, cache) : Israël : Les réactions internationales après la no
+  ♻️ 8/10 [markets] (déjà analysé, cache) : La Fed relève ses taux et défie les pressions de D
+  ♻️ 7/10 [tech] (déjà analysé, cache) : Un paiement en retard et votre iPhone peut vous fe
+  ♻️ 9/10 [gaming] (déjà analysé, cache) : The Game Awards 2026 : GTA 6 sacré Jeu de l’Année,
+  ♻️ 7/10 [gaming] (déjà analysé, cache) : Suite au soutien envers la Palestine et de l’appel
+  ♻️ 6/10 [gaming] (déjà analysé, cache) : The Duskbloods sortira en mars et se paye le luxe 
+  ♻️ 9/10 [gaming] (déjà analysé, cache) : Game Awards 2026 : voici la liste complète des gag
+  ♻️ 10/10 [world] (déjà analysé, cache) : Israeli PM Gadi Eisenkot chairs first cabinet meet
+  ♻️ 7/10 [world] (déjà analysé, cache) : Gadi Eisenkot is Israel's new PM – how could it ch
+  ♻️ 6/10 [world] (déjà analysé, cache) : Modi’s Canada visit signals sharp break from Trude
+  ♻️ 6/10 [world] (déjà analysé, cache) : U.S. House advances resolution to halt Iran war as
+  ♻️ 9/10 [tech] (déjà analysé, cache) : Lawmakers slam Nvidia CEO Jensen Huang after close
+  ♻️ 6/10 [markets] (déjà analysé, cache) : Oil prices slide as political shifts in the U.S. a
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Goldman pulls the plug on its Bitcoin income ETF b
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Bitcoin drops nearly 5% to $46,700 as AI fears ham
+  ♻️ 8/10 [ai] (déjà analysé, cache) : Anthropic warns it may be unable to stop AI from d
+  ♻️ 9/10 [crypto] (déjà analysé, cache) : Washington judge rules Coinbase staking is not a s
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Bitcoin long liquidations near $10 billion in Q4, 
+  ♻️ 8/10 [crypto] (déjà analysé, cache) : Bitcoin developer issues ‘urgent security warning’
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Venezuela’s sanctions are stablecoins’ proof of co
+  ♻️ 6/10 [markets] (déjà analysé, cache) : Nvidia’s stock gives back its Huang bump entirely
+  ♻️ 7/10 [gaming] (déjà analysé, cache) : Big Walk developer says ‘Free Palestine’ and calls
+  ♻️ 6/10 [tech] (déjà analysé, cache) : Fallout season 3 streams in the summer
+  ♻️ 8/10 [tech] (déjà analysé, cache) : Critical Windows vulnerability is under mass explo
+  🧠 Batch analyse de 10 articles...
+  ❌ Batch analyse: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChuVZ6BD9CxfNeosCyMTt'}
+  🏁 Classement final (score · médias · âge) :
+     10/10 · 5 média(s) · 0.2h — Suite au soutien envers la Palestine et de l
+     10/10 · 5 média(s) · 0.8h — The Game Awards 2026 : GTA 6 sacré Jeu de l’
+     10/10 · 1 média(s) · 0.8h — Washington judge rules Coinbase staking is n
+     9/10 · 1 média(s) · 0.3h — Budget : Sébastien Lecornu affronte deux mot
+     10/10 · 5 média(s) · 1.7h — Israël : Gadi Eisenkot nouveau Premier minis
+  ⚠️ Histoire échouée : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChuVZTKh5rxZSNAiYwtvs'}
+  → 1 sélectionné(s) [gaming]
+  ❌ Envoi 'Suite au soutien envers la Palestine et ': Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChuVZhCd4GY9EyGdt7gLn'}
+
+  ── Bilan du cycle (146 s) ──
+     écartés : 3 sujet banal
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × text-embedding-004           ⛔ inexistant
+         2. clé 1 × embedding-001                ⛔ inexistant
+         3. clé 2 × gemini-embedding-001         🚫 quota
+         4. clé 2 × text-embedding-004           ⛔ inexistant
+         5. clé 2 × embedding-001                ⛔ inexistant
+         6. clé 3 × gemini-embedding-001         🚫 quota
+         7. clé 3 × text-embedding-004           ⛔ inexistant
+         8. clé 3 × embedding-001                ⛔ inexistant
+         9. clé 4 × gemini-embedding-001         🚫 quota
+        10. clé 4 × text-embedding-004           ⛔ inexistant
+        11. clé 4 × embedding-001                ⛔ inexistant
+        12. clé 5 × gemini-embedding-001         🚫 quota
+        13. clé 5 × text-embedding-004           ⛔ inexistant
+        14. clé 5 × embedding-001                ⛔ inexistant
+        15. clé 1 × gemini-3.5-flash-lite        🚫 quota
+        16. clé 1 × gemini-3.1-flash-lite        🚫 quota
+        17. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+        18. clé 1 × gemini-3.6-flash             🚫 quota
+        19. clé 1 × gemini-3-flash               ⛔ inexistant
+        20. clé 2 × gemini-3.5-flash-lite        🚫 quota
+        21. clé 2 × gemini-3.1-flash-lite        🚫 quota
+        22. clé 2 × gemini-2.5-flash-lite        ⛔ inexistant
+        23. clé 2 × gemini-3.6-flash             🚫 quota
+        24. clé 2 × gemini-3-flash               ⛔ inexistant
+        25. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        26. clé 3 × gemini-3.1-flash-lite        🚫 quota
+        27. clé 3 × gemini-2.5-flash-lite        ⛔ inexistant
+        28. clé 3 × gemini-3.6-flash             🚫 quota
+        29. clé 3 × gemini-3-flash               ⛔ inexistant
+        30. clé 4 × gemini-3.5-flash-lite        🚫 quota
+        31. clé 4 × gemini-3.1-flash-lite        🚫 quota
+        32. clé 4 × gemini-2.5-flash-lite        ⛔ inexistant
+        33. clé 4 × gemini-3.6-flash             🚫 quota
+        34. clé 4 × gemini-3-flash               ⛔ inexistant
+        35. clé 5 × gemini-3.5-flash-lite        ✅
+        36. clé 5 × gemini-3.5-flash-lite        ✅
+        37. clé 5 × gemini-3.5-flash-lite        ✅
+        38. clé 5 × gemini-3.5-flash-lite        ✅
+        39. clé 5 × gemini-3.5-flash-lite        ✅
+        40. clé 5 × gemini-3.5-flash-lite        ✅
+        … et 6 autres
+     jamais essayé ce cycle : clé 1 × gemini-embedding-001 · clé 5 × gemini-2.5-flash-lite · clé 5 × gemini-3-flash
+     clés Gemini : 5/5 disponible(s)
+     texte : 0/15 couple(s) clé+modèle disponible(s)
+     vecteurs : 0/5 couple(s) clé+modèle disponible(s)
+     vecteurs restants : gemini 001 796
+     modèles écartés (inexistants) : embedding-001, gemini-2.5-flash-lite, gemini-3-flash, text-embedding-004
+     jetons Gemini : 1,719 entrée · 144 sortie
+     ⚠️ 8 appel(s) payés chez Claude (le gratuit n'a pas suffi)
