@@ -1,0 +1,251 @@
+
+[16:38] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  💾 Décryptage réutilisé (déjà généré aujourd'hui, 0 coût)
+  ⚠️ Fetch image: HTTP Error 400: Bad Request
+  🖼️ 1 image(s) trouvée(s) mais aucune n'a pu être téléchargée
+  🖼️ pas de miniature RSS fournie par le flux
+  🖼️ Aucune vraie photo exploitable pour cet article
+  ⚠️ Décryptage reporté (aucune image) — le run continue.
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  ⚠️ gemini-3.6-flash (clé 1) : Expecting value: line 3 column 15 (char 33) → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  ⚠️ gemini-2.5-flash-image indisponible (quota image épuisé)
+  ⚠️ gemini-3.1-flash-image indisponible (quota image épuisé)
+  🗓️ Aucun modèle d'image disponible → génération suspendue jusqu'à demain
+  🖼️ Image libre trouvée sur Commons « baby skull bones anatomy »
+  ⏱️ vision : API indisponible (503) → nouvelle tentative dans 8 s
+  ❌ Post X échoué : 402 Payment Required
+credits depleted
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ❌ Sondage X échoué : 402 Payment Required
+credits depleted
+  ❌ Post Facebook échoué : HTTP Error 400: Bad Request | détail : {"error":{"message":"Error validating access token: Session has expired on Tuesday, 21-Jul-26 10:00:00 PDT. The current time is Friday, 11-Dec-26 07:39:49 PST.","type":"OAuthException","code":190,"error_subcode":463,"fbtrace_id":"AfotTfK5pOti9PX4mikNIQS"}}
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : Punch, ì´ì¥ëì, #LOST10, #è¬å±ã®ã²ã¨ããã¨, #ã¿ã¤ã ã¬ã¹ãã³
+  🔎 « Punch » : 1 article(s) frais, le plus récent il y a 5.5 h (Le Monde.fr)
+  ⏭️  « Punch » écarté : trop secondaire (2/10)
+  🌍 « LOST10 » : aucune reprise en français, source internationale retenue
+  ⛔ text-embedding-004 n'existe pas sur ce compte — écarté pour la suite du run
+  ⚠️ Embedding indisponible (modèle introuvable (models/text-embedding-004 is not found for API ver) → comparaison par mots-clés
+  ⛔ embedding-001 n'existe pas sur ce compte — écarté pour la suite du run
+  ⚠️ Embedding indisponible (modèle introuvable (models/embedding-001 is not found for API version ) → comparaison par mots-clés
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  ⚠️ gemini-3.6-flash (clé 2) : Unterminated string starting at: line 1 column 27 (char 26) → couple suivant
+  💰 2 sujets chauds analysés en UN seul appel (au lieu de 2)
+  🕐 16h (Paris) — rythme journée (25-45 min · 0 publié(s), 16 restant(s) sur 8.0 h) : 25-45 min
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  📖 14/19 articles lus en 2.9s (22 déjà en cache)
+  📄 9/42 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Ouest-France · The Block · Jeuxvideo.com · IGN France · CoinDesk · Blockworks
+  🧠 41 vecteurs calculés en 1 appel(s)
+  ⚠️ gemini-3.6-flash (clé 2) : 'parts' → couple suivant
+  🧠 Même événement (jugé) : « Al Jazeera reports from scene of suspe… »
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  🧩 42 articles → 15 événement(s), dont 1 suivi(s) par 3 médias ou plus
+  🚨 Sujet chaud (breaking, 2 médias) : EN DIRECT, budget 2027 : les socialistes, les comm
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧠 1 article(s) sur un autre sujet, écartés du dossier : IGN France
+  🧮 Score 53.0/100 = gravité 8/10 → 36 + 2 médias +4 + frais 1.7h +8 + primeur +5
+  🕒 Âge de l'article : 3.2h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  🖼️ 8 image(s) trouvée(s) mais aucune n'a pu être téléchargée
+  🖼️ miniature RSS trop petite, écartée
+  👤 Photo de David Amiel (Wikipedia)
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 1 médias) : Une frappe russe sur un bus dans le sud de l'Ukrai
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 82.5/100 = gravité 9/10 → 40 + frais 0.4h +16 + primeur absolue +8 + portée mondiale +18
+  🕒 Âge de l'article : 0.4h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ⚠️ gemini-3.5-flash-lite (clé 3) : Invalid control character at: line 1 column 312 (char 311) → couple suivant
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : tension:1
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 20 médias) : Le député LFI Sébastien Delogu condamné pour avoir
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧠 24 article(s) sur un autre sujet, écartés du dossier : 9to5Google, 9to5Mac, BFM People, BFMTV, Blockworks
+  🧮 Score 85.5/100 = gravité 7/10 → 32 + 20 médias +20 + frais 0.3h +16 + portée mondiale +18
+  🕒 Âge de l'article : 0.8h (frais ✅)
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✂️ Tweet resserré localement (185 → 150 car.)
+  🖼️ 8 image(s) trouvée(s) mais aucune n'a pu être téléchargée
+  🖼️ miniature RSS trop petite, écartée
+  👤 Photo de Sébastien Delogu (Wikipedia)
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : Game awards 2026 - Déjà fort de 8 millions de ventes
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : Trafic d’héroïne en Maine-et-Loire : des peines jusq
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : Israël : Eisenkot fait ses premiers pas au pouvoir, 
+  🚨 Sujet chaud (breaking, 1 médias) : Nvidia CEO 'Jensen Huang was focused on one thing:
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 62.5/100 = gravité 7/10 → 32 + frais 1.0h +13 + primeur absolue +8 + portée internationale +10
+  🕒 Âge de l'article : 1.0h (frais ✅)
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 3 → couple suivant
+  ⚠️ gemini-3.6-flash (clé 3) : Expecting value: line 1 column 1 (char 0) → couple suivant
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 4 → couple suivant
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 4 → couple suivant
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ⚠️ gemini-3.6-flash (clé 3) : Unterminated string starting at: line 1 column 115 (char 114 → couple suivant
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 5 → couple suivant
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 5 → couple suivant
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  ⚠️ Vidéo actu trop lourde (55 Mo) → vidéo Pulse
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : tech:1
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 1 médias) : TD Cowen cuts year-end 2027 bitcoin forecast to $1
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 64.5/100 = gravité 5/10 → 22 + frais 0.2h +16 + primeur absolue +8 + portée mondiale +18
+  🕒 Âge de l'article : 0.2h (frais ✅)
+  🚫 gemini-3.6-flash épuisé sur la clé 3 → couple suivant
+  ⚠️ gemini-3.6-flash (clé 5) : Expecting value: line 1 column 1 (char 0) → couple suivant
+  ❌ Publication sujet chaud échouée : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChvCq5tKESseMXxD5bC4W'}
+  🚨 Sujet chaud (breaking, 20 médias) : Ledger confirms flaw in older Bitcoin app versions
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 90.0/100 = gravité 8/10 → 36 + 20 médias +20 + frais 0.4h +16 + portée mondiale +18
+  🕒 Âge de l'article : 2.6h (frais ✅)
+  ⚠️ gemini-3.6-flash (clé 5) : Expecting value: line 1 column 1 (char 0) → couple suivant
+  ❌ Breaking échoué : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChvCqmyLCpcyZ7bk4hPYW'}
+  🚨 Sujet chaud (breaking, 20 médias) : Effondrements de la rue d'Aubagne à Marseille: des
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 85.5/100 = gravité 7/10 → 32 + 20 médias +20 + frais 0.4h +16 + portée mondiale +18
+  🕒 Âge de l'article : 0.2h (frais ✅)
+  ⚠️ gemini-3.6-flash (clé 5) : Unterminated string starting at: line 3 column 18 (char 77) → couple suivant
+  ❌ Breaking échoué : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChvCrZ7wyAqCZKpN28j6v'}
+  🚨 Sujet chaud (breaking, 2 médias) : Nord : Après l’incendie criminel du domicile de de
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧠 1 article(s) sur un autre sujet, écartés du dossier : 20 Minutes
+  🧮 Score 53.5/100 = gravité 7/10 → 32 + 2 médias +4 + frais 0.6h +13 + primeur +5
+  🕒 Âge de l'article : 1.0h (frais ✅)
+  ⚠️ gemini-3.6-flash (clé 5) : Unterminated string starting at: line 3 column 3 (char 91) → couple suivant
+  ❌ Publication sujet chaud échouée : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChvCsWtHNpVkGyByPY822'}
+  🚨 Sujet chaud (breaking, 20 médias) : Guerre en Ukraine : explosion de voiture, missiles
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 94.5/100 = gravité 9/10 → 40 + 20 médias +20 + frais 0.4h +16 + portée mondiale +18
+  🕒 Âge de l'article : 1.7h (frais ✅)
+  ⚠️ gemini-3.6-flash (clé 5) : Unterminated string starting at: line 3 column 3 (char 86) → couple suivant
+  ❌ Breaking échoué : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChvCuBajCJ84py7YAezcA'}
+  🚨 Sujet chaud (breaking, 20 médias) : Mort de Ginette Kolinka : Emmanuel Macron lui rend
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 94.5/100 = gravité 9/10 → 40 + 20 médias +20 + frais 0.5h +16 + portée mondiale +18
+  🕒 Âge de l'article : 1.3h (frais ✅)
+  ⚠️ gemini-3.6-flash (clé 5) : Extra data: line 1 column 3 (char 2) → couple suivant
+  🛑 Hommage non vérifiable (Error code: 400 - {'type': 'error', 'error':) — traité en actualité normale
+  ↩️ Hommage non confirmé → actualité normale [world]
+  ⚠️ gemini-3.6-flash (clé 5) : Unterminated string starting at: line 3 column 3 (char 79) → couple suivant
+  ❌ Breaking échoué : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChvCwK6ENJLz9MB8SkQi6'}
+  ⚽ API football-data : 6 match(s) sur 48h, dont France : 0
+  → 42 articles à analyser...
+  ♻️ 8/10 [world] (déjà analysé, cache) : EN DIRECT, budget 2027 : les socialistes, les comm
+  ♻️ 7/10 [world] (déjà analysé, cache) : Le député LFI Sébastien Delogu condamné pour avoir
+  ♻️ 7/10 [world] (déjà analysé, cache) : Effondrements de la rue d'Aubagne à Marseille: des
+  ♻️ 9/10 [world] (déjà analysé, cache) : Une frappe russe sur un bus dans le sud de l'Ukrai
+  ♻️ 7/10 [world] (déjà analysé, cache) : Nord : Après l’incendie criminel du domicile de de
+  ♻️ 9/10 [world] (déjà analysé, cache) : Guerre en Ukraine : explosion de voiture, missiles
+  ♻️ 9/10 [world] (déjà analysé, cache) : Mort de Ginette Kolinka : Emmanuel Macron lui rend
+  ♻️ 7/10 [world] (déjà analysé, cache) : Israël : Eisenkot fait ses premiers pas au pouvoir
+  ♻️ 8/10 [markets] (déjà analysé, cache) : La Fed relève ses taux et défie les pressions de D
+  ♻️ 6/10 [markets] (déjà analysé, cache) : Elles avaient été imposées au lendemain de la cris
+  ♻️ 9/10 [breaking] (déjà analysé, cache) : Car bomb kills three senior Ukrainian military fig
+  ♻️ 10/10 [world] (déjà analysé, cache) : Trump congratulates new Israeli PM Eisenkot, as Ne
+  ♻️ 8/10 [markets] (déjà analysé, cache) : Oil price falls to lowest since August on US-Iran 
+  ♻️ 7/10 [tech] (déjà analysé, cache) : Nvidia CEO 'Jensen Huang was focused on one thing:
+  ♻️ 8/10 [crypto] (déjà analysé, cache) : Ledger confirms flaw in older Bitcoin app versions
+  ♻️ 8/10 [crypto] (déjà analysé, cache) : Bitcoin Slides Under $46K as Dollar Strength and F
+  ♻️ 8/10 [tech] (déjà analysé, cache) : 'I Don't Think He Should Be CEO': Lawmakers Rebuke
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Morning Minute: Crypto’s Race to Post-Quantum Acce
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Venezuela’s sanctions are stablecoins’ proof of co
+  ♻️ 6/10 [markets] (déjà analysé, cache) : Nvidia’s stock gives back its Huang bump entirely
+  🎯 Pré-classement : 1 articles écartés, les 20 plus prometteurs partent en analyse
+  🧠 Batch analyse de 19 articles...
+  ⚠️ gemini-3.6-flash (clé 5) : Expecting value: line 1 column 1 (char 0) → couple suivant
+  ❌ Batch analyse: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChvCxo5VqqaiqJyTwFkhu'}
+  🏁 Classement final (score · médias · âge) :
+     10/10 · 3 média(s) · 0.3h — Effondrements de la rue d'Aubagne à Marseill
+     10/10 · 2 média(s) · 0.5h — Une frappe russe sur un bus dans le sud de l
+     10/10 · 2 média(s) · 0.8h — Bitcoin Slides Under $46K as Dollar Strength
+     10/10 · 2 média(s) · 1.7h — Guerre en Ukraine : explosion de voiture, mi
+     10/10 · 1 média(s) · 1.3h — Mort de Ginette Kolinka : Emmanuel Macron lu
+  ⚠️ gemini-3.6-flash (clé 5) : Unterminated string starting at: line 3 column 3 (char 18) → couple suivant
+  ⚠️ Histoire échouée : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChvD14V1ZiePHiW4KHYCt'}
+  → 1 sélectionné(s) [world]
+  ⚠️ gemini-3.6-flash (clé 5) : Unterminated string starting at: line 1 column 102 (char 101 → couple suivant
+  ❌ Envoi 'Effondrements de la rue d'Aubagne à Mars': Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChvD1f6N7f2BVxcVdzWJr'}
+
+  ── Bilan du cycle (864 s) ──
+     écartés : 3 sujet banal · 1 hommage refusé
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         3. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         4. clé 1 × gemini-3.6-flash             ⚠️ Expecting value: line 
+         5. clé 1 × gemini-3-flash               ⛔ inexistant
+         6. clé 2 × gemini-3.5-flash-lite        ✅
+         7. clé 1 × gemini-3.6-flash             🚫 quota
+         8. clé 2 × gemini-3.5-flash-lite        ✅
+         9. clé 2 × gemini-3.5-flash-lite        ✅
+        10. clé 2 × gemini-3.5-flash-lite        🚫 quota
+        11. clé 2 × gemini-3.1-flash-lite        🚫 quota
+        12. clé 2 × gemini-3.6-flash             ⚠️ Unterminated string st
+        13. clé 3 × gemini-3.5-flash-lite        ✅
+        14. clé 1 × gemini-embedding-001         🚫 quota
+        15. clé 2 × gemini-embedding-001         🚫 quota
+        16. clé 3 × gemini-embedding-001         ✅
+        17. clé 2 × gemini-3.6-flash             ⚠️ 'parts'
+        18. clé 3 × gemini-3.5-flash-lite        ✅
+        19. clé 2 × gemini-3.6-flash             🚫 quota
+        20. clé 3 × gemini-3.5-flash-lite        ✅
+        21. clé 3 × gemini-3.5-flash-lite        ✅
+        22. clé 3 × gemini-3.5-flash-lite        ✅
+        23. clé 3 × gemini-3.5-flash-lite        ✅
+        24. clé 3 × gemini-3.5-flash-lite        ✅
+        25. clé 3 × gemini-3.5-flash-lite        ✅
+        26. clé 3 × gemini-3.5-flash-lite        ⚠️ Invalid control charac
+        27. clé 3 × gemini-3.1-flash-lite        ✅
+        28. clé 3 × gemini-3.5-flash-lite        ✅
+        29. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        30. clé 3 × gemini-3.1-flash-lite        ✅
+        31. clé 3 × gemini-3.1-flash-lite        ✅
+        32. clé 3 × gemini-3.1-flash-lite        🚫 quota
+        33. clé 3 × gemini-3.6-flash             ⚠️ Expecting value: line 
+        34. clé 4 × gemini-3.5-flash-lite        🚫 quota
+        35. clé 4 × gemini-3.1-flash-lite        🚫 quota
+        36. clé 4 × gemini-3.6-flash             🚫 quota
+        37. clé 5 × gemini-3.5-flash-lite        ✅
+        38. clé 3 × gemini-3.6-flash             ⚠️ Unterminated string st
+        39. clé 5 × gemini-3.5-flash-lite        🚫 quota
+        40. clé 5 × gemini-3.1-flash-lite        🚫 quota
+        … et 13 autres
+     jamais essayé ce cycle : clé 2 × gemini-2.5-flash-lite · clé 2 × gemini-3-flash · clé 3 × gemini-2.5-flash-lite · clé 3 × gemini-3-flash · clé 4 × gemini-2.5-flash-lite · clé 4 × gemini-3-flash · clé 4 × gemini-embedding-001 · clé 5 × gemini-2.5-flash-lite (+2)
+     clés Gemini : 5/5 disponible(s)
+     texte : 1/15 couple(s) clé+modèle disponible(s)
+        prochain : clé 5 × gemini-3.6-flash
+     vecteurs : 3/5 couple(s) clé+modèle disponible(s)
+        prochain : clé 3 × gemini-embedding-001
+     vecteurs restants : gemini 001 0
+     modèles écartés (inexistants) : embedding-001, gemini-2.5-flash-lite, gemini-3-flash, text-embedding-004
+     jetons Gemini : 133,459 entrée · 1,859 sortie
+     ⚠️ 10 appel(s) payés chez Claude (le gratuit n'a pas suffi)
