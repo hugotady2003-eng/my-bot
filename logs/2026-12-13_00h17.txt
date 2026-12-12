@@ -1,0 +1,118 @@
+
+[00:15] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : #MissFrance2027, #Ù Ø´Ø¹Ù_Ø­Ø³ÙÙ_Ø§ÙÙ Ø·ÙØ±Ù, Ø§ÙÙØµØ±, Chelsea, Welbeck
+  🔎 « Chelsea » : 1 article(s) frais, le plus récent il y a 3.7 h (Foot Mercato)
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  ⏭️  « Chelsea » écarté : trop secondaire (4/10)
+  🔎 « Palmer » : 1 article(s) frais, le plus récent il y a 6.6 h (Foot Mercato)
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  ⏭️  « Palmer » écarté : trop secondaire (3/10)
+  🔎 « Beau Greaves » : 1 article(s) frais, le plus récent il y a 13.1 h (L'Équipe)
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 3 → couple suivant
+  ⚠️ gemini-3.6-flash (clé 3) : 'parts' → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 4 → couple suivant
+  ⏭️  « Beau Greaves » écarté : Sujet sportif récurrent sans fait nouveau majeur.
+  📈 1 sujet(s) en tendance trouvé(s) dans l'actualité du jour : #MissProvence
+  📖 33 articles, tous en cache
+  📄 11/33 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Ouest-France · CoinDesk · The Block · Libération · Blockworks
+  ⛔ text-embedding-004 n'existe pas sur ce compte — écarté pour la suite du run
+  ⛔ embedding-001 n'existe pas sur ce compte — écarté pour la suite du run
+  🛑 Aucun couple clé+modèle disponible pour les vecteurs (0 restant(s))
+  🚫 gemini-3.6-flash épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 4 → couple suivant
+  ⚠️ gemini-3.6-flash (clé 4) : Unterminated string starting at: line 1 column 2 (char 1) → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 4 → couple suivant
+  🧩 33 articles → 33 événement(s)
+  🕒 Sujet chaud mais article ancien (10h) → pas de breaking sur du réchauffé → suivant
+  ⚪ Écarté (-5, pénalisé par « \b(?:téléréalité ») : Miss France 2027 : Miss Provence supplie Jean-Pierre
+  🚨 Sujet chaud (breaking, 1 médias) : "Des débris sont tombés juste à côté de mon petit-
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 60.0/100 = gravité 8/10 → 36 + frais 0.4h +16 + primeur absolue +8
+  🌙 Sujet fort (score 60) mais nuit → il attendra le matin
+  🚨 Sujet chaud (breaking, 1 médias) : Mort de Punch, le singe star des réseaux sociaux :
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 55.5/100 = gravité 7/10 → 32 + frais 2.0h +4 + thème porteur +10 + portée internationale +10
+  🕒 Âge de l'article : 2.0h (frais ✅)
+  🕊️ Hommage REFUSÉ par le modèle — Il s'agit d'un animal et non d'une personnalité. · décès : 11 décembre
+  ↩️ Hommage non confirmé → actualité normale [world]
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✂️ Tweet resserré localement (215 → 178 car.)
+  ⚠️ Fetch image: HTTP Error 404: Not Found
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 1 médias) : Pourquoi finalement il n’y aura pas de grève des p
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 13.5/100 = gravité 7/10 → 32 + frais 4.1h +2 + fait local -20 + sous la barre des faits locaux (66)
+  → Sujet chaud pas assez fort (score 14) → suivant
+  🚨 Sujet chaud (breaking, 1 médias) : Mort à 74 ans d'Al Leong, acteur et cascadeur abon
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 29.0/100 = gravité 6/10 → 27 + frais 4.7h +2
+  → Sujet chaud pas assez fort (score 29) → suivant
+  ⚽ API football-data : 37 match(s) sur 48h, dont France : 0
+  🌙 Nuit : actualités normales suspendues (seules les alertes vitales passent)
+  → 33 articles à analyser...
+  → Rien à publier.
+
+  ── Bilan du cycle (126 s) ──
+     écartés : 1 sujet banal · 1 hommage refusé
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         3. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         4. clé 1 × gemini-3.6-flash             🚫 quota
+         5. clé 1 × gemini-3-flash               ⛔ inexistant
+         6. clé 2 × gemini-3.5-flash-lite        🚫 quota
+         7. clé 2 × gemini-3.1-flash-lite        ✅
+         8. clé 2 × gemini-3.1-flash-lite        🚫 quota
+         9. clé 2 × gemini-3.6-flash             🚫 quota
+        10. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        11. clé 3 × gemini-3.1-flash-lite        ✅
+        12. clé 3 × gemini-3.1-flash-lite        🚫 quota
+        13. clé 3 × gemini-3.6-flash             ⚠️ 'parts'
+        14. clé 4 × gemini-3.5-flash-lite        🚫 quota
+        15. clé 4 × gemini-3.1-flash-lite        ✅
+        16. clé 1 × gemini-embedding-001         🚫 quota
+        17. clé 1 × text-embedding-004           ⛔ inexistant
+        18. clé 1 × embedding-001                ⛔ inexistant
+        19. clé 2 × gemini-embedding-001         🚫 quota
+        20. clé 2 × text-embedding-004           ⛔ inexistant
+        21. clé 2 × embedding-001                ⛔ inexistant
+        22. clé 3 × gemini-embedding-001         🚫 quota
+        23. clé 3 × text-embedding-004           ⛔ inexistant
+        24. clé 3 × embedding-001                ⛔ inexistant
+        25. clé 4 × gemini-embedding-001         🚫 quota
+        26. clé 4 × text-embedding-004           ⛔ inexistant
+        27. clé 4 × embedding-001                ⛔ inexistant
+        28. clé 5 × gemini-embedding-001         🚫 quota
+        29. clé 5 × text-embedding-004           ⛔ inexistant
+        30. clé 5 × embedding-001                ⛔ inexistant
+        31. clé 3 × gemini-3.6-flash             🚫 quota
+        32. clé 4 × gemini-3.1-flash-lite        ✅
+        33. clé 4 × gemini-3.1-flash-lite        🚫 quota
+        34. clé 4 × gemini-3.6-flash             ⚠️ Unterminated string st
+        35. clé 5 × gemini-3.5-flash-lite        ✅
+        36. clé 4 × gemini-3.6-flash             🚫 quota
+        37. clé 5 × gemini-3.5-flash-lite        ✅
+        38. clé 5 × gemini-3.5-flash-lite        ✅
+        39. clé 5 × gemini-3.5-flash-lite        ✅
+        40. clé 5 × gemini-3.5-flash-lite        ✅
+        … et 6 autres
+     jamais essayé ce cycle : clé 2 × gemini-2.5-flash-lite · clé 2 × gemini-3-flash · clé 3 × gemini-2.5-flash-lite · clé 3 × gemini-3-flash · clé 4 × gemini-2.5-flash-lite · clé 4 × gemini-3-flash · clé 5 × gemini-2.5-flash-lite · clé 5 × gemini-3-flash (+2)
+     clés Gemini : 5/5 disponible(s)
+     texte : 3/15 couple(s) clé+modèle disponible(s)
+        prochain : clé 5 × gemini-3.5-flash-lite
+     vecteurs : 0/5 couple(s) clé+modèle disponible(s)
+     vecteurs restants : gemini 001 0
+     modèles écartés (inexistants) : embedding-001, gemini-2.5-flash-lite, gemini-3-flash, text-embedding-004
+     jetons Gemini : 17,178 entrée · 584 sortie
+     ✅ aucun appel payant
