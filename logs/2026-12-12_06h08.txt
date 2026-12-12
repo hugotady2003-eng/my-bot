@@ -1,0 +1,115 @@
+
+[06:05] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : #FuryJoshua, ã¨ããã¤ãã, Wilder, Spurs, ã­ã£ãã¹ã¿ã¼
+  🔎 « Wilder » : 1 article(s) frais, le plus récent il y a 0.3 h (Boxemag)
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 5 → couple suivant
+  ⏭️  « Wilder » écarté : Rumeur de combat sans annonce officielle confirmée.
+  🔎 « Spurs » : 1 article(s) frais, le plus récent il y a 1.5 h (Le Figaro)
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 5 → couple suivant
+  ⚠️ gemini-3.6-flash (clé 5) : Expecting value: line 1 column 1 (char 0) → couple suivant
+  ⚠️ Jugement de « Spurs » impossible (Error code: 400 - {'type': 'error', 'error': {'typ) → écarté
+  ⏭️  « Spurs » écarté : jugement indisponible
+  🔎 « Tatum » : 1 article(s) frais, le plus récent il y a 0.9 h (TrashTalk)
+  ⚠️ gemini-3.6-flash (clé 5) : Expecting value: line 1 column 1 (char 0) → couple suivant
+  ⚠️ Jugement de « Tatum » impossible (Error code: 400 - {'type': 'error', 'error': {'typ) → écarté
+  ⏭️  « Tatum » écarté : jugement indisponible
+  🔎 « Celtics » : 1 article(s) frais, le plus récent il y a 4.1 h (Eurosport)
+  🚫 gemini-3.6-flash épuisé sur la clé 5 → couple suivant
+  ⚠️ Jugement de « Celtics » impossible (Error code: 400 - {'type': 'error', 'error': {'typ) → écarté
+  ⏭️  « Celtics » écarté : jugement indisponible
+  🔎 « Paul George » : 1 article(s) frais, le plus récent il y a 11.4 h (Basket USA)
+  ⚠️ Jugement de « Paul George » impossible (Error code: 400 - {'type': 'error', 'error': {'typ) → écarté
+  ⏭️  « Paul George » écarté : jugement indisponible
+  📈 2 sujet(s) en tendance trouvé(s) dans l'actualité du jour : #Milwaukee, #Astra
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  📖 5/6 articles lus en 1.0s (49 déjà en cache)
+  📄 9/55 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Ouest-France · Libération · Jeuxvideo.com · CoinDesk · Blockworks · SpaceNews
+  ⛔ text-embedding-004 n'existe pas sur ce compte — écarté pour la suite du run
+  ⛔ embedding-001 n'existe pas sur ce compte — écarté pour la suite du run
+  🛑 Aucun couple clé+modèle disponible pour les vecteurs (0 restant(s))
+  🧩 55 articles → 55 événement(s)
+  🚨 Sujet chaud (breaking, 1 médias) : Donald Trump se félicite du « merveilleux cadeau »
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 81.5/100 = gravité 9/10 → 40 + frais 1.1h +8 + thème porteur +10 + primeur +5 + portée mondiale +18
+  🌙 Sujet fort (score 82) mais nuit → il attendra le matin
+  🚨 Sujet chaud (breaking, 1 médias) : Etats-Unis : un tireur a fait un mort et un blessé
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  ⚠️ second avis de catégorie indisponible : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChwFfzXxNjVFMQjYbUgZv'}
+  🧮 Score 62.5/100 = gravité 9/10 → 40 + frais 5.8h +2 + thème porteur +10 + portée internationale +10
+  🌙 Sujet fort (score 62) mais nuit → il attendra le matin
+  🕒 Sujet chaud mais article ancien (7h) → pas de breaking sur du réchauffé → suivant
+  🕒 Sujet chaud mais article ancien (6h) → pas de breaking sur du réchauffé → suivant
+  🕒 Sujet chaud mais article ancien (7h) → pas de breaking sur du réchauffé → suivant
+  ⚽ API football-data : 37 match(s) sur 48h, dont France : 0
+  🌙 Nuit : actualités normales suspendues (seules les alertes vitales passent)
+  → 55 articles à analyser...
+  → Rien à publier.
+
+  ── Bilan du cycle (177 s) ──
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         3. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         4. clé 1 × gemini-3.6-flash             🚫 quota
+         5. clé 1 × gemini-3-flash               ⛔ inexistant
+         6. clé 2 × gemini-3.5-flash-lite        🚫 quota
+         7. clé 2 × gemini-3.1-flash-lite        🚫 quota
+         8. clé 2 × gemini-2.5-flash-lite        ⛔ inexistant
+         9. clé 2 × gemini-3.6-flash             🚫 quota
+        10. clé 2 × gemini-3-flash               ⛔ inexistant
+        11. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        12. clé 3 × gemini-3.1-flash-lite        🚫 quota
+        13. clé 3 × gemini-2.5-flash-lite        ⛔ inexistant
+        14. clé 3 × gemini-3.6-flash             🚫 quota
+        15. clé 3 × gemini-3-flash               ⛔ inexistant
+        16. clé 4 × gemini-3.5-flash-lite        🚫 quota
+        17. clé 4 × gemini-3.1-flash-lite        🚫 quota
+        18. clé 4 × gemini-2.5-flash-lite        ⛔ inexistant
+        19. clé 4 × gemini-3.6-flash             🚫 quota
+        20. clé 4 × gemini-3-flash               ⛔ inexistant
+        21. clé 5 × gemini-3.5-flash-lite        🚫 quota
+        22. clé 5 × gemini-3.1-flash-lite        ✅
+        23. clé 5 × gemini-3.1-flash-lite        🚫 quota
+        24. clé 5 × gemini-3.6-flash             ⚠️ Expecting value: line 
+        25. clé 5 × gemini-3.6-flash             ⚠️ Expecting value: line 
+        26. clé 5 × gemini-3.6-flash             🚫 quota
+        27. clé 1 × gemini-embedding-001         🚫 quota
+        28. clé 1 × text-embedding-004           ⛔ inexistant
+        29. clé 1 × embedding-001                ⛔ inexistant
+        30. clé 2 × gemini-embedding-001         🚫 quota
+        31. clé 2 × text-embedding-004           ⛔ inexistant
+        32. clé 2 × embedding-001                ⛔ inexistant
+        33. clé 3 × gemini-embedding-001         🚫 quota
+        34. clé 3 × text-embedding-004           ⛔ inexistant
+        35. clé 3 × embedding-001                ⛔ inexistant
+        36. clé 4 × gemini-embedding-001         🚫 quota
+        37. clé 4 × text-embedding-004           ⛔ inexistant
+        38. clé 4 × embedding-001                ⛔ inexistant
+        39. clé 5 × gemini-embedding-001         🚫 quota
+        40. clé 5 × text-embedding-004           ⛔ inexistant
+        … et 1 autres
+     jamais essayé ce cycle : clé 5 × gemini-2.5-flash-lite · clé 5 × gemini-3-flash
+     clés Gemini : 5/5 disponible(s)
+     texte : 0/15 couple(s) clé+modèle disponible(s)
+     vecteurs : 0/5 couple(s) clé+modèle disponible(s)
+     vecteurs restants : gemini 001 799
+     modèles écartés (inexistants) : embedding-001, gemini-2.5-flash-lite, gemini-3-flash, text-embedding-004
+     jetons Gemini : 1,172 entrée · 46 sortie
+     ⚠️ 14 appel(s) payés chez Claude (le gratuit n'a pas suffi)
