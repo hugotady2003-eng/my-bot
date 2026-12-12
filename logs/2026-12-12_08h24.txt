@@ -1,0 +1,182 @@
+
+[08:20] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  → Scan RSS...
+  ❌ RSS Est Républicain: The read operation timed out
+  📈 50 tendances lues sur trends24.in : ã¨ããã¤ãã, ä¸­æ¥æ°èæ¯, #FuryJoshua, #ç²¾ç¥å¹´é½¢è¨ºæ­, ã­ã£ãã¹ã¿ã¼
+  📈 3 sujet(s) en tendance trouvé(s) dans l'actualité du jour : #Spurs, #Astra, #Milwaukee
+  🕐 8h (Paris) — rythme journée (39-81 min · 0 publié(s), 16 restant(s) sur 16.0 h) : 39-81 min
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  📖 1/2 articles lus en 0.8s (44 déjà en cache)
+  📄 9/46 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Ouest-France · Jeuxvideo.com · Libération · The Block · Blockworks
+  ⛔ text-embedding-004 n'existe pas sur ce compte — écarté pour la suite du run
+  ⛔ embedding-001 n'existe pas sur ce compte — écarté pour la suite du run
+  🛑 Aucun couple clé+modèle disponible pour les vecteurs (0 restant(s))
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  ⚠️ gemini-3.6-flash (clé 1) : Unterminated string starting at: line 1 column 2 (char 1) → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  ⚠️ gemini-3.6-flash (clé 2) : 'parts' → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 5 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  🧠 Même événement (jugé) : « Volodymyr Zelensky soutient le projet … »
+  🧩 46 articles → 45 événement(s)
+  🚨 Sujet chaud (breaking, 2 médias) : Donald Trump se félicite du « merveilleux cadeau »
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 74.5/100 = gravité 9/10 → 40 + 2 médias +4 + frais 6.4h +2 + thème porteur +10 + portée mondiale +18
+  🧩 8 affirmation(s) : 3 partagée(s) · 1 divergente(s) · 5 exclusive(s)
+      [2m] Vladimir Poutine a accepté deux périodes de cessez-le-feu en Ukraine pour les 
+         ↳ France Info, Le Monde : Les dates précises des trêves diffèrent légèrement entre les deu
+         motif : Précision des dates et calendrier des trêves.
+      [1m] ⚡exclusif La Russie et l'Ukraine vont procéder à un échange de 3 404 prisonniers au tota
+      [2m] Une trêve supplémentaire autour du 25 décembre est envisagée.
+      [2m] Donald Trump a annoncé ces trêves via son réseau social Truth Social le 11 déc
+      [1m] ⚡exclusif Les États-Unis jouent un rôle de médiateur dans les négociations entre la Russ
+      [1m] ⚡exclusif Un sommet du G20 doit se tenir à Miami dans trois jours.
+      [1m] ⚡exclusif Une frappe russe a causé au moins 20 morts dans la région de Zaporijjia peu av
+      [1m] ⚡exclusif Le gouvernement ukrainien exprime un scepticisme quant à la sincérité de Vladi
+  🕒 Âge de l'article : 3.4h (frais ✅)
+  🖼️ 8 image(s) trouvée(s) mais aucune n'a pu être téléchargée
+  🖼️ miniature RSS trop petite, écartée
+  👤 Photo de Donald Trump (Wikipedia)
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : Présidentielle 2027 : David Lisnard, un vieux routie
+  🚨 Sujet chaud (breaking, 1 médias) : Plusieurs fortes explosions dans une usine d'explo
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 64.5/100 = gravité 9/10 → 40 + frais 0.5h +16 + primeur absolue +8
+  🕒 Âge de l'article : 0.5h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ⏱️ gemini-3.1-flash-lite : 15 requêtes/min atteintes → pause 24 s
+  ✂️ Tweet resserré localement (227 → 111 car.)
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 1 médias) : Aux Antilles, Emmanuel Macron fait son mea culpa, 
+  🧮 Score 51.5/100 = gravité 5/10 → 22 + frais 0.1h +16 + programmé 3/10 -15 + thème porteur +10 + primeur absolue +8 + portée internationale +10
+  🕒 Âge de l'article : 0.1h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✂️ Tweet resserré localement (172 → 120 car.)
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ miniature RSS trop petite, écartée
+  👤 Photo de Emmanuel Macron (Wikipedia)
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : sobre:0
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🕒 Sujet chaud mais article ancien (10h) → pas de breaking sur du réchauffé → suivant
+  🕒 Sujet chaud mais article ancien (8h) → pas de breaking sur du réchauffé → suivant
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : Boxe. « Le Bataille d’Angleterre » déçoit, Anthony J
+  ⚪ Écarté (-3, pénalisé par « \b(?:téléréalité ») : Star Academy : Kylian éliminé aux portes de la tourn
+  🚨 Sujet chaud (breaking, 1 médias) : NBA Cup. Battus par les Boston Celtics, Victor Wem
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 87.5/100 = gravité 7/10 → 32 + frais 0.1h +16 + thème porteur +10 + exploit français +4 + primeur absolue +8 + portée mondiale +18
+  🕒 Âge de l'article : 0.1h (frais ✅)
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 5 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 5 → couple suivant
+  ❌ Breaking échoué : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChwRzTqSE5jHFHw5pWmA8'}
+  🕒 Sujet chaud mais article ancien (9h) → pas de breaking sur du réchauffé → suivant
+  🚨 Sujet chaud (breaking, 1 médias) : One person killed in 'targeted attack on Muslim co
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 33.5/100 = gravité 7/10 → 32 + frais 6.0h +2
+  → Sujet chaud pas assez fort (score 34) → suivant
+  ⚽ API football-data : 37 match(s) sur 48h, dont France : 0
+  → 46 articles à analyser...
+  ♻️ 9/10 [world] (déjà analysé, cache) : Donald Trump se félicite du « merveilleux cadeau »
+  ♻️ 9/10 [world] (déjà analysé, cache) : Volodymyr Zelensky soutient le projet de cessez-le
+  ♻️ 9/10 [world] (déjà analysé, cache) : Plusieurs fortes explosions dans une usine d'explo
+  ♻️ 8/10 [tech] (déjà analysé, cache) : Les ministères de la Santé et du Travail touchés p
+  ♻️ 7/10 [world] (déjà analysé, cache) : Royaume-Uni : Doyenne de l’humanité, la Britanniqu
+  ♻️ 7/10 [sports] (déjà analysé, cache) : NBA Cup. Battus par les Boston Celtics, Victor Wem
+  ♻️ 9/10 [world] (déjà analysé, cache) : Guerre en Ukraine : trêves pour les fêtes, échange
+  ♻️ 7/10 [world] (déjà analysé, cache) : Israël : Eisenkot fait ses premiers pas au pouvoir
+  ♻️ 6/10 [ai] (déjà analysé, cache) : « J’ai cru à une attaque » : un développeur dénich
+  ♻️ 7/10 [space] (déjà analysé, cache) : À 26 milliards de km, la Nasa sauve Voyager 1 en r
+  ♻️ 7/10 [ai] (déjà analysé, cache) : OpenAI corrige le tir en urgence avec GPT-6.3 Astr
+  ♻️ 7/10 [gta6] (déjà analysé, cache) : Quand les Game Awards spoilent GTA 6 dès le début 
+  ♻️ 7/10 [gaming] (déjà analysé, cache) : Game awards 2026 - Game Awards 2026 : le studio de
+  ♻️ 9/10 [world] (déjà analysé, cache) : Ukraine and Russia signal support for Trump-backed
+  ♻️ 9/10 [breaking] (déjà analysé, cache) : Zelensky condemns 'insane' Russian strike on bus a
+  ♻️ 7/10 [world] (déjà analysé, cache) : One person killed in 'targeted attack on Muslim co
+  ♻️ 6/10 [business] (déjà analysé, cache) : Trump’s role in Huang return draws increased scrut
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Ledger confirms Bitcoin app flaw, BitGo CEO on a S
+  ♻️ 8/10 [crypto] (déjà analysé, cache) : Bitcoin Slides Under $46K as Dollar Strength and F
+  ♻️ 8/10 [tech] (déjà analysé, cache) : 'I Don't Think He Should Be CEO': Lawmakers Rebuke
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Morning Minute: Crypto’s Race to Post-Quantum Acce
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Venezuela’s sanctions are stablecoins’ proof of co
+  ♻️ 7/10 [ai] (déjà analysé, cache) : Anthropic co-founder Tom Brown is giving kids a pi
+  🎯 Pré-classement : 2 articles écartés, les 20 plus prometteurs partent en analyse
+  🧠 Batch analyse de 20 articles...
+  ❌ Batch analyse: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChwRzkssJnoh3epATTUd7'}
+  🏁 Classement final (score · médias · âge) :
+     10/10 · 1 média(s) · 0.5h — Plusieurs fortes explosions dans une usine d
+     10/10 · 1 média(s) · 0.2h — NBA Cup. Battus par les Boston Celtics, Vict
+     10/10 · 4 média(s) · 2.4h — Guerre en Ukraine : trêves pour les fêtes, é
+     10/10 · 3 média(s) · 1.4h — Ukraine and Russia signal support for Trump-
+     10/10 · 3 média(s) · 3.4h — Donald Trump se félicite du « merveilleux ca
+  ⚠️ Histoire échouée : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChwS15fDmQWgkqfwTAXAk'}
+  → 1 sélectionné(s) [world]
+  ❌ Envoi 'Plusieurs fortes explosions dans une usi': Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChwS1KhpAKk2KyH7M4T3B'}
+
+  ── Bilan du cycle (205 s) ──
+     écartés : 3 sujet banal
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-embedding-001         🚫 quota
+         2. clé 1 × text-embedding-004           ⛔ inexistant
+         3. clé 1 × embedding-001                ⛔ inexistant
+         4. clé 2 × gemini-embedding-001         🚫 quota
+         5. clé 2 × text-embedding-004           ⛔ inexistant
+         6. clé 2 × embedding-001                ⛔ inexistant
+         7. clé 3 × gemini-embedding-001         🚫 quota
+         8. clé 3 × text-embedding-004           ⛔ inexistant
+         9. clé 3 × embedding-001                ⛔ inexistant
+        10. clé 4 × gemini-embedding-001         🚫 quota
+        11. clé 4 × text-embedding-004           ⛔ inexistant
+        12. clé 4 × embedding-001                ⛔ inexistant
+        13. clé 5 × gemini-embedding-001         🚫 quota
+        14. clé 5 × text-embedding-004           ⛔ inexistant
+        15. clé 5 × embedding-001                ⛔ inexistant
+        16. clé 1 × gemini-3.5-flash-lite        🚫 quota
+        17. clé 1 × gemini-3.1-flash-lite        🚫 quota
+        18. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+        19. clé 1 × gemini-3.6-flash             ⚠️ Unterminated string st
+        20. clé 1 × gemini-3-flash               ⛔ inexistant
+        21. clé 2 × gemini-3.5-flash-lite        ✅
+        22. clé 1 × gemini-3.6-flash             🚫 quota
+        23. clé 2 × gemini-3.5-flash-lite        🚫 quota
+        24. clé 2 × gemini-3.1-flash-lite        🚫 quota
+        25. clé 2 × gemini-3.6-flash             ⚠️ 'parts'
+        26. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        27. clé 3 × gemini-3.1-flash-lite        🚫 quota
+        28. clé 3 × gemini-3.6-flash             🚫 quota
+        29. clé 4 × gemini-3.5-flash-lite        🚫 quota
+        30. clé 4 × gemini-3.1-flash-lite        🚫 quota
+        31. clé 4 × gemini-3.6-flash             🚫 quota
+        32. clé 5 × gemini-3.5-flash-lite        🚫 quota
+        33. clé 5 × gemini-3.1-flash-lite        ✅
+        34. clé 2 × gemini-3.6-flash             🚫 quota
+        35. clé 5 × gemini-3.1-flash-lite        ✅
+        36. clé 5 × gemini-3.1-flash-lite        ✅
+        37. clé 5 × gemini-3.1-flash-lite        ✅
+        38. clé 5 × gemini-3.1-flash-lite        ✅
+        39. clé 5 × gemini-3.1-flash-lite        ✅
+        40. clé 5 × gemini-3.1-flash-lite        ✅
+        … et 10 autres
+     jamais essayé ce cycle : clé 2 × gemini-3-flash · clé 2 × gemini-2.5-flash-lite · clé 3 × gemini-3-flash · clé 3 × gemini-2.5-flash-lite · clé 4 × gemini-3-flash · clé 4 × gemini-2.5-flash-lite · clé 5 × gemini-3-flash · clé 5 × gemini-2.5-flash-lite
+     clés Gemini : 5/5 disponible(s)
+     texte : 0/15 couple(s) clé+modèle disponible(s)
+     vecteurs : 0/5 couple(s) clé+modèle disponible(s)
+     vecteurs restants : gemini 001 795
+     modèles écartés (inexistants) : embedding-001, gemini-2.5-flash-lite, gemini-3-flash, text-embedding-004
+     jetons Gemini : 37,424 entrée · 1,579 sortie
+     ⚠️ 4 appel(s) payés chez Claude (le gratuit n'a pas suffi)
