@@ -1,0 +1,139 @@
+
+[08:41] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : ã¸ã¼ãã£ã¼ãã¤ã«, ã«ã¼ã¤ã³ã©ã¤ã¸ã³ã°, ã·ã«ãã¼ã¦ã£ã«, éªç¥JF, ã³ããã£ã¢
+  🔎 « Charles » : 1 article(s) frais, le plus récent il y a 8.7 h (Le Parisien)
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  ⏭️  « Charles » écarté : trop secondaire (4/10)
+  🕐 8h (Paris) — rythme journée (39-81 min · 0 publié(s), 16 restant(s) sur 16.0 h) : 39-81 min
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  📖 2/3 articles lus en 0.7s (69 déjà en cache)
+  📄 14/73 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Libération · CoinDesk · The Block · Ouest-France · Jeuxvideo.com · Blockworks
+  ⛔ text-embedding-004 n'existe pas sur ce compte — écarté pour la suite du run
+  ⛔ embedding-001 n'existe pas sur ce compte — écarté pour la suite du run
+  🛑 Aucun couple clé+modèle disponible pour les vecteurs (0 restant(s))
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 4 → couple suivant
+  ⚠️ gemini-3.6-flash (clé 4) : 'parts' → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 5 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 4 → couple suivant
+  🧠 Même événement (jugé) : « Miss France 2027: Miss Nord-Pas-de-Cal… »
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 5 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 5 → couple suivant
+  🧩 73 articles → 72 événement(s)
+  ⚪ Écarté (-5, pénalisé par « \b(?:téléréalité ») : Miss France 2027 : Shana Mendes élue à 19 ans, après
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : EN DIRECT, présidentielle 2027 : s’allier à Jean-Luc
+  🚨 Sujet chaud (breaking, 1 médias) : Mort à 79 ans de Jean-Christophe Mitterrand, le fi
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 89.0/100 = gravité 8/10 → 36 + frais 0.5h +13 + thème porteur +10 + primeur absolue +8 + ⚡ décès d'un chef d'État → plancher 89
+  🕒 Âge de l'article : 0.5h (frais ✅)
+  🛑 Hommage non vérifiable (Error code: 400 - {'type': 'error', 'error':) — traité en actualité normale
+  ↩️ Hommage non confirmé → actualité normale [world]
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  ❌ Breaking échoué : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChyMF47GSfQxbty8bXUJF'}
+  🕒 Sujet chaud mais article ancien (14h) → pas de breaking sur du réchauffé → suivant
+  🚨 Sujet chaud (breaking, 1 médias) : La Serbie entame un deuil national de trois jours 
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 59.0/100 = gravité 8/10 → 36 + frais 1.0h +8 + thème porteur +10 + primeur +5
+  🕒 Âge de l'article : 1.0h (frais ✅)
+  ❌ Publication sujet chaud échouée : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChyMFKKpDPciDoHm1Hrgc'}
+  🚨 Sujet chaud (breaking, 1 médias) : Gérard Filoche, ancienne figure de l'aile gauche d
+  ⚠️ second avis de catégorie indisponible : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChyMFoSVh2xDW7MQwDSKc'}
+  ⚠️ Note de gravité hors bornes (77) → ramenée dans 0-10
+  🧮 Score 58.0/100 = gravité 10/10 → 45 + frais 1.3h +8 + primeur +5
+  🕒 Âge de l'article : 1.3h (frais ✅)
+  🛑 Hommage non vérifiable (Error code: 400 - {'type': 'error', 'error':) — traité en actualité normale
+  ↩️ Hommage non confirmé → actualité normale [world]
+  ❌ Breaking échoué : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChyMGJaShELvAysDL69Dj'}
+  ⚽ API football-data : 29 match(s) sur 48h, dont France : 0
+  → 73 articles à analyser...
+  ♻️ 8/10 [world] (déjà analysé, cache) : La Serbie entame un deuil national de trois jours 
+  ♻️ 8/10 [world] (déjà analysé, cache) : Mort à 79 ans de Jean-Christophe Mitterrand, le fi
+  ♻️ 7/10 [tech] (déjà analysé, cache) : Des cyberattaquants visent la direction générale d
+  ♻️ 7/10 [business] (déjà analysé, cache) : Pourquoi finalement il n’y aura pas de grève des p
+  ♻️ 6/10 [space] (déjà analysé, cache) : Ouf ! Voyager 1 redonne de ses nouvelles à la NASA
+  ♻️ 6/10 [gaming] (déjà analysé, cache) : La PS1 en LEGO va pouvoir lire de vrais jeux PlayS
+  ♻️ 9/10 [world] (déjà analysé, cache) : Serbia explosion survivors describe waking to scre
+  ♻️ 7/10 [world] (déjà analysé, cache) : Trump expected to sign Vietnam trade deal and meet
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Bitcoin staking pioneer Babylon sees deposits plun
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : A bitcoin miner scoops up $1.1 million in misplace
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : DeFi protocol collected $2.68 million in fees as a
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Bitcoin cryptographer says moving to new signature
+  ♻️ 8/10 [crypto] (déjà analysé, cache) : Bitcoin ETFs snap six-week outflow streak with $57
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : ‘gg no re’: Hacker nets $5.2 million from Solana p
+  ♻️ 8/10 [crypto] (déjà analysé, cache) : Bitcoin Slides Under $46K as Dollar Strength and F
+  ♻️ 8/10 [tech] (déjà analysé, cache) : 'I Don't Think He Should Be CEO': Lawmakers Rebuke
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Venezuela’s sanctions are stablecoins’ proof of co
+  🎯 Pré-classement : 36 articles écartés, les 20 plus prometteurs partent en analyse
+  🧠 Batch analyse de 20 articles...
+  ❌ Batch analyse: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChyMGbMW4Zcje2DsbiJFZ'}
+  🏁 Classement final (score · médias · âge) :
+     10/10 · 2 média(s) · 1.0h — La Serbie entame un deuil national de trois 
+     9/10 · 1 média(s) · 0.5h — Mort à 79 ans de Jean-Christophe Mitterrand,
+     10/10 · 1 média(s) · 12.1h — Serbia explosion survivors describe waking t
+     10/10 · 2 média(s) · 12.7h — Bitcoin ETFs snap six-week outflow streak wi
+     10/10 · 3 média(s) · 15.5h — ‘gg no re’: Hacker nets $5.2 million from So
+  ⚠️ Histoire échouée : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChyMH7WU6ezhWtTaLaNnW'}
+  → 1 sélectionné(s) [world]
+  ❌ Envoi 'La Serbie entame un deuil national de tr': Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChyMHMrRa8gXBLU1DkpMg'}
+
+  ── Bilan du cycle (151 s) ──
+     écartés : 2 sujet banal · 2 hommage refusé
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         3. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         4. clé 1 × gemini-3.6-flash             🚫 quota
+         5. clé 1 × gemini-3-flash               ⛔ inexistant
+         6. clé 2 × gemini-3.5-flash-lite        ✅
+         7. clé 1 × gemini-embedding-001         🚫 quota
+         8. clé 1 × text-embedding-004           ⛔ inexistant
+         9. clé 1 × embedding-001                ⛔ inexistant
+        10. clé 2 × gemini-embedding-001         🚫 quota
+        11. clé 2 × text-embedding-004           ⛔ inexistant
+        12. clé 2 × embedding-001                ⛔ inexistant
+        13. clé 3 × gemini-embedding-001         🚫 quota
+        14. clé 3 × text-embedding-004           ⛔ inexistant
+        15. clé 3 × embedding-001                ⛔ inexistant
+        16. clé 4 × gemini-embedding-001         🚫 quota
+        17. clé 4 × text-embedding-004           ⛔ inexistant
+        18. clé 4 × embedding-001                ⛔ inexistant
+        19. clé 5 × gemini-embedding-001         🚫 quota
+        20. clé 5 × text-embedding-004           ⛔ inexistant
+        21. clé 5 × embedding-001                ⛔ inexistant
+        22. clé 2 × gemini-3.5-flash-lite        🚫 quota
+        23. clé 2 × gemini-3.1-flash-lite        🚫 quota
+        24. clé 2 × gemini-3.6-flash             🚫 quota
+        25. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        26. clé 3 × gemini-3.1-flash-lite        🚫 quota
+        27. clé 3 × gemini-3.6-flash             🚫 quota
+        28. clé 4 × gemini-3.5-flash-lite        ✅
+        29. clé 4 × gemini-3.5-flash-lite        🚫 quota
+        30. clé 4 × gemini-3.1-flash-lite        🚫 quota
+        31. clé 4 × gemini-3.6-flash             ⚠️ 'parts'
+        32. clé 5 × gemini-3.5-flash-lite        🚫 quota
+        33. clé 5 × gemini-3.1-flash-lite        ✅
+        34. clé 4 × gemini-3.6-flash             🚫 quota
+        35. clé 5 × gemini-3.1-flash-lite        ✅
+        36. clé 5 × gemini-3.1-flash-lite        🚫 quota
+        37. clé 5 × gemini-3.6-flash             🚫 quota
+     jamais essayé ce cycle : clé 2 × gemini-2.5-flash-lite · clé 2 × gemini-3-flash · clé 3 × gemini-2.5-flash-lite · clé 3 × gemini-3-flash · clé 4 × gemini-2.5-flash-lite · clé 4 × gemini-3-flash · clé 5 × gemini-2.5-flash-lite · clé 5 × gemini-3-flash
+     clés Gemini : 5/5 disponible(s)
+     texte : 0/15 couple(s) clé+modèle disponible(s)
+     vecteurs : 0/5 couple(s) clé+modèle disponible(s)
+     vecteurs restants : gemini 001 785
+     modèles écartés (inexistants) : embedding-001, gemini-2.5-flash-lite, gemini-3-flash, text-embedding-004
+     jetons Gemini : 1,266 entrée · 43 sortie
+     ⚠️ 16 appel(s) payés chez Claude (le gratuit n'a pas suffi)
