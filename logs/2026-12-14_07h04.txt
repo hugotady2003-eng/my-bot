@@ -1,0 +1,183 @@
+
+[07:01] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : WhatsApp, Chivas, Packers, Josh Allen, #ä»å¹´ã®æ¼¢å­
+  🔎 « Chivas » : 1 article(s) frais, le plus récent il y a 11.5 h (Paris Sportifs LeFigaro)
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 4 → couple suivant
+  ⏭️  « Chivas » écarté : Match de football étranger sans enjeu national.
+  🔎 « Packers » : 1 article(s) frais, le plus récent il y a 0.8 h (KarloBag.eu)
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 4 → couple suivant
+  ⚠️ gemini-3.6-flash (clé 4) : Expecting value: line 1 column 1 (char 0) → couple suivant
+  ⏭️  « Packers » écarté : trop secondaire (3/10)
+  🔎 « Josh Allen » : 1 article(s) frais, le plus récent il y a 1.2 h (Touchdown Actu)
+  🚫 gemini-3.6-flash épuisé sur la clé 4 → couple suivant
+  ⏭️  « Josh Allen » écarté : trop secondaire (3/10)
+  🔎 « Bills » : 1 article(s) frais, le plus récent il y a 1.2 h (Touchdown Actu)
+  ⏭️  « Bills » écarté : trop secondaire (4/10)
+  🌍 « Matt LaFleur » : aucune reprise en français, source internationale retenue
+  🔎 « Matt LaFleur » : 1 article(s) frais, le plus récent il y a 0.7 h (NBC Sports)
+  ⏭️  « Matt LaFleur » écarté : Sport US mineur pour le public français
+  📈 1 sujet(s) en tendance trouvé(s) dans l'actualité du jour : #WhatsApp
+  🕐 7h (Paris) — rythme journée (41-86 min · 0 publié(s), 16 restant(s) sur 17.0 h) : 41-86 min
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  📖 6/9 articles lus en 1.6s (45 déjà en cache)
+  📄 12/54 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Libération · Ouest-France · The Block · CoinDesk · Blockworks
+  ⛔ text-embedding-004 n'existe pas sur ce compte — écarté pour la suite du run
+  ⛔ embedding-001 n'existe pas sur ce compte — écarté pour la suite du run
+  🛑 Aucun couple clé+modèle disponible pour les vecteurs (0 restant(s))
+  🧩 54 articles → 54 événement(s)
+  ⏱️ gemini-3.5-flash-lite : 15 requêtes/min atteintes → pause 37 s
+  🚨 Sujet chaud (breaking, 1 médias) : Guerre en Ukraine, régulation de l'IA, trêve comme
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 71.5/100 = gravité 5/10 → 22 + frais 1.0h +13 + thème porteur +10 + primeur absolue +8 + portée mondiale +18
+  🕒 Âge de l'article : 1.0h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✂️ Tweet resserré localement (178 → 150 car.)
+  📺 Bandeau d'information détecté sur l'image → écartée
+  ⚠️ Fetch image: HTTP Error 404: Not Found
+  ⚠️ Fetch image: HTTP Error 404: Not Found
+  ⚠️ Fetch image: HTTP Error 404: Not Found
+  ⚠️ Fetch image: HTTP Error 404: Not Found
+  🖼️🤝 Image récupérée chez un média jumeau (La Tribune) — même sujet
+  📺 Bandeau d'information détecté sur l'image → écartée
+  ⚠️ gemini-2.5-flash-image indisponible (quota image épuisé)
+  ⚠️ gemini-3.1-flash-image indisponible (quota image épuisé)
+  🗓️ Aucun modèle d'image disponible → génération suspendue jusqu'à demain
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : sobre:1
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : Présidentielle 2027 : à Lyon, la « vague » David Lis
+  🚨 Sujet chaud (breaking, 1 médias) : Budget 2027 : accusés de fournir une arme au RN av
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 26.5/100 = gravité 5/10 → 22 + frais 0.4h +16 + primeur absolue +8 + fait local -20 + sous la barre des faits locaux (66)
+  → Sujet chaud pas assez fort (score 26) → suivant
+  🚨 Sujet chaud (breaking, 1 médias) : Un séisme de magnitude 5,8 fait au moins 61 morts 
+  🧮 Score 89.0/100 = gravité 8/10 → 36 + frais 0.2h +16 + imprévu 8/10 +18 + primeur absolue +8 + portée internationale +10 + ⚡ catastrophe majeure → plancher 89
+  🕒 Âge de l'article : 0.2h (frais ✅)
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 5 → couple suivant
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : tension:1
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : Une panne massive touche Instagram, Facebook, WhatsA
+  ⚽ API football-data : 5 match(s) sur 48h, dont France : 0
+  → 54 articles à analyser...
+  ♻️ 8/10 [world] (déjà analysé, cache) : Budget 2027 : censure, 49.3, vote final, ce qui at
+  ♻️ 8/10 [world] (déjà analysé, cache) : Un séisme de magnitude 5,8 fait au moins 61 morts 
+  ♻️ 8/10 [world] (déjà analysé, cache) : G20 : Xi Jinping est arrivé à Miami, Vladimir Pout
+  ♻️ 9/10 [world] (déjà analysé, cache) : Guerre tarifaire avec la Chine, Nvidia, Ukraine...
+  ♻️ 7/10 [ai] (déjà analysé, cache) : ChatGPT peut suspendre votre compte (même payant) 
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Kalshi asks SCOTUS not to step in yet: State of Cr
+  ♻️ 8/10 [crypto] (déjà analysé, cache) : Saylor hints at another bitcoin buy as Strategy’s 
+  ♻️ 9/10 [crypto] (déjà analysé, cache) : Sanctioned Russian firm A7 swapped Moscow cash for
+  ♻️ 8/10 [crypto] (déjà analysé, cache) : Bitcoin Slides Under $46K as Dollar Strength and F
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Venezuela’s sanctions are stablecoins’ proof of co
+  🎯 Pré-classement : 22 articles écartés, les 20 plus prometteurs partent en analyse
+  🧠 Batch analyse de 20 articles...
+  🌍 8/10 sans portée internationale : En Serbie, après l’explosion, l’ampleur des dévast
+  ✅ 7/10 [world] mondiale: Poutine, IA, Iran… Le point sur les dossiers sen
+  ✅ 8/10 [world] mondiale: 'Finish it all up': Trump says U.S. could go on 
+  ✅ 7/10 [world] mondiale: Burnham will call out Putin if he joins G20 via 
+  📉 5/10: Succession à l’ONU : Emmanuel Macron affirme son ouvert
+  ✅ 6/10 [world] mondiale: Au G20 de Miami, les Européens spectateurs du « 
+  📉 5/10: Bitcoin OG wallet moves $186 million worth of BTC after
+  ✅ 6/10 [crypto] mondiale: Bitcoin's 'SHRINCS' quantum plan could actually 
+  📉 5/10: G20 Miami summit: Who’s attending, who’s not and what’s
+  ✅ 6/10 [crypto] large: Bitcoin holders moved $30B out of quantum-vulner
+  🌍 7/10 sans portée internationale : Budget 2027 : Sébastien Lecornu doit affronter qua
+  📉 5/10: Bitcoin snaps 9-week losing streak with nearly 3% gain
+  📉 5/10: Human rights must not be afterthought in dealings with 
+  🌍 6/10 sans portée internationale : Présidentielle 2027 : à Lyon, la « vague » David L
+  🌍 6/10 sans portée internationale : Comment l’envolée du coût de l’électricité en Ital
+  ✅ 7/10 [ai] large: Anthropic boss says 'we don't know how' AI model
+  📉 3/10: Après Venba, Visai Games revient avec Veera, un jeu d’a
+  📉 4/10: Anorexie, boulimie… Les troubles du comportement alimen
+  📉 2/10: Pourquoi les rouge-gorges raffolent-ils de cet arbuste 
+  ✅ 8/10 [tech] large: Une panne massive touche Instagram, Facebook, Wh
+  🏁 Classement final (score · médias · âge) :
+     9/10 · 1 média(s) · 0.2h — Un séisme de magnitude 5,8 fait au moins 61 
+     9/10 · 1 média(s) · 0.1h — Une panne massive touche Instagram, Facebook
+     10/10 · 2 média(s) · 1.7h — 'Finish it all up': Trump says U.S. could go
+     9/10 · 4 média(s) · 0.8h — Bitcoin's 'SHRINCS' quantum plan could actua
+     10/10 · 4 média(s) · 10.7h — Budget 2027 : censure, 49.3, vote final, ce 
+  ✂️ Éphéméride resserré (186 → 96 car.)
+  ⚠️ Histoire échouée : 'histoire'
+  → 1 sélectionné(s) [world]
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  🕒 Âge de l'article à la publication : 0.2h (frais ✅)
+  ❌ Post X échoué : 402 Payment Required
+credits depleted
+  📵 Meta ignoré (réservé aux rendez-vous : decryptage, recap, saviez)
+  📵 Meta ignoré (réservé aux rendez-vous : decryptage, recap, saviez)
+  ⚠️ Aucune plateforme n'a publié — sujet NON consommé, réessai au prochain run : Un séisme de magnitude 5,8 fait au moins 61 morts en Ch
+
+  ── Bilan du cycle (201 s) ──
+     écartés : 4 sans portée internationale · 2 sujet banal
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         3. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         4. clé 1 × gemini-3.6-flash             🚫 quota
+         5. clé 1 × gemini-3-flash               ⛔ inexistant
+         6. clé 2 × gemini-3.5-flash-lite        🚫 quota
+         7. clé 2 × gemini-3.1-flash-lite        🚫 quota
+         8. clé 2 × gemini-2.5-flash-lite        ⛔ inexistant
+         9. clé 2 × gemini-3.6-flash             🚫 quota
+        10. clé 2 × gemini-3-flash               ⛔ inexistant
+        11. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        12. clé 3 × gemini-3.1-flash-lite        🚫 quota
+        13. clé 3 × gemini-2.5-flash-lite        ⛔ inexistant
+        14. clé 3 × gemini-3.6-flash             🚫 quota
+        15. clé 3 × gemini-3-flash               ⛔ inexistant
+        16. clé 4 × gemini-3.5-flash-lite        🚫 quota
+        17. clé 4 × gemini-3.1-flash-lite        ✅
+        18. clé 4 × gemini-3.1-flash-lite        🚫 quota
+        19. clé 4 × gemini-3.6-flash             ⚠️ Expecting value: line 
+        20. clé 5 × gemini-3.5-flash-lite        ✅
+        21. clé 4 × gemini-3.6-flash             🚫 quota
+        22. clé 5 × gemini-3.5-flash-lite        ✅
+        23. clé 5 × gemini-3.5-flash-lite        ✅
+        24. clé 5 × gemini-3.5-flash-lite        ✅
+        25. clé 1 × gemini-embedding-001         🚫 quota
+        26. clé 1 × text-embedding-004           ⛔ inexistant
+        27. clé 1 × embedding-001                ⛔ inexistant
+        28. clé 2 × gemini-embedding-001         🚫 quota
+        29. clé 2 × text-embedding-004           ⛔ inexistant
+        30. clé 2 × embedding-001                ⛔ inexistant
+        31. clé 3 × gemini-embedding-001         🚫 quota
+        32. clé 3 × text-embedding-004           ⛔ inexistant
+        33. clé 3 × embedding-001                ⛔ inexistant
+        34. clé 4 × gemini-embedding-001         🚫 quota
+        35. clé 4 × text-embedding-004           ⛔ inexistant
+        36. clé 4 × embedding-001                ⛔ inexistant
+        37. clé 5 × gemini-embedding-001         🚫 quota
+        38. clé 5 × text-embedding-004           ⛔ inexistant
+        39. clé 5 × embedding-001                ⛔ inexistant
+        40. clé 5 × gemini-3.5-flash-lite        ✅
+        … et 16 autres
+     jamais essayé ce cycle : clé 4 × gemini-2.5-flash-lite · clé 4 × gemini-3-flash · clé 5 × gemini-3.6-flash · clé 5 × gemini-2.5-flash-lite · clé 5 × gemini-3-flash
+     clés Gemini : 5/5 disponible(s)
+     texte : 2/15 couple(s) clé+modèle disponible(s)
+        prochain : clé 5 × gemini-3.1-flash-lite
+     vecteurs : 0/5 couple(s) clé+modèle disponible(s)
+     vecteurs restants : gemini 001 793
+     modèles écartés (inexistants) : embedding-001, gemini-2.5-flash-lite, gemini-3-flash, text-embedding-004
+     jetons Gemini : 39,332 entrée · 1,830 sortie
+     ✅ aucun appel payant
