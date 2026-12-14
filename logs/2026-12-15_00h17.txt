@@ -1,0 +1,138 @@
+
+[00:15] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : #IRIAMã¡ã³ãä¸­ã®ãã©ã­ã¼ç¥­ã, #ã­ã¼ã½ã³_MGA, Hull, Skydive, Solanke
+  📈 3 sujet(s) en tendance trouvé(s) dans l'actualité du jour : #Raoni, #Miami, #Trump
+  ⚠️ fetch_article_text: HTTP Error 429: Too Many Requests
+  📖 2/3 articles lus en 0.5s (33 déjà en cache)
+  📄 9/36 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Libération · CoinDesk · The Block · Sciences et Avenir · Blockworks
+  ⛔ text-embedding-004 n'existe pas sur ce compte — écarté pour la suite du run
+  ⛔ embedding-001 n'existe pas sur ce compte — écarté pour la suite du run
+  🛑 Aucun couple clé+modèle disponible pour les vecteurs (0 restant(s))
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 3 → couple suivant
+  🧠 Même événement (jugé) : « Après la mort de Raoni, Lula et Macron… »
+  🧠 Même événement (jugé) : « Au G20, l’Europe fait front contre Pou… »
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 4 → couple suivant
+  🧩 36 articles → 34 événement(s)
+  🚨 Sujet chaud (breaking, 2 médias) : Raoni, figure de proue de la lutte pour la préserv
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 66.5/100 = gravité 9/10 → 40 + 2 médias +4 + frais 3.4h +4 + portée mondiale +18
+  🧩 4 affirmation(s) : 0 partagée(s) · 0 divergente(s) · 4 exclusive(s)
+      [1m] ⚡exclusif Raoni, chef du peuple Kaiapo et protecteur de l'Amazonie, est mort ce lundi 14
+      [1m] ⚡exclusif Luiz Inacio Lula da Silva s'est rendu sur la terre autochtone de Raoni en avri
+      [1m] ⚡exclusif Raoni est monté aux côtés de Luiz Inacio Lula da Silva la rampe du palais prés
+      [1m] ⚡exclusif Plusieurs personnalités du Brésil et d'ailleurs ont réagi à la mort du chef Ra
+  🕒 Âge de l'article : 4.7h (frais ✅)
+  🕊️ Hommage validé par le modèle — Décès naturel confirmé d'une grande personnalité publique. · décès : lundi 14 décembre
+  ⏱️ gemini-3.5-flash-lite : 15 requêtes/min atteintes → pause 42 s
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  🖼️ Portrait Wikipédia récupéré pour Raoni Metuktire (761 ko)
+  ⚠️ Repérage du visage indisponible (quota vision épuisé) → détection classique
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  ⚪ Écarté (-3, pénalisé par « pourrait ») : La famille de Ginette Kolinka envisage de ne pas se 
+  🚨 Sujet chaud (breaking, 2 médias) : EN DIRECT, G20 de Miami : Vladimir Poutine et les 
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 72.0/100 = gravité 8/10 → 36 + 2 médias +4 + frais 2.8h +4 + thème porteur +10 + portée mondiale +18
+  ⚠️ Affirmations non analysables ('list' object has no attribute 'get')
+  🌙 Sujet fort (score 72) mais nuit → il attendra le matin
+  🚨 Sujet chaud (breaking, 1 médias) : Guerre en Ukraine : la Russie confirme le cessez-l
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 58.0/100 = gravité 8/10 → 36 + frais 2.4h +4 + portée mondiale +18
+  🌙 Sujet fort (score 58) mais nuit → il attendra le matin
+  🚨 Sujet chaud (breaking, 1 médias) : OpenAI Launches Skydive, Letting ChatGPT Control Y
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 63.5/100 = gravité 7/10 → 32 + frais 2.7h +4 + thème porteur +10 + portée mondiale +18
+  🌙 Sujet fort (score 64) mais nuit → il attendra le matin
+  🚨 Sujet chaud (breaking, 1 médias) : Réseaux sociaux interdits aux moins de 15 ans : Br
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 68.0/100 = gravité 8/10 → 36 + frais 2.1h +4 + thème porteur +10 + portée mondiale +18
+  🌙 Sujet fort (score 68) mais nuit → il attendra le matin
+  🚨 Sujet chaud (breaking, 1 médias) : Paris : Un policier blessé dans une fusillade en p
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 45/100 = gravité 8/10 → 36 + frais 0.3h +16 + thème porteur +10 + primeur absolue +8 + fait local -20 + sous la barre des faits locaux (66)
+  → Sujet chaud pas assez fort (score 45) → suivant
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : Martin-pêcheur, cigogne blanche… Découvrez les oisea
+  🚨 Sujet chaud (breaking, 1 médias) : U.S. application window opens for stablecoin issue
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 43.5/100 = gravité 7/10 → 32 + frais 5.3h +2 + portée internationale +10
+  → Sujet chaud pas assez fort (score 44) → suivant
+  🚨 Sujet chaud (breaking, 2 médias) : Au G20, l’Europe fait front contre Poutine après s
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 67.5/100 = gravité 7/10 → 32 + 2 médias +4 + frais 2.8h +4 + thème porteur +10 + portée mondiale +18
+  🧩 2 affirmation(s) : 0 partagée(s) · 0 divergente(s) · 2 exclusive(s)
+      [1m] ⚡exclusif Les pays européens ont prononcé un réquisitoire contre le président russe lors
+      [1m] ⚡exclusif Le président russe a justifié l'agression de l'Ukraine en reprenant ses argume
+  🌙 Sujet fort (score 68) mais nuit → il attendra le matin
+  ⚽ API football-data : 5 match(s) sur 48h, dont France : 0
+  🌙 Nuit : actualités normales suspendues (seules les alertes vitales passent)
+  → 36 articles à analyser...
+  → Rien à publier.
+
+  ── Bilan du cycle (107 s) ──
+     écartés : 2 sujet banal
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-embedding-001         🚫 quota
+         2. clé 1 × text-embedding-004           ⛔ inexistant
+         3. clé 1 × embedding-001                ⛔ inexistant
+         4. clé 2 × gemini-embedding-001         🚫 quota
+         5. clé 2 × text-embedding-004           ⛔ inexistant
+         6. clé 2 × embedding-001                ⛔ inexistant
+         7. clé 3 × gemini-embedding-001         🚫 quota
+         8. clé 3 × text-embedding-004           ⛔ inexistant
+         9. clé 3 × embedding-001                ⛔ inexistant
+        10. clé 4 × gemini-embedding-001         🚫 quota
+        11. clé 4 × text-embedding-004           ⛔ inexistant
+        12. clé 4 × embedding-001                ⛔ inexistant
+        13. clé 5 × gemini-embedding-001         🚫 quota
+        14. clé 5 × text-embedding-004           ⛔ inexistant
+        15. clé 5 × embedding-001                ⛔ inexistant
+        16. clé 1 × gemini-3.5-flash-lite        🚫 quota
+        17. clé 1 × gemini-3.1-flash-lite        🚫 quota
+        18. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+        19. clé 1 × gemini-3.6-flash             🚫 quota
+        20. clé 1 × gemini-3-flash               ⛔ inexistant
+        21. clé 2 × gemini-3.5-flash-lite        🚫 quota
+        22. clé 2 × gemini-3.1-flash-lite        🚫 quota
+        23. clé 2 × gemini-2.5-flash-lite        ⛔ inexistant
+        24. clé 2 × gemini-3.6-flash             🚫 quota
+        25. clé 2 × gemini-3-flash               ⛔ inexistant
+        26. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        27. clé 3 × gemini-3.1-flash-lite        🚫 quota
+        28. clé 3 × gemini-2.5-flash-lite        ⛔ inexistant
+        29. clé 3 × gemini-3.6-flash             🚫 quota
+        30. clé 3 × gemini-3-flash               ⛔ inexistant
+        31. clé 4 × gemini-3.5-flash-lite        ✅
+        32. clé 4 × gemini-3.5-flash-lite        ✅
+        33. clé 4 × gemini-3.5-flash-lite        ✅
+        34. clé 4 × gemini-3.5-flash-lite        🚫 quota
+        35. clé 4 × gemini-3.1-flash-lite        🚫 quota
+        36. clé 4 × gemini-3.6-flash             🚫 quota
+        37. clé 5 × gemini-3.5-flash-lite        ✅
+        38. clé 5 × gemini-3.5-flash-lite        ✅
+        39. clé 5 × gemini-3.5-flash-lite        ✅
+        40. clé 5 × gemini-3.5-flash-lite        ✅
+        … et 10 autres
+     jamais essayé ce cycle : clé 4 × gemini-3-flash · clé 4 × gemini-2.5-flash-lite · clé 5 × gemini-3.6-flash · clé 5 × gemini-3-flash · clé 5 × gemini-2.5-flash-lite · clé 5 × gemini-3.1-flash-lite
+     clés Gemini : 5/5 disponible(s)
+     texte : 3/15 couple(s) clé+modèle disponible(s)
+        prochain : clé 5 × gemini-3.5-flash-lite
+     vecteurs : 0/5 couple(s) clé+modèle disponible(s)
+     vecteurs restants : gemini 001 0
+     modèles écartés (inexistants) : embedding-001, gemini-2.5-flash-lite, gemini-3-flash, text-embedding-004
+     jetons Gemini : 16,005 entrée · 1,371 sortie
+     ✅ aucun appel payant
