@@ -1,0 +1,217 @@
+
+[15:38] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  💾 Décryptage réutilisé (déjà généré aujourd'hui, 0 coût)
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ pas de miniature RSS fournie par le flux
+  🖼️ Aucune vraie photo exploitable pour cet article
+  ⚠️ Décryptage reporté (aucune image) — le run continue.
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  ⚠️ gemini-2.5-flash-image indisponible (quota image épuisé)
+  ⚠️ gemini-3.1-flash-image indisponible (quota image épuisé)
+  🗓️ Aucun modèle d'image disponible → génération suspendue jusqu'à demain
+  🖼️ Image libre trouvée sur Commons « USB Type C port »
+  ❌ Post X échoué : 402 Payment Required
+credits depleted
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  ❌ Sondage X échoué : 402 Payment Required
+credits depleted
+  ❌ Post Facebook échoué : HTTP Error 400: Bad Request | détail : {"error":{"message":"Error validating access token: Session has expired on Tuesday, 21-Jul-26 10:00:00 PDT. The current time is Monday, 14-Dec-26 06:38:43 PST.","type":"OAuthException","code":190,"error_subcode":463,"fbtrace_id":"AdpMY4qs4TA8KxA5x2ULbyd"}}
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : #ãããã¼ã¹ãã¿ã¤ã, #ããã¹ãã007, #ãã¬ããã»ã¹, #CDTVã©ã¤ãã©ã¤ã, #HappyMUSICã¢ã¯ã¼
+  ⛔ text-embedding-004 n'existe pas sur ce compte — écarté pour la suite du run
+  ⚠️ Embedding indisponible (modèle introuvable (models/text-embedding-004 is not found for API ver) → comparaison par mots-clés
+  🕐 15h (Paris) — rythme journée (25-45 min · 0 publié(s), 16 restant(s) sur 9.0 h) : 25-45 min
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  📖 8/9 articles lus en 0.9s (34 déjà en cache)
+  📄 8/43 article(s) sans corps lisible → recoupement sur titre et résumé seuls : The Block · Sciences et Avenir · Libération · Ouest-France · Blockworks
+  ⛔ embedding-001 n'existe pas sur ce compte — écarté pour la suite du run
+  🧠 43 vecteurs calculés en 1 appel(s)
+  🧠 Même événement (jugé) : « Présidentielle: Marine Tondelier fera … »
+  🧩 43 articles → 13 événement(s), dont 3 suivi(s) par 3 médias ou plus
+  🚨 Sujet chaud (breaking, 5 médias) : Omar Sy condamné à 1 000 euros d’amende pour outra
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧠 2 article(s) sur un autre sujet, écartés du dossier : 20 Minutes, Sud Ouest
+  🧮 Score 45/100 = gravité 7/10 → 32 + 5 médias +11 + frais 0.7h +13 + thème porteur +10 + fait local -20 + sous la barre des faits locaux (66)
+  🔍 5 chiffre(s) confirmé(s) par plusieurs médias
+  🧩 8 affirmation(s) : 7 partagée(s) · 0 divergente(s) · 1 exclusive(s)
+      [3m] Omar Sy est condamné à une amende de 1 000 euros pour outrage envers un agent 
+      [2m] Omar Sy est relaxé des chefs d'accusation de menaces et de violences.
+      [3m] L'altercation a pour origine un reproche fait par un agent SNCF concernant l'a
+      [2m] Le parquet avait requis trois mois de prison avec sursis et 2 000 euros d'amen
+      [1m] ⚡exclusif Omar Sy est condamné à verser un euro symbolique à la SNCF.
+      [2m] L'incident a eu lieu le 22 mai 2025, en gare de Lyon puis à bord d'un TGV vers
+      [2m] Omar Sy a justifié son agacement en comparant sa situation à celle de François
+      [2m] Le tribunal a estimé que les faits de menaces et violences n'étaient pas suffi
+  → Sujet chaud pas assez fort (score 45) → suivant
+  🚨 Sujet chaud (breaking, 1 médias) : Budget 2027: deux nouvelles motions de censure rej
+  🧮 Score 89.0/100 = gravité 8/10 → 36 + frais 0.2h +16 + imprévu 6/10 +4 + thème porteur +10 + primeur absolue +8 + ⚡ démission politique → plancher 89
+  🕒 Âge de l'article : 0.2h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  🕒 Sujet chaud mais article ancien (10h) → pas de breaking sur du réchauffé → suivant
+  🚨 Sujet chaud (breaking, 5 médias) : Mort de Valentin à Nîmes : la procureure en charge
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 45/100 = gravité 7/10 → 32 + 5 médias +11 + frais 0.7h +13 + thème porteur +10 + fait local -20 + sous la barre des faits locaux (66)
+  🔍 5 chiffre(s) confirmé(s) par plusieurs médias
+  🧩 6 affirmation(s) : 5 partagée(s) · 0 divergente(s) · 1 exclusive(s)
+      [2m] Omar Sy a été condamné par le tribunal correctionnel de Paris à une amende de 
+      [2m] L'acteur a été relaxé des faits de menaces et de violences, le tribunal estima
+      [3m] L'altercation a eu lieu le 22 mai 2025 à la gare de Lyon et à bord d'un TGV, s
+      [2m] Omar Sy a comparé sa situation à celle de François Hollande, présent sur le qu
+      [2m] Le parquet avait requis trois mois de prison avec sursis et 2 000 euros d'amen
+      [1m] ⚡exclusif Omar Sy a été condamné à verser un euro symbolique à la SNCF.
+  → Sujet chaud pas assez fort (score 45) → suivant
+  🚨 Sujet chaud (breaking, 5 médias) : Kevin Escoffier condamné à deux ans de prison avec
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 45/100 = gravité 7/10 → 32 + 5 médias +11 + frais 0.7h +13 + thème porteur +10 + fait local -20 + sous la barre des faits locaux (66)
+  🔍 5 chiffre(s) confirmé(s) par plusieurs médias
+  🧩 7 affirmation(s) : 5 partagée(s) · 0 divergente(s) · 2 exclusive(s)
+      [2m] Omar Sy a été condamné à une amende de 1000 euros pour outrage envers un agent
+      [2m] Omar Sy a été relaxé des faits de menaces et de violences au bénéfice du doute
+      [3m] L'altercation a eu lieu le 22 mai 2025 suite à un reproche concernant l'absenc
+      [2m] Le parquet avait requis trois mois de prison avec sursis et 2000 euros d'amend
+      [1m] ⚡exclusif Omar Sy est condamné à verser un euro symbolique à la SNCF.
+      [1m] ⚡exclusif L'acteur a comparu en son absence lors du jugement fin novembre.
+      [2m] L'acteur a justifié son agacement en comparant sa situation à celle de Françoi
+  → Sujet chaud pas assez fort (score 45) → suivant
+  🚨 Sujet chaud (breaking, 21 médias) : Affaire Marion Wagon : son père lance un appel à E
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧠 19 article(s) sur un autre sujet, écartés du dossier : Al Jazeera, Ars Technica, BFMTV, Blockworks, CNBC
+  🧮 Score 89.0/100 = gravité 7/10 → 32 + 21 médias +20 + frais 3.2h +4 + thème porteur +10 + portée mondiale +18 + ⚡ démission politique → plancher 89
+  🧩 7 affirmation(s) : 4 partagée(s) · 0 divergente(s) · 3 exclusive(s)
+      [4m] Le sommet du G20 se tient en Floride à partir du 14 décembre 2026, sous l'égid
+      [2m] Vladimir Poutine participe au sommet du G20 à distance, via visioconférence.
+      [2m] Le ministre russe des Affaires étrangères, Sergueï Lavrov, est physiquement pr
+      [1m] ⚡exclusif Le Premier ministre britannique Andy Burnham a déclaré qu'il ne boycotterait p
+      [2m] Donald Trump a invité Vladimir Poutine à participer physiquement au sommet.
+      [1m] ⚡exclusif Un accord de trêve et un échange de prisonniers ont été conclus entre la Russi
+      [1m] ⚡exclusif Le président ukrainien Volodymyr Zelensky n'est pas convié au sommet du G20.
+  🕒 Âge de l'article : 1.2h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  ⚽ API football-data : 5 match(s) sur 48h, dont France : 0
+  → 43 articles à analyser...
+  ♻️ 8/10 [world] (déjà analysé, cache) : EN DIRECT, présidentielle 2027 | Antisémitisme : «
+  ♻️ 6/10 [world] (déjà analysé, cache) : Au G20 de Miami, les Européens spectateurs du « sh
+  ♻️ 7/10 [world] (déjà analysé, cache) : Omar Sy condamné à 1 000 euros d’amende pour outra
+  ♻️ 7/10 [world] (déjà analysé, cache) : Supermarchés français piratés : l'Union européenne
+  ♻️ 8/10 [world] (déjà analysé, cache) : Budget 2027: deux nouvelles motions de censure rej
+  ♻️ 8/10 [world] (déjà analysé, cache) : Présidentielle: Marine Tondelier fera son premier 
+  ♻️ 7/10 [sports] (déjà analysé, cache) : Kevin Escoffier condamné à deux ans de prison avec
+  ♻️ 7/10 [world] (déjà analysé, cache) : Le navigateur Kevin Escoffier condamné à 2 ans de 
+  ♻️ 7/10 [world] (déjà analysé, cache) : Mort de Valentin à Nîmes : la procureure en charge
+  ♻️ 7/10 [world] (déjà analysé, cache) : Omar Sy : jugé pour avoir outragé un contrôleur de
+  ♻️ 7/10 [world] (déjà analysé, cache) : Omar Sy Jugé pour s’en être pris à des agents SNCF
+  ♻️ 9/10 [world] (déjà analysé, cache) : Guerre tarifaire avec la Chine, Nvidia, Ukraine...
+  ♻️ 8/10 [world] (déjà analysé, cache) : « Si l’Ukraine tient jusqu’au printemps, Poutine d
+  ♻️ 7/10 [tech] (déjà analysé, cache) : Microsoft publie un correctif de sécurité d'urgenc
+  ♻️ 6/10 [ai] (déjà analysé, cache) : "Nous ne savons pas ce qu'il se passe à l'intérieu
+  ♻️ 7/10 [world] (déjà analysé, cache) : L'affaire Luigi Mangione, révélateur de la colère 
+  ♻️ 7/10 [world] (déjà analysé, cache) : Affaire Marion Wagon : son père lance un appel à E
+  ♻️ 6/10 [gaming] (déjà analysé, cache) : Game and watch / game awards 2026 - Fallout saison
+  ♻️ 9/10 [breaking] (déjà analysé, cache) : China earthquake kills 61 as rescuers search for s
+  ♻️ 7/10 [world] (déjà analysé, cache) : Burnham says he will call out Putin if he joins G2
+  ♻️ 7/10 [tech] (déjà analysé, cache) : Meta resolves outage after Instagram, Facebook and
+  ♻️ 8/10 [world] (déjà analysé, cache) : 'Finish it all up': Trump says U.S. could go on th
+  ♻️ 8/10 [tech] (déjà analysé, cache) : Meta outage disrupts Instagram, Facebook and Whats
+  ♻️ 9/10 [crypto] (déjà analysé, cache) : Strategy buys 500 Bitcoin, raises preferred stock 
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Vitalik Buterin floats 2-day window to cancel cryp
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : ‘Dots don’t panic’: Michael Saylor’s Strategy acqu
+  ♻️ 8/10 [crypto] (déjà analysé, cache) : Etherscan says attackers exploited two Microsoft f
+  ♻️ 8/10 [crypto] (déjà analysé, cache) : Crypto app Bamboo halts withdrawals after voluntar
+  ♻️ 8/10 [crypto] (déjà analysé, cache) : Strategy Buys $23.8M in Bitcoin, Adds Another 500 
+  ♻️ 7/10 [gaming] (déjà analysé, cache) : Fake GTA 6 PC Ports Are Spreading Crypto-Stealing 
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Venezuela’s sanctions are stablecoins’ proof of co
+  ♻️ 7/10 [gaming] (déjà analysé, cache) : Xbox lifts bans triggered by profane GTA VI achiev
+  ♻️ 6/10 [ai] (déjà analysé, cache) : AI vultures devour remains of bankrupt companies a
+  ♻️ 6/10 [ai] (déjà analysé, cache) : That Viral Anti-Trump AI Slop Account Is Run by an
+  ♻️ 7/10 [tech] (déjà analysé, cache) : The Jensen Huang Scandal Was Years in the Making—a
+  🧠 Batch analyse de 8 articles...
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  ✅ 7/10 [world] mondiale: G20 à Miami : Vladimir Poutine à distance, Volod
+  📉 3/10: Meilleur casque à réduction de bruit : lequel choisir e
+  📉 3/10: Bien moins chère que sa successeure, la Xiaomi Electric
+  📉 3/10: apksim, l’outil caché de Google qui ouvre les applicati
+  🌍 7/10 sans portée internationale : GTA 6 n’est plus le jeu le mieux noté de l’histoir
+  📉 5/10: After Milwaukee: Why censoring violent manifestos can s
+  🌍 7/10 sans portée internationale : Serbia blast is latest at a European arms factory:
+  📉 3/10: Holiday Beats sale: Up to 50% off Studio Pro, Beats 360
+  🏁 Classement final (score · médias · âge) :
+     10/10 · 3 média(s) · 0.3h — Omar Sy condamné à 1 000 euros d’amende pour
+     10/10 · 3 média(s) · 0.4h — Omar Sy : jugé pour avoir outragé un contrôl
+     10/10 · 3 média(s) · 0.1h — G20 à Miami : Vladimir Poutine à distance, V
+     10/10 · 3 média(s) · 0.9h — Omar Sy Jugé pour s’en être pris à des agent
+     9/10 · 1 média(s) · 0.2h — Budget 2027: deux nouvelles motions de censu
+  📜 Aucun événement assez connu — skip.
+  → 1 sélectionné(s) [world]
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✂️ Tweet resserré localement (196 → 160 car.)
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ pas de miniature RSS fournie par le flux
+  👤 Photo de Omar Sy (Wikipedia)
+  🕒 Âge de l'article à la publication : 0.3h (frais ✅)
+  ❌ Post X échoué : 402 Payment Required
+credits depleted
+  ❌ Post Facebook échoué : HTTP Error 400: Bad Request | détail : {"error":{"message":"Error validating access token: Session has expired on Tuesday, 21-Jul-26 10:00:00 PDT. The current time is Monday, 14-Dec-26 06:41:01 PST.","type":"OAuthException","code":190,"error_subcode":463,"fbtrace_id":"AWidCxCR6zKK5-riGDqOEIN"}}
+  ⏸️ Instagram en pause (anti-blocage : min 90 min entre posts)
+  ⚠️ Aucune plateforme n'a publié — sujet NON consommé, réessai au prochain run : Omar Sy condamné à 1 000 euros d’amende pour outrage co
+
+  ── Bilan du cycle (182 s) ──
+     écartés : 2 sans portée internationale
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         3. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         4. clé 1 × gemini-3.6-flash             🚫 quota
+         5. clé 1 × gemini-3-flash               ⛔ inexistant
+         6. clé 2 × gemini-3.5-flash-lite        ✅
+         7. clé 2 × gemini-3.5-flash-lite        🚫 quota
+         8. clé 2 × gemini-3.1-flash-lite        ✅
+         9. clé 1 × gemini-embedding-001         🚫 quota
+        10. clé 1 × embedding-001                ⛔ inexistant
+        11. clé 2 × gemini-embedding-001         🚫 quota
+        12. clé 2 × embedding-001                ⛔ inexistant
+        13. clé 3 × gemini-embedding-001         ✅
+        14. clé 2 × gemini-3.1-flash-lite        ✅
+        15. clé 2 × gemini-3.1-flash-lite        ✅
+        16. clé 2 × gemini-3.1-flash-lite        ✅
+        17. clé 2 × gemini-3.1-flash-lite        ✅
+        18. clé 2 × gemini-3.1-flash-lite        ✅
+        19. clé 2 × gemini-3.1-flash-lite        ✅
+        20. clé 2 × gemini-3.1-flash-lite        ✅
+        21. clé 2 × gemini-3.1-flash-lite        ✅
+        22. clé 2 × gemini-3.1-flash-lite        ✅
+        23. clé 2 × gemini-3.1-flash-lite        ✅
+        24. clé 2 × gemini-3.1-flash-lite        ✅
+        25. clé 2 × gemini-3.1-flash-lite        ✅
+        26. clé 2 × gemini-3.1-flash-lite        ✅
+        27. clé 2 × gemini-3.1-flash-lite        🚫 quota
+        28. clé 2 × gemini-3.6-flash             🚫 quota
+        29. clé 3 × gemini-3.5-flash-lite        ✅
+        30. clé 3 × gemini-3.5-flash-lite        ✅
+        31. clé 3 × gemini-3.5-flash-lite        ✅
+        32. clé 3 × gemini-3.5-flash-lite        ✅
+     jamais essayé ce cycle : clé 2 × gemini-2.5-flash-lite · clé 2 × gemini-3-flash · clé 3 × gemini-2.5-flash-lite · clé 3 × gemini-3-flash · clé 3 × gemini-3.6-flash · clé 3 × gemini-3.1-flash-lite · clé 4 × gemini-2.5-flash-lite · clé 4 × gemini-3-flash (+10)
+     clés Gemini : 5/5 disponible(s)
+     texte : 9/15 couple(s) clé+modèle disponible(s)
+        prochain : clé 3 × gemini-3.5-flash-lite
+     vecteurs : 3/5 couple(s) clé+modèle disponible(s)
+        prochain : clé 3 × gemini-embedding-001
+     vecteurs restants : gemini 001 0
+     modèles écartés (inexistants) : embedding-001, gemini-2.5-flash-lite, gemini-3-flash, text-embedding-004
+     jetons Gemini : 57,872 entrée · 3,898 sortie
+     ✅ aucun appel payant
