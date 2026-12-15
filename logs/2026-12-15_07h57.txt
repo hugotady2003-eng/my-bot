@@ -1,0 +1,139 @@
+
+[07:55] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : #IndiaUSTradeDeal, #ãããããããå ´æ, #ãããã®ãã¡ããå¤§è³2026, #ãã¯ããã«ãã§æ°è»½ã«ãã¼ãã£ã¼ã»ãã, #JohnCenaClassic
+  🌍 « IndiaUSTradeDeal » : aucune reprise en français, source internationale retenue
+  🔎 « Steelers » : 1 article(s) frais, le plus récent il y a 2.3 h (La Presse)
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 3 → couple suivant
+  ⏭️  « Steelers » écarté : trop secondaire (2/10)
+  📈 2 sujet(s) en tendance trouvé(s) dans l'actualité du jour : #MarALago, #Skydive
+  🕐 7h (Paris) — rythme journée (41-86 min · 0 publié(s), 16 restant(s) sur 17.0 h) : 41-86 min
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  📖 5/7 articles lus en 1.5s (57 déjà en cache)
+  📄 11/64 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Ouest-France · Libération · CoinDesk · The Block · Sciences et Avenir · Blockworks
+  ⛔ text-embedding-004 n'existe pas sur ce compte — écarté pour la suite du run
+  ⛔ embedding-001 n'existe pas sur ce compte — écarté pour la suite du run
+  🛑 Aucun couple clé+modèle disponible pour les vecteurs (0 restant(s))
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 5 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 5 → couple suivant
+  ⚠️ gemini-3.6-flash (clé 5) : Unterminated string starting at: line 1 column 2 (char 1) → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 5 → couple suivant
+  🧩 64 articles → 64 événement(s)
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : David Lisnard dévoile sa politique étrangère : "Ce q
+  🚨 Sujet chaud (breaking, 1 médias) : Donald Trump accueille Xi Jinping au dîner du G20
+  ⚠️ Note de gravité hors bornes (77) → ramenée dans 0-10
+  🧮 Score 97.0/100 = gravité 10/10 → 45 + frais 0.1h +16 + thème porteur +10 + primeur absolue +8 + portée mondiale +18
+  🕒 Âge de l'article : 0.1h (frais ✅)
+  ❌ Breaking échoué : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci35LdZDezGC9mEKErzkb'}
+  ⚪ Écarté (-5, pénalisé par « pourrait, comment  ») : Affaire Marine Le Pen : pourquoi le rendez-vous du 1
+  🚨 Sujet chaud (breaking, 1 médias) : US signs trade deals with Vietnam and India at G20
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 53.5/100 = gravité 7/10 → 32 + frais 2.8h +4 + portée mondiale +18
+  🕒 Âge de l'article : 2.8h (frais ✅)
+  ❌ Publication sujet chaud échouée : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci35LsLwZ7XNFgExU53SN'}
+  🕒 Sujet chaud mais article ancien (11h) → pas de breaking sur du réchauffé → suivant
+  🕒 Sujet chaud mais article ancien (13h) → pas de breaking sur du réchauffé → suivant
+  🕒 Sujet chaud mais article ancien (12h) → pas de breaking sur du réchauffé → suivant
+  🕒 Sujet chaud mais article ancien (7h) → pas de breaking sur du réchauffé → suivant
+  🕒 Sujet chaud mais article ancien (10h) → pas de breaking sur du réchauffé → suivant
+  ⚽ API football-data : 0 match(s) sur 48h, dont France : 0
+  → 64 articles à analyser...
+  ♻️ 9/10 [world] (déjà analysé, cache) : Au G20, Vladimir Poutine s’offre une tribune en mo
+  ♻️ 7/10 [world] (déjà analysé, cache) : La famille de Ginette Kolinka envisage de ne pas s
+  ♻️ 6/10 [markets] (déjà analysé, cache) : Martin-pêcheur, cigogne blanche… Découvrez les ois
+  ♻️ 6/10 [ai] (déjà analysé, cache) : "Nous ne savons pas ce qu'il se passe à l'intérieu
+  ♻️ 8/10 [world] (déjà analysé, cache) : Trump says 'it takes two to tango' to end war in U
+  ♻️ 7/10 [business] (déjà analysé, cache) : US signs trade deals with Vietnam and India at G20
+  ♻️ 6/10 [world] (déjà analysé, cache) : Diplomacy and Trump branding collide at G20 summit
+  ♻️ 8/10 [markets] (déjà analysé, cache) : Nvidia shares erase all gains since Jensen Huang r
+  ♻️ 6/10 [world] (déjà analysé, cache) : Trump touts $500 billion India trade deal as 'one 
+  ♻️ 7/10 [world] (déjà analysé, cache) : G20 meeting tests a U.S.-China relationship that l
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Bitcoin slips below $44,000 as the dollar 'wreckin
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : U.S. application window opens for stablecoin issue
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Jack Mallers opposes freezing Satoshi’s bitcoin, d
+  ♻️ 8/10 [crypto] (déjà analysé, cache) : OCC opens stablecoin license window ahead of GENIU
+  ♻️ 8/10 [crypto] (déjà analysé, cache) : Stablecoin Issuers Have Five Weeks to Beat the GEN
+  ♻️ 7/10 [ai] (déjà analysé, cache) : OpenAI Launches Skydive, Letting ChatGPT Control Y
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Venezuela’s sanctions are stablecoins’ proof of co
+  ♻️ 8/10 [ai] (déjà analysé, cache) : Meet Skydive
+  ♻️ 7/10 [tech] (déjà analysé, cache) : One of the most critical Windows vulnerabilities e
+  ♻️ 6/10 [space] (déjà analysé, cache) : SpaceX's next Starship flight will shut main engin
+  🎯 Pré-classement : 24 articles écartés, les 20 plus prometteurs partent en analyse
+  🧠 Batch analyse de 20 articles...
+  ❌ Batch analyse: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci35M8gvYFtsfY5wGceuD'}
+  🏁 Classement final (score · médias · âge) :
+     10/10 · 2 média(s) · 2.4h — Au G20, Vladimir Poutine s’offre une tribune
+     10/10 · 2 média(s) · 2.7h — Trump says 'it takes two to tango' to end wa
+     9/10 · 2 média(s) · 2.9h — US signs trade deals with Vietnam and India 
+     9/10 · 1 média(s) · 1.3h — Nvidia shares erase all gains since Jensen H
+     10/10 · 3 média(s) · 10.4h — OCC opens stablecoin license window ahead of
+  ⚠️ Histoire échouée : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci35MmCsWpFhJXWHcedyN'}
+  → 1 sélectionné(s) [world]
+  ❌ Envoi 'Au G20, Vladimir Poutine s’offre une tri': Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci35N135CtCn1dwzzbPQX'}
+
+  ── Bilan du cycle (79 s) ──
+     écartés : 2 sujet banal
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         3. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         4. clé 1 × gemini-3.6-flash             🚫 quota
+         5. clé 1 × gemini-3-flash               ⛔ inexistant
+         6. clé 2 × gemini-3.5-flash-lite        🚫 quota
+         7. clé 2 × gemini-3.1-flash-lite        🚫 quota
+         8. clé 2 × gemini-2.5-flash-lite        ⛔ inexistant
+         9. clé 2 × gemini-3.6-flash             🚫 quota
+        10. clé 2 × gemini-3-flash               ⛔ inexistant
+        11. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        12. clé 3 × gemini-3.1-flash-lite        🚫 quota
+        13. clé 3 × gemini-2.5-flash-lite        ⛔ inexistant
+        14. clé 3 × gemini-3.6-flash             🚫 quota
+        15. clé 3 × gemini-3-flash               ⛔ inexistant
+        16. clé 4 × gemini-3.5-flash-lite        ✅
+        17. clé 1 × gemini-embedding-001         🚫 quota
+        18. clé 1 × text-embedding-004           ⛔ inexistant
+        19. clé 1 × embedding-001                ⛔ inexistant
+        20. clé 2 × gemini-embedding-001         🚫 quota
+        21. clé 2 × text-embedding-004           ⛔ inexistant
+        22. clé 2 × embedding-001                ⛔ inexistant
+        23. clé 3 × gemini-embedding-001         🚫 quota
+        24. clé 3 × text-embedding-004           ⛔ inexistant
+        25. clé 3 × embedding-001                ⛔ inexistant
+        26. clé 4 × gemini-embedding-001         🚫 quota
+        27. clé 4 × text-embedding-004           ⛔ inexistant
+        28. clé 4 × embedding-001                ⛔ inexistant
+        29. clé 5 × gemini-embedding-001         🚫 quota
+        30. clé 5 × text-embedding-004           ⛔ inexistant
+        31. clé 5 × embedding-001                ⛔ inexistant
+        32. clé 4 × gemini-3.5-flash-lite        🚫 quota
+        33. clé 4 × gemini-3.1-flash-lite        🚫 quota
+        34. clé 4 × gemini-3.6-flash             🚫 quota
+        35. clé 5 × gemini-3.5-flash-lite        ✅
+        36. clé 5 × gemini-3.5-flash-lite        🚫 quota
+        37. clé 5 × gemini-3.1-flash-lite        🚫 quota
+        38. clé 5 × gemini-3.6-flash             ⚠️ Unterminated string st
+        39. clé 5 × gemini-3.6-flash             🚫 quota
+     jamais essayé ce cycle : clé 4 × gemini-3-flash · clé 4 × gemini-2.5-flash-lite · clé 5 × gemini-3-flash · clé 5 × gemini-2.5-flash-lite
+     clés Gemini : 5/5 disponible(s)
+     texte : 0/15 couple(s) clé+modèle disponible(s)
+     vecteurs : 0/5 couple(s) clé+modèle disponible(s)
+     vecteurs restants : gemini 001 791
+     modèles écartés (inexistants) : embedding-001, gemini-2.5-flash-lite, gemini-3-flash, text-embedding-004
+     jetons Gemini : 763 entrée · 33 sortie
+     ⚠️ 14 appel(s) payés chez Claude (le gratuit n'a pas suffi)
