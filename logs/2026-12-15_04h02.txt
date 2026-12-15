@@ -1,0 +1,109 @@
+
+[04:01] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : #JohnCenaClassic, #ãããã®ãã¡ããå¤§è³2026, #IRIAMã¡ã³ãä¸­ã®ãã©ã­ã¼ç¥­ã, #ã´ã³ãã£ã®æ°ä½, Steelers
+  🌍 « Steelers » : aucune reprise en français, source internationale retenue
+  🔎 « Steelers » : 1 article(s) frais, le plus récent il y a 3.2 h (Steelers.com)
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 3 → couple suivant
+  ⚠️ gemini-3.6-flash (clé 3) : Expecting ',' delimiter: line 1 column 19 (char 18) → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 4 → couple suivant
+  ⏭️  « Steelers » écarté : Sport US hors actualité générale française
+  🔎 « Sixers » : 1 article(s) frais, le plus récent il y a 9.9 h (TrashTalk)
+  🚫 gemini-3.6-flash épuisé sur la clé 3 → couple suivant
+  ⏭️  « Sixers » écarté : Simple serie de defaites sportives sans nouveaute majeure.
+  📈 2 sujet(s) en tendance trouvé(s) dans l'actualité du jour : #Putin, #Skydive
+  📖 2/2 articles lus en 0.2s (52 déjà en cache)
+  📄 12/54 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Libération · The Block · Ouest-France · CoinDesk · Sciences et Avenir · Blockworks
+  ⛔ text-embedding-004 n'existe pas sur ce compte — écarté pour la suite du run
+  ⛔ embedding-001 n'existe pas sur ce compte — écarté pour la suite du run
+  🛑 Aucun couple clé+modèle disponible pour les vecteurs (0 restant(s))
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 5 → couple suivant
+  🧠 Même événement (jugé) : « Après la mort de Raoni, Lula et Macron… »
+  🧩 54 articles → 53 événement(s)
+  🚨 Sujet chaud (breaking, 1 médias) : Paris : Un policier blessé dans une fusillade en p
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 28.0/100 = gravité 8/10 → 36 + frais 4.0h +2 + thème porteur +10 + fait local -20 + sous la barre des faits locaux (66)
+  → Sujet chaud pas assez fort (score 28) → suivant
+  🕒 Sujet chaud mais article ancien (8h) → pas de breaking sur du réchauffé → suivant
+  🚨 Sujet chaud (breaking, 1 médias) : Réseaux sociaux interdits aux moins de 15 ans : Br
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 66.0/100 = gravité 8/10 → 36 + frais 5.9h +2 + thème porteur +10 + portée mondiale +18
+  🌙 Sujet fort (score 66) mais nuit → il attendra le matin
+  🕒 Sujet chaud mais article ancien (8h) → pas de breaking sur du réchauffé → suivant
+  🕒 Sujet chaud mais article ancien (6h) → pas de breaking sur du réchauffé → suivant
+  🚨 Sujet chaud (breaking, 1 médias) : Putin tells G20 Ukraine war is not an invasion as 
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 62.5/100 = gravité 9/10 → 40 + frais 2.1h +4 + portée mondiale +18
+  🌙 Sujet fort (score 62) mais nuit → il attendra le matin
+  🕒 Sujet chaud mais article ancien (6h) → pas de breaking sur du réchauffé → suivant
+  ⚽ API football-data : 0 match(s) sur 48h, dont France : 0
+  🌙 Nuit : actualités normales suspendues (seules les alertes vitales passent)
+  → 54 articles à analyser...
+  → Rien à publier.
+
+  ── Bilan du cycle (68 s) ──
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         3. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         4. clé 1 × gemini-3.6-flash             🚫 quota
+         5. clé 1 × gemini-3-flash               ⛔ inexistant
+         6. clé 2 × gemini-3.5-flash-lite        🚫 quota
+         7. clé 2 × gemini-3.1-flash-lite        🚫 quota
+         8. clé 2 × gemini-2.5-flash-lite        ⛔ inexistant
+         9. clé 2 × gemini-3.6-flash             🚫 quota
+        10. clé 2 × gemini-3-flash               ⛔ inexistant
+        11. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        12. clé 3 × gemini-3.1-flash-lite        🚫 quota
+        13. clé 3 × gemini-2.5-flash-lite        ⛔ inexistant
+        14. clé 3 × gemini-3.6-flash             ⚠️ Expecting ',' delimite
+        15. clé 3 × gemini-3-flash               ⛔ inexistant
+        16. clé 4 × gemini-3.5-flash-lite        🚫 quota
+        17. clé 4 × gemini-3.1-flash-lite        🚫 quota
+        18. clé 4 × gemini-2.5-flash-lite        ⛔ inexistant
+        19. clé 4 × gemini-3.6-flash             🚫 quota
+        20. clé 4 × gemini-3-flash               ⛔ inexistant
+        21. clé 5 × gemini-3.5-flash-lite        ✅
+        22. clé 3 × gemini-3.6-flash             🚫 quota
+        23. clé 5 × gemini-3.5-flash-lite        ✅
+        24. clé 1 × gemini-embedding-001         🚫 quota
+        25. clé 1 × text-embedding-004           ⛔ inexistant
+        26. clé 1 × embedding-001                ⛔ inexistant
+        27. clé 2 × gemini-embedding-001         🚫 quota
+        28. clé 2 × text-embedding-004           ⛔ inexistant
+        29. clé 2 × embedding-001                ⛔ inexistant
+        30. clé 3 × gemini-embedding-001         🚫 quota
+        31. clé 3 × text-embedding-004           ⛔ inexistant
+        32. clé 3 × embedding-001                ⛔ inexistant
+        33. clé 4 × gemini-embedding-001         🚫 quota
+        34. clé 4 × text-embedding-004           ⛔ inexistant
+        35. clé 4 × embedding-001                ⛔ inexistant
+        36. clé 5 × gemini-embedding-001         🚫 quota
+        37. clé 5 × text-embedding-004           ⛔ inexistant
+        38. clé 5 × embedding-001                ⛔ inexistant
+        39. clé 5 × gemini-3.5-flash-lite        ✅
+        40. clé 5 × gemini-3.5-flash-lite        🚫 quota
+        … et 8 autres
+     jamais essayé ce cycle : clé 5 × gemini-3.6-flash · clé 5 × gemini-2.5-flash-lite · clé 5 × gemini-3-flash
+     clés Gemini : 5/5 disponible(s)
+     texte : 2/15 couple(s) clé+modèle disponible(s)
+        prochain : clé 5 × gemini-3.1-flash-lite
+     vecteurs : 0/5 couple(s) clé+modèle disponible(s)
+     vecteurs restants : gemini 001 799
+     modèles écartés (inexistants) : embedding-001, gemini-2.5-flash-lite, gemini-3-flash, text-embedding-004
+     jetons Gemini : 3,063 entrée · 270 sortie
+     ✅ aucun appel payant
