@@ -1,0 +1,176 @@
+
+[07:01] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : #ãããããããå ´æ, #ãããã®ãã¡ããå¤§è³2026, #JohnCenaClassic, Steelers, #IndiaUSTradeDeal
+  🔎 « Steelers » : 1 article(s) frais, le plus récent il y a 1.4 h (La Presse)
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 5 → couple suivant
+  ⏭️  « Steelers » écarté : trop secondaire (2/10)
+  📈 1 sujet(s) en tendance trouvé(s) dans l'actualité du jour : #Skydive
+  🕐 7h (Paris) — rythme journée (41-86 min · 0 publié(s), 16 restant(s) sur 17.0 h) : 41-86 min
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  📖 4/8 articles lus en 1.5s (66 déjà en cache)
+  📄 14/75 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Libération · Ouest-France · CoinDesk · The Block · Sciences et Avenir · Blockworks
+  ⛔ text-embedding-004 n'existe pas sur ce compte — écarté pour la suite du run
+  ⛔ embedding-001 n'existe pas sur ce compte — écarté pour la suite du run
+  🛑 Aucun couple clé+modèle disponible pour les vecteurs (0 restant(s))
+  🧩 75 articles → 75 événement(s)
+  🚨 Sujet chaud (breaking, 1 médias) : Au G20, les Européens opposent à Vladimir Poutine 
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 81.5/100 = gravité 9/10 → 40 + frais 1.5h +8 + thème porteur +10 + primeur +5 + portée mondiale +18
+  🕒 Âge de l'article : 1.5h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ⏱️ gemini-3.1-flash-lite : 15 requêtes/min atteintes → pause 5 s
+  🖼️ 8 image(s) trouvée(s) mais aucune n'a pu être téléchargée
+  🖼️ miniature RSS trop petite, écartée
+  👤 Photo de Vladimir Poutine (Wikipedia)
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : tension:0
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 1 médias) : US signs trade deals with Vietnam and India at G20
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 62.5/100 = gravité 7/10 → 32 + frais 2.0h +8 + primeur +5 + portée mondiale +18
+  🕒 Âge de l'article : 2.0h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✂️ Tweet resserré localement (356 → 214 car.)
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : David Lisnard dévoile sa politique étrangère : "Ce q
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : Des oiseaux au recto et des bâtiments au verso: le d
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : Recours judiciaires de Marine Le Pen : quels sont le
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : Colombia plans to extradite four suspects to US over
+  🕒 Sujet chaud mais article ancien (9h) → pas de breaking sur du réchauffé → suivant
+  🕒 Sujet chaud mais article ancien (9h) → pas de breaking sur du réchauffé → suivant
+  ⚽ API football-data : 0 match(s) sur 48h, dont France : 0
+  → 75 articles à analyser...
+  ♻️ 9/10 [world] (déjà analysé, cache) : Au G20, les Européens opposent à Vladimir Poutine 
+  ♻️ 7/10 [world] (déjà analysé, cache) : La famille de Ginette Kolinka envisage de ne pas s
+  ♻️ 7/10 [world] (déjà analysé, cache) : Au sommet du G20, Vladimir Poutine défend son offe
+  ♻️ 6/10 [markets] (déjà analysé, cache) : Martin-pêcheur, cigogne blanche… Découvrez les ois
+  ♻️ 6/10 [ai] (déjà analysé, cache) : "Nous ne savons pas ce qu'il se passe à l'intérieu
+  ♻️ 8/10 [markets] (déjà analysé, cache) : Voici à quoi ressembleront les nouveaux billets en
+  ♻️ 7/10 [business] (déjà analysé, cache) : US signs trade deals with Vietnam and India at G20
+  ♻️ 7/10 [business] (déjà analysé, cache) : US signs trade deals with Vietnam and India at G20
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : U.S. application window opens for stablecoin issue
+  ♻️ 8/10 [crypto] (déjà analysé, cache) : OCC opens stablecoin license window ahead of GENIU
+  ♻️ 8/10 [crypto] (déjà analysé, cache) : Stablecoin Issuers Have Five Weeks to Beat the GEN
+  ♻️ 7/10 [ai] (déjà analysé, cache) : OpenAI Launches Skydive, Letting ChatGPT Control Y
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Venezuela’s sanctions are stablecoins’ proof of co
+  ♻️ 8/10 [ai] (déjà analysé, cache) : Meet Skydive
+  ♻️ 7/10 [tech] (déjà analysé, cache) : One of the most critical Windows vulnerabilities e
+  ♻️ 6/10 [space] (déjà analysé, cache) : SpaceX's next Starship flight will shut main engin
+  🎯 Pré-classement : 39 articles écartés, les 20 plus prometteurs partent en analyse
+  🧠 Batch analyse de 20 articles...
+  ✅ 8/10 [world] mondiale: Trump says 'it takes two to tango' to end war in
+  📉 4/10: Report: Apple’s enforcement of EU sanctions hits develo
+  📉 3/10: There are now more than half a million iPhone Duo-ready
+  ✅ 6/10 [world] mondiale: Diplomacy and Trump branding collide at G20 summ
+  ✅ 7/10 [world] mondiale: Commerce international : Xi dit à Macron que la 
+  📉 5/10: Preserving human understanding in the age of superintel
+  ✅ 6/10 [crypto] mondiale: Jack Mallers opposes freezing Satoshi’s bitcoin,
+  📉 4/10: Oracle thumbs its nose at AI bears, says it’s ‘fully fu
+  📉 5/10: US states sue to block CFTC’s new prediction market rul
+  ✅ 7/10 [crypto] large: Bitcoin slips below $45,000 as the dollar 'wreck
+  ✅ 8/10 [world] mondiale: India and US sign $500bn trade deal
+  📉 5/10: ‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit
+  ✅ 7/10 [world] large: G20 meeting tests a U.S.-China relationship that
+  📉 4/10: Violences sexuelles : anatomie d’une justice inefficace
+  📉 3/10: "C’est un rêve" : sans domicile depuis quatre ans, Domi
+  📉 3/10: Eurovision 2027 : des pays pas sûrs de participer, troi
+  📉 2/10: Ce projet fou prévoyait de raser le cœur de Paris pour 
+  📉 2/10: Voyages : éviter les tendances et réserver tôt ses vaca
+  📉 2/10: Plantes d’intérieur : pourquoi les coller aux fenêtres 
+  📉 2/10: Le déchaussage sur un piédestal, par Luc Le Vaillant
+  🏁 Classement final (score · médias · âge) :
+     10/10 · 2 média(s) · 1.6h — Au G20, les Européens opposent à Vladimir Po
+     10/10 · 4 média(s) · 2.0h — US signs trade deals with Vietnam and India 
+     10/10 · 4 média(s) · 2.0h — US signs trade deals with Vietnam and India 
+     10/10 · 4 média(s) · 1.1h — India and US sign $500bn trade deal
+     8/10 · 1 média(s) · 0.5h — G20 meeting tests a U.S.-China relationship 
+  ⚠️ Histoire échouée : 'histoire'
+  → 1 sélectionné(s) [world]
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  🖼️ 8 image(s) trouvée(s) mais aucune n'a pu être téléchargée
+  🖼️ miniature RSS trop petite, écartée
+  👤 Photo de Vladimir Poutine (Wikipedia)
+  🕒 Âge de l'article à la publication : 1.6h (frais ✅)
+  ❌ Post X échoué : 402 Payment Required
+credits depleted
+  📵 Meta ignoré (réservé aux rendez-vous : decryptage, recap, saviez)
+  📵 Meta ignoré (réservé aux rendez-vous : decryptage, recap, saviez)
+  ⚠️ Aucune plateforme n'a publié — sujet NON consommé, réessai au prochain run : Au G20, les Européens opposent à Vladimir Poutine un bl
+
+  ── Bilan du cycle (199 s) ──
+     écartés : 4 sujet banal
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         3. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         4. clé 1 × gemini-3.6-flash             🚫 quota
+         5. clé 1 × gemini-3-flash               ⛔ inexistant
+         6. clé 2 × gemini-3.5-flash-lite        🚫 quota
+         7. clé 2 × gemini-3.1-flash-lite        🚫 quota
+         8. clé 2 × gemini-2.5-flash-lite        ⛔ inexistant
+         9. clé 2 × gemini-3.6-flash             🚫 quota
+        10. clé 2 × gemini-3-flash               ⛔ inexistant
+        11. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        12. clé 3 × gemini-3.1-flash-lite        🚫 quota
+        13. clé 3 × gemini-2.5-flash-lite        ⛔ inexistant
+        14. clé 3 × gemini-3.6-flash             🚫 quota
+        15. clé 3 × gemini-3-flash               ⛔ inexistant
+        16. clé 4 × gemini-3.5-flash-lite        🚫 quota
+        17. clé 4 × gemini-3.1-flash-lite        🚫 quota
+        18. clé 4 × gemini-2.5-flash-lite        ⛔ inexistant
+        19. clé 4 × gemini-3.6-flash             🚫 quota
+        20. clé 4 × gemini-3-flash               ⛔ inexistant
+        21. clé 5 × gemini-3.5-flash-lite        🚫 quota
+        22. clé 5 × gemini-3.1-flash-lite        ✅
+        23. clé 1 × gemini-embedding-001         🚫 quota
+        24. clé 1 × text-embedding-004           ⛔ inexistant
+        25. clé 1 × embedding-001                ⛔ inexistant
+        26. clé 2 × gemini-embedding-001         🚫 quota
+        27. clé 2 × text-embedding-004           ⛔ inexistant
+        28. clé 2 × embedding-001                ⛔ inexistant
+        29. clé 3 × gemini-embedding-001         🚫 quota
+        30. clé 3 × text-embedding-004           ⛔ inexistant
+        31. clé 3 × embedding-001                ⛔ inexistant
+        32. clé 4 × gemini-embedding-001         🚫 quota
+        33. clé 4 × text-embedding-004           ⛔ inexistant
+        34. clé 4 × embedding-001                ⛔ inexistant
+        35. clé 5 × gemini-embedding-001         🚫 quota
+        36. clé 5 × text-embedding-004           ⛔ inexistant
+        37. clé 5 × embedding-001                ⛔ inexistant
+        38. clé 5 × gemini-3.1-flash-lite        ✅
+        39. clé 5 × gemini-3.1-flash-lite        ✅
+        40. clé 5 × gemini-3.1-flash-lite        ✅
+        … et 14 autres
+     jamais essayé ce cycle : clé 5 × gemini-3-flash · clé 5 × gemini-2.5-flash-lite · clé 5 × gemini-3.6-flash
+     clés Gemini : 5/5 disponible(s)
+     texte : 2/15 couple(s) clé+modèle disponible(s)
+        prochain : clé 5 × gemini-3.1-flash-lite
+     vecteurs : 0/5 couple(s) clé+modèle disponible(s)
+     vecteurs restants : gemini 001 795
+     modèles écartés (inexistants) : embedding-001, gemini-2.5-flash-lite, gemini-3-flash, text-embedding-004
+     jetons Gemini : 44,726 entrée · 1,950 sortie
+     ✅ aucun appel payant
