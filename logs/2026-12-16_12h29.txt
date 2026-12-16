@@ -1,0 +1,294 @@
+
+[12:18] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🧠 2 article(s) sur un autre sujet, écartés du dossier : France Info, Sud Ouest
+  🖼️ Décryptage illustré par 1 image(s) différente(s) sur 6 plans
+  ⛔ gemini-3.1-flash-tts n'existe pas sur ce compte — écarté pour la suite du run
+  ⚠️ Voix de synthèse indisponible (modèle introuvable (models/gemini-3.1-flash-tts is not found for API v) → vidéo sans voix
+  ⚠️ Voix de synthèse indisponible (modèle introuvable (gemini-3.1-flash-tts, déjà constaté)) → vidéo sans voix
+  ⚠️ Voix de synthèse indisponible (modèle introuvable (gemini-3.1-flash-tts, déjà constaté)) → vidéo sans voix
+  ⚠️ Voix de synthèse indisponible (modèle introuvable (gemini-3.1-flash-tts, déjà constaté)) → vidéo sans voix
+  ⚠️ Voix de synthèse indisponible (modèle introuvable (gemini-3.1-flash-tts, déjà constaté)) → vidéo sans voix
+  🎞️ Montage : 6 plans, 32.4s
+  🎬 Carrousel vidéo (55s, 6 slides, sans son)
+  🚦 Vidéo TikTok NON VALIDÉE — 2 défaut(s) :
+     • RÉPÉTITION entre les plans 1 et 2
+     • TROP DE VIRGULES au plan 2 : illisible à voix haute
+  🚫 Défauts éditoriaux → version TikTok abandonnée ce jour
+  📤 Upload vidéo sur X...
+  ✅ Vidéo uploadée
+  ❌ Post X échoué : 402 Payment Required
+credits depleted
+  ❌ Post Facebook échoué : HTTP Error 400: Bad Request | détail : {"error":{"message":"Error validating access token: Session has expired on Tuesday, 21-Jul-26 10:00:00 PDT. The current time is Wednesday, 16-Dec-26 03:21:12 PST.","type":"OAuthException","code":190,"error_subcode":463,"fbtrace_id":"A5uWitxexZxWgIXNm0_7Hl5"}}
+  🛑 X n'a pas publié → le décryptage retentera au prochain run (contenu en cache)
+  ⚠️ gemini-2.5-flash-image indisponible (quota image épuisé)
+  ⚠️ gemini-3.1-flash-image indisponible (quota image épuisé)
+  🗓️ Aucun modèle d'image disponible → génération suspendue jusqu'à demain
+  🖼️ Image libre trouvée sur Commons « donut cross section »
+  👁️ Image écartée : Aucun lien avec le sujet
+  👁️ Illustration hors-sujet → carte sans image
+  ❌ Post X échoué : 402 Payment Required
+credits depleted
+  ❌ Sondage X échoué : 402 Payment Required
+credits depleted
+  ❌ Post Facebook échoué : HTTP Error 400: Bad Request | détail : {"error":{"message":"Error validating access token: Session has expired on Tuesday, 21-Jul-26 10:00:00 PDT. The current time is Wednesday, 16-Dec-26 03:21:50 PST.","type":"OAuthException","code":190,"error_subcode":463,"fbtrace_id":"AkGVBeNPO7Itc9Bw1Vkjqnl"}}
+  → Scan RSS...
+  ❌ RSS Est Républicain: Remote end closed connection without response
+  📈 50 tendances lues sur trends24.in : #IPLAuction2027, #myBESTpixiv2026, #å¤ã¯ã¬ãããªåã¦ãããããã¯ã»ãã, #æ«»å46_BACKSLIVE_DAY2, #å¤§éåå¤§ä¼2026å¬
+  🌍 « IPLAuction2027 » : aucune reprise en français, source internationale retenue
+  🌍 « å¤ã¯ã¬ãããªåã¦ãããããã¯ã»ãã » : aucune reprise en français, source internationale retenue
+  🌍 « Siddharth Joon » : aucune reprise en français, source internationale retenue
+  🔎 « Siddharth Joon » : 1 article(s) frais, le plus récent il y a 1.7 h (The Economic Times)
+  ⏭️  « Siddharth Joon » écarté : trop secondaire (2/10)
+  ⛔ text-embedding-004 n'existe pas sur ce compte — écarté pour la suite du run
+  ⚠️ Embedding indisponible (modèle introuvable (models/text-embedding-004 is not found for API ver) → comparaison par mots-clés
+  ⛔ embedding-001 n'existe pas sur ce compte — écarté pour la suite du run
+  ⚠️ Embedding indisponible (modèle introuvable (models/embedding-001 is not found for API version ) → comparaison par mots-clés
+  💰 2 sujets chauds analysés en UN seul appel (au lieu de 2)
+  🕐 12h (Paris) — rythme journée (29-60 min · 0 publié(s), 16 restant(s) sur 12.0 h) : 29-60 min
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  📖 11/13 articles lus en 1.0s (23 déjà en cache)
+  📄 7/36 article(s) sans corps lisible → recoupement sur titre et résumé seuls : The Block · Libération · Ouest-France · Sciences et Avenir · Blockworks
+  🧠 36 vecteurs calculés en 1 appel(s)
+  🧠 Même événement (jugé) : « Budget 2027 : le gouvernement Lecornu … »
+  🧩 36 articles → 15 événement(s), dont 2 suivi(s) par 3 médias ou plus
+  🚨 Sujet chaud (breaking, 15 médias) : Hommage à Ginette Kolinka : le RN maintient sa pré
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧠 16 article(s) sur un autre sujet, écartés du dossier : BBC, Blockworks, France Info, Jeuxvideo.com, Journal du Geek
+  ✂️ 2 élément(s) écartés — 1 source(s) hors sujet : Libération
+  🧮 Score 80.0/100 = gravité 8/10 → 36 + 15 médias +18 + frais 0.4h +16 + portée internationale +10
+  🧩 8 affirmation(s) : 1 partagée(s) · 0 divergente(s) · 7 exclusive(s)
+      [2m] Le Rassemblement national confirme sa présence à l'hommage national rendu à Gi
+      [1m] ⚡exclusif La famille de Ginette Kolinka a exprimé son refus de voir des représentants du
+      [1m] ⚡exclusif Emmanuel Macron a appelé le Rassemblement national à faire preuve de décence.
+      [1m] ⚡exclusif Plusieurs partis politiques dénoncent la présence du RN à cet hommage.
+      [1m] ⚡exclusif Le député RN Jean-Philippe Tanguy justifie la présence du parti par le caractè
+      [1m] ⚡exclusif Le vice-président du RN, Louis Aliot, a refusé l'idée d'une exclusion du parti
+      [1m] ⚡exclusif La cérémonie d'hommage national est prévue pour le jeudi 16 décembre aux Inval
+      [1m] ⚡exclusif Les parlementaires poursuivent les discussions budgétaires en parallèle de la 
+  🕒 Âge de l'article : 0.4h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  👁️ Image écartée : Dates de décès erronées
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 2 médias) : Jensen Huang admits to yet more affairs: Are Nvidi
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 54.0/100 = gravité 8/10 → 36 + 2 médias +4 + frais 2.3h +4 + portée internationale +10
+  🧩 8 affirmation(s) : 3 partagée(s) · 0 divergente(s) · 5 exclusive(s)
+      [2m] Jensen Huang a admis lors d'une audition à huis clos devant la commission du r
+      [2m] Jensen Huang a été réintégré à son poste de PDG de Nvidia après une brève démi
+      [2m] Les relations sexuelles révélées incluent au moins une femme de nationalité ta
+      [1m] ⚡exclusif Jensen Huang a admis avoir eu une relation avec une ressortissante slovène.
+      [1m] ⚡exclusif L'affaire initiale impliquait Alice Huang, une dirigeante de Megaspeed, entrep
+      [1m] ⚡exclusif Des questions se posent sur la cohérence des témoignages de Jensen Huang devan
+      [1m] ⚡exclusif Jensen Huang a démissionné le 12 novembre avant d'être réintégré 11 jours plus
+      [1m] ⚡exclusif Megaspeed a été placée sur liste noire aux États-Unis suite à une enquête conj
+  🕒 Âge de l'article : 0.6h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✂️ Tweet resserré localement (165 → 122 car.)
+  👁️ Image écartée : Diffamation sans lien factuel
+  🖼️🤝 Image récupérée chez un média jumeau (CNBC) — même sujet
+  🤝 Image d'origine hors-sujet → photo d'un autre média retenue
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : tech:0
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 15 médias) : EN DIRECT, présidentielle 2027 : la motion de cens
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 80.0/100 = gravité 8/10 → 36 + 15 médias +18 + frais 0.4h +16 + portée internationale +10
+  🧩 5 affirmation(s) : 1 partagée(s) · 1 divergente(s) · 3 exclusive(s)
+      [2m] Le Rassemblement national confirme sa présence à l'hommage national rendu à Gi
+      [1m] ⚡exclusif Emmanuel Macron a appelé le Rassemblement national à faire preuve de décence c
+      [1m] ⚡exclusif Les parlementaires poursuivent les discussions budgétaires ce mercredi.
+      [1m] ⚡exclusif Des opposants politiques expriment leur indignation face à la décision du Rass
+      [1m] L'hommage national à Ginette Kolinka est prévu pour le jeudi 16 décembre aux I
+         ↳ La Dépêche : L'hommage est prévu pour le jeudi 17 décembre.
+         motif : Incohérence interne dans le texte source de La Dépêche.
+  🕒 Âge de l'article : 2.1h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  🖼️ 8 image(s) trouvée(s) mais aucune n'a pu être téléchargée
+  🖼️ miniature RSS trop petite, écartée
+  🖼️ Aucune vraie photo exploitable pour cet article
+  🖼️ 8 image(s) trouvée(s) mais aucune n'a pu être téléchargée
+  🖼️ miniature RSS trop petite, écartée
+  🖼️ Aucune vraie photo exploitable pour cet article
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ pas de miniature RSS fournie par le flux
+  🖼️ Aucune vraie photo exploitable pour cet article
+  🖼️🤝 Image récupérée chez un média jumeau (Midi Libre) — même sujet
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 15 médias) : Budget 2027 : le gouvernement Lecornu échappe à un
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 80.0/100 = gravité 8/10 → 36 + 15 médias +18 + frais 0.4h +16 + portée internationale +10
+  🧩 6 affirmation(s) : 1 partagée(s) · 0 divergente(s) · 5 exclusive(s)
+      [2m] Le Rassemblement national confirme sa présence à l'hommage national rendu à Gi
+      [1m] ⚡exclusif Les parlementaires poursuivent les discussions budgétaires ce mercredi.
+      [1m] ⚡exclusif Emmanuel Macron a appelé le Rassemblement national à faire preuve de décence c
+      [1m] ⚡exclusif Des opposants politiques s'indignent de la décision du Rassemblement national 
+      [1m] ⚡exclusif Le député Jean-Philippe Tanguy justifie la présence du RN par le caractère nat
+      [1m] ⚡exclusif Louis Aliot, vice-président du RN, a menacé de quitter les plateaux médiatique
+  🕒 Âge de l'article : 0.2h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ pas de miniature RSS fournie par le flux
+  👤 Photo de Sébastien Lecornu (Wikipedia)
+  ⚠️ Page article illisible pour vidéo (HTTP Error 403: Forbidden)
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : tension:0
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 15 médias) : Guerre en Ukraine : Volodymyr Zelensky à l'Elysée 
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 84.5/100 = gravité 9/10 → 40 + 15 médias +18 + frais 0.4h +16 + portée internationale +10
+  🧩 4 affirmation(s) : 1 partagée(s) · 1 divergente(s) · 2 exclusive(s)
+      [2m] Le Rassemblement national confirme sa présence à l'hommage national rendu à Gi
+      [1m] La date de l'hommage national à Ginette Kolinka est fixée au jeudi 16 décembre
+         ↳ La Dépêche : L'hommage est prévu le jeudi 17 décembre.
+         motif : Incohérence interne dans le texte source de La Dépêche.
+      [1m] ⚡exclusif Emmanuel Macron a appelé le Rassemblement national à faire preuve de décence.
+      [1m] ⚡exclusif Les parlementaires poursuivent les discussions budgétaires ce mercredi.
+  🕒 Âge de l'article : 0.4h (frais ✅)
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : tension:1
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 15 médias) : "Une communication alarmiste" : Elle dénonçait la 
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 66.5/100 = gravité 5/10 → 22 + 15 médias +18 + frais 0.4h +16 + portée internationale +10
+  🧩 4 affirmation(s) : 1 partagée(s) · 0 divergente(s) · 3 exclusive(s)
+      [2m] Le Rassemblement national confirme sa présence à l'hommage national rendu à Gi
+      [1m] ⚡exclusif Emmanuel Macron a appelé le Rassemblement national à faire preuve de décence c
+      [1m] ⚡exclusif Le Rassemblement national justifie sa présence par le caractère national de la
+      [1m] ⚡exclusif Les parlementaires poursuivent les discussions budgétaires ce mercredi.
+  🕒 Âge de l'article : 0.3h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : sobre:0
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  ⚪ Écarté (-5, pénalisé par « pourrait, comment  ») : TF1 et M6 veulent s’unir pour tenir tête à YouTube e
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : Aux États-Unis, l’essor de l’IA provoque une ruée ve
+  🚨 Sujet chaud (breaking, 1 médias) : Cyberattaque: Cdiscount indique avoir été victime 
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 75.5/100 = gravité 7/10 → 32 + frais 0.2h +16 + thème porteur +10 + primeur absolue +8 + portée internationale +10
+  🕒 Âge de l'article : 0.2h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✂️ Tweet resserré localement (178 → 143 car.)
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : tech:1
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  ⚪ Écarté (2, pénalisé par « comment  ») : "Quinze ans tape dedans", "frisson pour une jeune fi
+  ⚽ API football-data : 0 match(s) sur 48h, dont France : 0
+  → 36 articles à analyser...
+  ♻️ 8/10 [world] (déjà analysé, cache) : EN DIRECT, présidentielle 2027 : la motion de cens
+  ♻️ 8/10 [world] (déjà analysé, cache) : Budget 2027 : le gouvernement Lecornu échappe à un
+  ♻️ 7/10 [tech] (déjà analysé, cache) : Cyberattaque: Cdiscount indique avoir été victime 
+  ♻️ 9/10 [world] (déjà analysé, cache) : Guerre en Ukraine : Volodymyr Zelensky à l'Elysée 
+  ♻️ 8/10 [world] (déjà analysé, cache) : Hommage à Ginette Kolinka : le RN maintient sa pré
+  ♻️ 9/10 [breaking] (déjà analysé, cache) : EN DIRECT Budget 2027 : la première motion de cens
+  ♻️ 6/10 [world] (déjà analysé, cache) : Israël : Les cinq travaux de Gadi Eisenkot
+  ♻️ 7/10 [space] (déjà analysé, cache) : Ça y est, l’Europe se décide à investir dans le vo
+  ♻️ 6/10 [ai] (déjà analysé, cache) : Aux États-Unis, l’essor de l’IA provoque une ruée 
+  ♻️ 9/10 [world] (déjà analysé, cache) : Trump closes G20 summit saying Putin wants a deal,
+  ♻️ 7/10 [world] (déjà analysé, cache) : G20 exposes rifts between Trump and allies on Russ
+  ♻️ 8/10 [tech] (déjà analysé, cache) : Jensen Huang admits to yet more affairs: Are Nvidi
+  ♻️ 6/10 [markets] (déjà analysé, cache) : The Dow and Nasdaq have erased their 2026 gains. T
+  ♻️ 8/10 [business] (déjà analysé, cache) : Nvidia’s Huang admitted to affairs with more forei
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Trump made a fortune in crypto. Now billions in fa
+  ♻️ 8/10 [crypto] (déjà analysé, cache) : Bitcoin could bottom at $40K or sink to $30K, Cryp
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Ark Invest buys Coinbase and Circle shares as both
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Bitcoin losses point to worst bear market since 20
+  ♻️ 7/10 [tech] (déjà analysé, cache) : Nvidia Halts Shipments to China of AI Chips It Is 
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Venezuela’s sanctions are stablecoins’ proof of co
+  ♻️ 6/10 [ai] (déjà analysé, cache) : The New York Times reaches AI licensing deal with 
+  🧠 Batch analyse de 14 articles...
+  🌍 7/10 sans portée internationale : Vous pourrez débloquer votre épargne salariale de 
+  📉 2/10: Derrière la voix de Philippe Collin, un véritable passi
+  📉 4/10: Absentéisme à l’école, harcèlement, violences de leur e
+  ✅ 6/10 [world] mondiale: Guerre en Ukraine : la Finlande booste ses capac
+  📉 2/10: "Quinze ans tape dedans", "frisson pour une jeune fille
+  📉 3/10: Amazon retire 150 € à la Galaxy Watch 9, la montre conn
+  📉 3/10: La barre de son 7.1 JBL Bar 800MK2 perd 420 € et transf
+  📉 4/10: Passoire thermique : cet immeuble de Brest réduit ses p
+  📉 3/10: Météo : jusqu'à 110 km/h de vent ce samedi 19 décembre,
+  📉 5/10: TF1 et M6 veulent s’unir pour tenir tête à YouTube et N
+  📉 4/10: MAJOR CS2 Singapour : Furia Win ! @Mariecpalot
+  📉 3/10: Tainted Grail : A King Foretold, dernier chapitre de la
+  🌍 6/10 sans portée internationale : Curve Finance integrates Chainlink into Block Orac
+  📉 2/10: Lectric XP Lite3 Review: Beginner-First
+  🏁 Classement final (score · médias · âge) :
+     10/10 · 3 média(s) · 0.2h — Budget 2027 : le gouvernement Lecornu échapp
+     10/10 · 2 média(s) · 0.4h — Guerre en Ukraine : Volodymyr Zelensky à l'E
+     10/10 · 3 média(s) · 0.2h — EN DIRECT Budget 2027 : la première motion d
+     10/10 · 2 média(s) · 0.7h — Jensen Huang admits to yet more affairs: Are
+     9/10 · 1 média(s) · 0.5h — Hommage à Ginette Kolinka : le RN maintient 
+  ✂️ Éphéméride resserré (186 → 82 car.)
+  ⚠️ Histoire échouée : 'histoire'
+  → 1 sélectionné(s) [world]
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ pas de miniature RSS fournie par le flux
+  👤 Photo de Sébastien Lecornu (Wikipedia)
+  🕒 Âge de l'article à la publication : 0.3h (frais ✅)
+  ❌ Post X échoué : 402 Payment Required
+credits depleted
+  ❌ Post Facebook échoué : HTTP Error 400: Bad Request | détail : {"error":{"message":"Error validating access token: Session has expired on Tuesday, 21-Jul-26 10:00:00 PDT. The current time is Wednesday, 16-Dec-26 03:29:36 PST.","type":"OAuthException","code":190,"error_subcode":463,"fbtrace_id":"A59qgJ8aTaMBgISMkKMwgof"}}
+  ⏸️ Instagram en pause (anti-blocage : min 90 min entre posts)
+  ⚠️ Aucune plateforme n'a publié — sujet NON consommé, réessai au prochain run : Budget 2027 : le gouvernement Lecornu échappe à une nou
+
+  ── Bilan du cycle (672 s) ──
+     écartés : 3 sujet banal · 2 sans portée internationale
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        ✅
+         3. clé 1 × gemini-3.1-flash-lite        ✅
+         4. clé 1 × gemini-3.1-flash-lite        ✅
+         5. clé 1 × gemini-3.1-flash-lite        ✅
+         6. clé 1 × gemini-3.1-flash-lite        ✅
+         7. clé 1 × gemini-3.1-flash-lite        ✅
+         8. clé 1 × gemini-3.1-flash-lite        ✅
+         9. clé 1 × gemini-embedding-001         ✅
+        10. clé 1 × gemini-3.1-flash-lite        ✅
+        11. clé 1 × gemini-3.1-flash-lite        ✅
+        12. clé 1 × gemini-3.1-flash-lite        ✅
+        13. clé 1 × gemini-3.1-flash-lite        ✅
+        14. clé 1 × gemini-3.1-flash-lite        ✅
+        15. clé 1 × gemini-3.1-flash-lite        ✅
+        16. clé 1 × gemini-3.1-flash-lite        ✅
+        17. clé 1 × gemini-3.1-flash-lite        ✅
+        18. clé 1 × gemini-3.1-flash-lite        ✅
+        19. clé 1 × gemini-3.1-flash-lite        ✅
+        20. clé 1 × gemini-3.1-flash-lite        ✅
+        21. clé 1 × gemini-3.1-flash-lite        ✅
+        22. clé 1 × gemini-3.1-flash-lite        ✅
+        23. clé 1 × gemini-3.1-flash-lite        ✅
+        24. clé 1 × gemini-3.1-flash-lite        ✅
+        25. clé 1 × gemini-3.1-flash-lite        ✅
+        26. clé 1 × gemini-3.1-flash-lite        ✅
+        27. clé 1 × gemini-3.1-flash-lite        ✅
+        28. clé 1 × gemini-3.1-flash-lite        ✅
+        29. clé 1 × gemini-3.1-flash-lite        ✅
+        30. clé 1 × gemini-3.1-flash-lite        ✅
+        31. clé 1 × gemini-3.1-flash-lite        ✅
+        32. clé 1 × gemini-3.1-flash-lite        ✅
+        33. clé 1 × gemini-3.1-flash-lite        ✅
+        34. clé 1 × gemini-3.1-flash-lite        ✅
+        35. clé 1 × gemini-3.1-flash-lite        ✅
+     jamais essayé ce cycle : clé 1 × gemini-3-flash · clé 1 × gemini-3.6-flash · clé 1 × gemini-2.5-flash-lite · clé 2 × gemini-3-flash · clé 2 × gemini-3.1-flash-lite · clé 2 × gemini-3.6-flash · clé 2 × gemini-3.5-flash-lite · clé 2 × gemini-embedding-001 (+19)
+     clés Gemini : 5/5 disponible(s)
+     texte : 24/25 couple(s) clé+modèle disponible(s)
+        prochain : clé 1 × gemini-3.1-flash-lite
+     vecteurs : 5/5 couple(s) clé+modèle disponible(s)
+     vecteurs restants : gemini 001 0
+     modèles écartés (inexistants) : embedding-001, gemini-3.1-flash-tts, text-embedding-004
+     jetons Gemini : 121,161 entrée · 7,010 sortie
+     ✅ aucun appel payant
