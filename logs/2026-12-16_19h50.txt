@@ -1,0 +1,239 @@
+
+[19:44] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  💾 Décryptage réutilisé (déjà généré aujourd'hui, 0 coût)
+  🖼️ 8 image(s) trouvée(s) mais aucune n'a pu être téléchargée
+  🖼️ pas de miniature RSS fournie par le flux
+  🖼️ Aucune vraie photo exploitable pour cet article
+  ⚠️ Décryptage reporté (aucune image) — le run continue.
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  ⚠️ gemini-3.6-flash (clé 1) : Expecting value: line 1 column 1 (char 0) → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  ⚠️ gemini-2.5-flash-image indisponible (quota image épuisé)
+  ⚠️ gemini-3.1-flash-image indisponible (quota image épuisé)
+  🗓️ Aucun modèle d'image disponible → génération suspendue jusqu'à demain
+  🖼️ Image libre trouvée sur Commons « dolphin sleeping »
+  ❌ Post X échoué : 402 Payment Required
+credits depleted
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  ❌ Sondage X échoué : 402 Payment Required
+credits depleted
+  ❌ Post Facebook échoué : HTTP Error 400: Bad Request | détail : {"error":{"message":"Error validating access token: Session has expired on Tuesday, 21-Jul-26 10:00:00 PDT. The current time is Wednesday, 16-Dec-26 10:46:12 PST.","type":"OAuthException","code":190,"error_subcode":463,"fbtrace_id":"AMWj1UOFkyMJySteL7WY6ui"}}
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : #Ø§ÙÙØµØ±_Ø§ÙÙÙØ­Ø§Ø¡, #SantaChat, #CrackTheEgg, #AKPartiFonKriziniCozemiyor, #PSGSUN
+  📈 3 sujet(s) en tendance trouvé(s) dans l'actualité du jour : #Sundowns, #JeanCarroll, #FerranTorres
+  ⛔ text-embedding-004 n'existe pas sur ce compte — écarté pour la suite du run
+  ⚠️ Embedding indisponible (modèle introuvable (models/text-embedding-004 is not found for API ver) → comparaison par mots-clés
+  🕐 19h (Paris) — rythme journée (25-45 min · 0 publié(s), 16 restant(s) sur 5.0 h) : 25-45 min
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  📖 7/13 articles lus en 2.5s (26 déjà en cache)
+  📄 11/39 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Ouest-France · Libération · Jeuxvideo.com · CoinDesk · The Block · Blockworks
+  ⛔ embedding-001 n'existe pas sur ce compte — écarté pour la suite du run
+  🧠 39 vecteurs calculés en 1 appel(s)
+  🧩 39 articles → 11 événement(s), dont 2 suivi(s) par 3 médias ou plus
+  ⚪ Écarté (2, aucun signal d'actualité majeure) : Présidentielle 2027: en déplacement en Guadeloupe, J
+  🚨 Sujet chaud (breaking, 16 médias) : EN DIRECT, présidentielle 2027 : les sénateurs rej
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧠 21 article(s) sur un autre sujet, écartés du dossier : Al Jazeera, Ars Technica, Blockworks, CNBC, CoinDesk
+  🧮 Score 67.0/100 = gravité 8/10 → 36 + 16 médias +18 + frais 0.8h +13
+  🕒 Âge de l'article : 1.4h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • TROP LONG (161 caractères)
+  🖼️ 8 image(s) trouvée(s) mais aucune n'a pu être téléchargée
+  🖼️ miniature RSS trop petite, écartée
+  👤 Photo de Sébastien Lecornu (Wikipedia)
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 6 médias) : China says Donald Trump and Xi Jinping agreed to "
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧠 6 article(s) sur un autre sujet, écartés du dossier : Al Jazeera, Ars Technica, BBC, France Info, Libération
+  🧮 Score 74.5/100 = gravité 9/10 → 40 + 6 médias +11 + frais 0.8h +13 + portée internationale +10
+  🕒 Âge de l'article : 3.5h (frais ✅)
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : Hommage national à Ginette Kolinka : sa famille assi
+  🚨 Sujet chaud (breaking, 1 médias) : "J'ai un énorme besoin de demander pardon aux vict
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 34.5/100 = gravité 7/10 → 32 + frais 1.1h +8 + thème porteur +10 + primeur +5 + fait local -20 + sous la barre des faits locaux (66)
+  → Sujet chaud pas assez fort (score 34) → suivant
+  🚨 Sujet chaud (breaking, 6 médias) : Le PSG conserve la Coupe intercontinentale en enra
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 70.0/100 = gravité 8/10 → 36 + 6 médias +11 + frais 0.8h +13 + portée internationale +10
+  🕒 Âge de l'article : 0.8h (frais ✅)
+  📈 Hashtag(s) en tendance : #Sundowns, #Ndjantou
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  📈 Hashtag(s) en tendance : #FerranTorres, #Sundowns
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : energie:0
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 16 médias) : Un rongeur mort près d’un lit, des déjections sur 
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 62.5/100 = gravité 7/10 → 32 + 16 médias +18 + frais 0.8h +13
+  🕒 Âge de l'article : 0.3h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : sobre:0
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 16 médias) : Nvidia’s Jensen Huang Admits to More Affairs as Le
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 62.5/100 = gravité 7/10 → 32 + 16 médias +18 + frais 0.9h +13
+  🕒 Âge de l'article : 1.6h (frais ✅)
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✂️ Tweet resserré localement (170 → 128 car.)
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  🎥 Vidéo d'actu récupérée (1.1 Mo) chez cdn.decrypt.co → attachée au tweet
+  🎥 Vidéo éditoriale trouvée dans l'article → attachée
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 6 médias) : US Supreme Court agrees to hear Trump's appeal in 
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 65.5/100 = gravité 7/10 → 32 + 6 médias +11 + frais 0.9h +13 + portée internationale +10
+  🕒 Âge de l'article : 1.9h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✂️ Tweet resserré localement (201 → 142 car.)
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 6 médias) : PSG beat Mamelodi Sundowns to retain the FIFA Inte
+  🧮 Score 50.5/100 = gravité 7/10 → 32 + 6 médias +11 + frais 0.9h +13 + programmé 3/10 -15 + portée internationale +10
+  🕒 Âge de l'article : 0.4h (frais ✅)
+  📈 Hashtag(s) en tendance : #Sundowns
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  📈 Hashtag(s) en tendance : #Sundowns
+  ✂️ Tweet resserré localement (170 → 123 car.)
+  📺 Bandeau d'information détecté sur l'image → écartée
+  🖼️🤝 Image récupérée chez un média jumeau (France Info) — même sujet
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  🤝 Image d'origine hors-sujet → photo d'un autre média retenue
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  ⚽ API football-data : 0 match(s) sur 48h, dont France : 0
+  → 39 articles à analyser...
+  ♻️ 8/10 [business] (déjà analysé, cache) : EN DIRECT, présidentielle 2027 : les sénateurs rej
+  ♻️ 7/10 [world] (déjà analysé, cache) : Hommage national à Ginette Kolinka : sa famille as
+  ♻️ 7/10 [world] (déjà analysé, cache) : "J'ai un énorme besoin de demander pardon aux vict
+  ♻️ 8/10 [sports] (déjà analysé, cache) : Le PSG conserve la Coupe intercontinentale en enra
+  ♻️ 8/10 [world] (déjà analysé, cache) : Présidentielle 2027 : les bulletins de vote ne ser
+  ♻️ 7/10 [world] (déjà analysé, cache) : Un rongeur mort près d’un lit, des déjections sur 
+  ♻️ 6/10 [world] (déjà analysé, cache) : Israël : Les cinq travaux de Gadi Eisenkot
+  ♻️ 7/10 [space] (déjà analysé, cache) : La NASA confirme l’existence de deux trous noirs s
+  ♻️ 6/10 [ai] (déjà analysé, cache) : Il n'a fallu que 2 semaines à l'IA pour faire mieu
+  ♻️ 9/10 [world] (déjà analysé, cache) : US envoys Kushner and Witkoff attend largest Ukrai
+  ♻️ 7/10 [world] (déjà analysé, cache) : US Supreme Court agrees to hear Trump's appeal in 
+  ♻️ 9/10 [world] (déjà analysé, cache) : Two UN peacekeepers killed by Israeli artillery in
+  ♻️ 7/10 [sports] (déjà analysé, cache) : PSG beat Mamelodi Sundowns to retain the FIFA Inte
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Trump made a fortune in crypto. Now billions in fa
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : For the first time in three years, bitcoin is fall
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Ukraine raises $7.7 million for war effort with fi
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Dutch Senate passes tax reform, keeps crypto subje
+  ♻️ 8/10 [crypto] (déjà analysé, cache) : Bitcoin sinks below $43K as investors pull $780M f
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Bitcoin supply exposed to quantum risk drops by 91
+  ♻️ 8/10 [tech] (déjà analysé, cache) : US Justice Department Hit by AI-Powered Hackers Ex
+  ♻️ 7/10 [tech] (déjà analysé, cache) : Nvidia’s Jensen Huang Admits to More Affairs as Le
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Bitcoin Keeps Sliding as Extreme Fear Grips Crypto
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Venezuela’s sanctions are stablecoins’ proof of co
+  ♻️ 7/10 [ai] (déjà analysé, cache) : Google will let schools switch off AI in Search af
+  ♻️ 6/10 [ai] (déjà analysé, cache) : Google scraps plan to force schools to allow AI su
+  ♻️ 7/10 [ai] (déjà analysé, cache) : Google’s hard stance on AI search in schools just 
+  ♻️ 9/10 [world] (déjà analysé, cache) : China says Donald Trump and Xi Jinping agreed to "
+  🧠 Batch analyse de 12 articles...
+  ✅ 7/10 [world] mondiale: Etats-Unis : les expulsions d’enfants sous Trump
+  📉 3/10: Grippe : le pic de l’épidémie attendu pour Noël
+  📉 4/10: Présidentielle 2027: en déplacement en Guadeloupe, Jean
+  📉 5/10: "Aucun sujet n'était tabou": Netflix va diffuser une sé
+  📉 4/10: Présidentielle 2027. « Ma candidature n’est pas d’actua
+  📉 3/10: Une aide-soignante condamnée à 27 ans de réclusion pour
+  📉 2/10: Stade Rennais. « Je suis resté dans la même dynamique !
+  📉 3/10: Il transforme sa Volkswagen Golf en décoration de Noël 
+  📉 2/10: Labyrinthe de la Lune d'Azur Crimson : où trouver l’ent
+  📉 5/10: As costs rise, Britons worry Burnham’s 10-year-plan to 
+  ✅ 7/10 [world] large: Pentagon declines to deny reports of troop build
+  📉 5/10: Apple Vision Pro now nearly impossible to buy without l
+  🏁 Classement final (score · médias · âge) :
+     10/10 · 4 média(s) · 0.4h — Présidentielle 2027 : les bulletins de vote 
+     10/10 · 2 média(s) · 0.9h — Le PSG conserve la Coupe intercontinentale e
+     10/10 · 1 média(s) · 0.7h — Two UN peacekeepers killed by Israeli artill
+     9/10 · 2 média(s) · 0.4h — PSG beat Mamelodi Sundowns to retain the FIF
+     9/10 · 2 média(s) · 0.5h — For the first time in three years, bitcoin i
+  ✂️ Éphéméride resserré (186 → 82 car.)
+  ⚠️ Histoire échouée : 'histoire'
+  → 1 sélectionné(s) [world]
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  🕒 Âge de l'article à la publication : 0.4h (frais ✅)
+  ❌ Post X échoué : 402 Payment Required
+credits depleted
+  ❌ Post Facebook échoué : HTTP Error 400: Bad Request | détail : {"error":{"message":"Error validating access token: Session has expired on Tuesday, 21-Jul-26 10:00:00 PDT. The current time is Wednesday, 16-Dec-26 10:50:05 PST.","type":"OAuthException","code":190,"error_subcode":463,"fbtrace_id":"AQa-_sHiwyzyB5QqODroN8H"}}
+  ⏸️ Instagram en pause (anti-blocage : min 90 min entre posts)
+  ⚠️ Aucune plateforme n'a publié — sujet NON consommé, réessai au prochain run : Présidentielle 2027 : les bulletins de vote ne seront p
+
+  ── Bilan du cycle (320 s) ──
+     écartés : 2 sujet banal
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         3. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         4. clé 1 × gemini-3.6-flash             ⚠️ Expecting value: line 
+         5. clé 1 × gemini-3-flash               ⛔ inexistant
+         6. clé 2 × gemini-3.5-flash-lite        🚫 quota
+         7. clé 2 × gemini-3.1-flash-lite        ✅
+         8. clé 1 × gemini-3.6-flash             🚫 quota
+         9. clé 2 × gemini-3.1-flash-lite        🚫 quota
+        10. clé 2 × gemini-3.6-flash             🚫 quota
+        11. clé 3 × gemini-3.5-flash-lite        ✅
+        12. clé 1 × gemini-embedding-001         🚫 quota
+        13. clé 1 × embedding-001                ⛔ inexistant
+        14. clé 2 × gemini-embedding-001         🚫 quota
+        15. clé 2 × embedding-001                ⛔ inexistant
+        16. clé 3 × gemini-embedding-001         ✅
+        17. clé 3 × gemini-3.5-flash-lite        ✅
+        18. clé 3 × gemini-3.5-flash-lite        ✅
+        19. clé 3 × gemini-3.5-flash-lite        ✅
+        20. clé 3 × gemini-3.5-flash-lite        ✅
+        21. clé 3 × gemini-3.5-flash-lite        ✅
+        22. clé 3 × gemini-3.5-flash-lite        ✅
+        23. clé 3 × gemini-3.5-flash-lite        ✅
+        24. clé 3 × gemini-3.5-flash-lite        ✅
+        25. clé 3 × gemini-3.5-flash-lite        ✅
+        26. clé 3 × gemini-3.5-flash-lite        ✅
+        27. clé 3 × gemini-3.5-flash-lite        ✅
+        28. clé 3 × gemini-3.5-flash-lite        ✅
+        29. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        30. clé 3 × gemini-3.1-flash-lite        ✅
+        31. clé 3 × gemini-3.1-flash-lite        ✅
+        32. clé 3 × gemini-3.1-flash-lite        ✅
+        33. clé 3 × gemini-3.1-flash-lite        ✅
+        34. clé 3 × gemini-3.1-flash-lite        ✅
+        35. clé 3 × gemini-3.1-flash-lite        ✅
+        36. clé 3 × gemini-3.1-flash-lite        ✅
+        37. clé 3 × gemini-3.1-flash-lite        ✅
+        38. clé 3 × gemini-3.1-flash-lite        ✅
+        39. clé 3 × gemini-3.1-flash-lite        ✅
+     jamais essayé ce cycle : clé 2 × gemini-2.5-flash-lite · clé 2 × gemini-3-flash · clé 3 × gemini-2.5-flash-lite · clé 3 × gemini-3-flash · clé 3 × gemini-3.6-flash · clé 4 × gemini-3.1-flash-lite · clé 4 × gemini-embedding-001 · clé 4 × gemini-2.5-flash-lite (+9)
+     clés Gemini : 5/5 disponible(s)
+     texte : 8/15 couple(s) clé+modèle disponible(s)
+        prochain : clé 3 × gemini-3.1-flash-lite
+     vecteurs : 3/5 couple(s) clé+modèle disponible(s)
+        prochain : clé 3 × gemini-embedding-001
+     vecteurs restants : gemini 001 0
+     modèles écartés (inexistants) : embedding-001, gemini-2.5-flash-lite, gemini-3-flash, text-embedding-004
+     jetons Gemini : 101,977 entrée · 2,668 sortie
+     ✅ aucun appel payant
