@@ -1,0 +1,105 @@
+
+[00:55] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : å·å®³å®¹ç, Dear Santa, Trey Nyoni, Ø±ÙÙØ§ÙØ¯Ù, Munoz
+  🔎 « Trey Nyoni » : 1 article(s) frais, le plus récent il y a 2.4 h (شبكة تواصل الإخبارية)
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  ⏭️  « Trey Nyoni » écarté : trop secondaire (3/10)
+  🔎 « Munoz » : 1 article(s) frais, le plus récent il y a 1.5 h (Goal.com)
+  ⏭️  « Munoz » écarté : trop secondaire (3/10)
+  🌍 « Icardi » : aucune reprise en français, source internationale retenue
+  🔎 « Icardi » : 1 article(s) frais, le plus récent il y a 2.1 h (Haberler.com)
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 3 → couple suivant
+  ⏭️  « Icardi » écarté : Information people internationale sans impact direct en Fran
+  📖 42 articles, tous en cache
+  📄 8/42 article(s) sans corps lisible → recoupement sur titre et résumé seuls : The Block · Libération · Ouest-France · CoinDesk · Blockworks
+  ⛔ text-embedding-004 n'existe pas sur ce compte — écarté pour la suite du run
+  ⛔ embedding-001 n'existe pas sur ce compte — écarté pour la suite du run
+  🧠 42 vecteurs calculés en 1 appel(s)
+  🧩 42 articles → 18 événement(s), dont 2 suivi(s) par 3 médias ou plus
+  🚨 Sujet chaud (breaking, 10 médias) : Affaire des assistants parlementaires du FN : les 
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧠 9 article(s) sur un autre sujet, écartés du dossier : 20 Minutes, France Info, La Dépêche, Le Monde, Libération
+  🧮 Score 74.5/100 = gravité 7/10 → 32 + 10 médias +15 + frais 1.5h +8 + thème porteur +10 + portée internationale +10
+  🌙 Sujet fort (score 74) mais nuit → il attendra le matin
+  🚨 Sujet chaud (breaking, 10 médias) : Présidentielle 2027 : la Cour de cassation rejette
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 79.0/100 = gravité 8/10 → 36 + 10 médias +15 + frais 1.5h +8 + thème porteur +10 + portée internationale +10
+  🌙 Sujet fort (score 79) mais nuit → il attendra le matin
+  🚨 Sujet chaud (breaking, 2 médias) : "Je voulais me tirer une balle" : Pierre Palmade a
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 29.5/100 = gravité 7/10 → 32 + 2 médias +4 + frais 3.9h +4 + thème porteur +10 + fait local -20 + sous la barre des faits locaux (66)
+  🔍 3 chiffre(s) confirmé(s) par plusieurs médias
+  ⚠️ Affirmations non analysables ('list' object has no attribute 'get')
+  → Sujet chaud pas assez fort (score 30) → suivant
+  🚨 Sujet chaud (breaking, 10 médias) : Sébastien Lecornu active deux derniers 49.3 sur le
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 79.0/100 = gravité 8/10 → 36 + 10 médias +15 + frais 1.5h +8 + thème porteur +10 + portée internationale +10
+  🌙 Sujet fort (score 79) mais nuit → il attendra le matin
+  🚨 Sujet chaud (breaking, 1 médias) : US Supreme Court to review E Jean Carroll judgemen
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 45.5/100 = gravité 7/10 → 32 + frais 2.1h +4 + portée internationale +10
+  🌙 Sujet fort (score 46) mais nuit → il attendra le matin
+  ⚽ API football-data : 0 match(s) sur 48h, dont France : 0
+  🌙 Nuit : actualités normales suspendues (seules les alertes vitales passent)
+  → 42 articles à analyser...
+  → Rien à publier.
+
+  ── Bilan du cycle (108 s) ──
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         3. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         4. clé 1 × gemini-3.6-flash             🚫 quota
+         5. clé 1 × gemini-3-flash               ⛔ inexistant
+         6. clé 2 × gemini-3.5-flash-lite        🚫 quota
+         7. clé 2 × gemini-3.1-flash-lite        🚫 quota
+         8. clé 2 × gemini-2.5-flash-lite        ⛔ inexistant
+         9. clé 2 × gemini-3.6-flash             🚫 quota
+        10. clé 2 × gemini-3-flash               ⛔ inexistant
+        11. clé 3 × gemini-3.5-flash-lite        ✅
+        12. clé 3 × gemini-3.5-flash-lite        ✅
+        13. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        14. clé 3 × gemini-3.1-flash-lite        🚫 quota
+        15. clé 3 × gemini-3.6-flash             🚫 quota
+        16. clé 4 × gemini-3.5-flash-lite        ✅
+        17. clé 1 × gemini-embedding-001         🚫 quota
+        18. clé 1 × text-embedding-004           ⛔ inexistant
+        19. clé 1 × embedding-001                ⛔ inexistant
+        20. clé 2 × gemini-embedding-001         🚫 quota
+        21. clé 2 × text-embedding-004           ⛔ inexistant
+        22. clé 2 × embedding-001                ⛔ inexistant
+        23. clé 3 × gemini-embedding-001         🚫 quota
+        24. clé 3 × text-embedding-004           ⛔ inexistant
+        25. clé 3 × embedding-001                ⛔ inexistant
+        26. clé 4 × gemini-embedding-001         🚫 quota
+        27. clé 4 × text-embedding-004           ⛔ inexistant
+        28. clé 4 × embedding-001                ⛔ inexistant
+        29. clé 5 × gemini-embedding-001         ✅
+        30. clé 4 × gemini-3.5-flash-lite        ✅
+        31. clé 4 × gemini-3.5-flash-lite        ✅
+        32. clé 4 × gemini-3.5-flash-lite        ✅
+        33. clé 4 × gemini-3.5-flash-lite        ✅
+        34. clé 4 × gemini-3.5-flash-lite        ✅
+        35. clé 4 × gemini-3.5-flash-lite        ✅
+     jamais essayé ce cycle : clé 3 × gemini-2.5-flash-lite · clé 3 × gemini-3-flash · clé 4 × gemini-2.5-flash-lite · clé 4 × gemini-3-flash · clé 4 × gemini-3.1-flash-lite · clé 4 × gemini-3.6-flash · clé 5 × gemini-2.5-flash-lite · clé 5 × gemini-3-flash (+3)
+     clés Gemini : 5/5 disponible(s)
+     texte : 6/15 couple(s) clé+modèle disponible(s)
+        prochain : clé 4 × gemini-3.5-flash-lite
+     vecteurs : 1/5 couple(s) clé+modèle disponible(s)
+        prochain : clé 5 × gemini-embedding-001
+     vecteurs restants : gemini 001 0
+     modèles écartés (inexistants) : embedding-001, gemini-2.5-flash-lite, gemini-3-flash, text-embedding-004
+     jetons Gemini : 4,841 entrée · 754 sortie
+     ✅ aucun appel payant
