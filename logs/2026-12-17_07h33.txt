@@ -1,0 +1,150 @@
+
+[07:31] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : #ConvictSaraDuterte, Luka, Pia Cayetano, #auPAYã§è¶ ãã£ã³ã¹, Lakers
+  🌍 « ConvictSaraDuterte » : aucune reprise en français, source internationale retenue
+  🔎 « Luka » : 1 article(s) frais, le plus récent il y a 16.6 h (Actu17)
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 4 → couple suivant
+  ✅ « Luka » retenu : Appel à témoins pour une disparition inquiétante. (7/10) (+1 au score)
+  🌍 « Pia Cayetano » : aucune reprise en français, source internationale retenue
+  🔎 « Pia Cayetano » : 1 article(s) frais, le plus récent il y a 0.5 h (Facebook)
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 4 → couple suivant
+  ⏭️  « Pia Cayetano » écarté : trop secondaire (2/10)
+  🔎 « Lakers » : 1 article(s) frais, le plus récent il y a 0.5 h (Basket USA)
+  ⏭️  « Lakers » écarté : trop secondaire (4/10)
+  🌍 « ã©ã£ããããã¤ãå±ã » : aucune reprise en français, source internationale retenue
+  🌍 « Survivor51 » : aucune reprise en français, source internationale retenue
+  📈 1 sujet(s) en tendance trouvé(s) dans l'actualité du jour : #Luka
+  🕐 7h (Paris) — rythme journée (41-86 min · 0 publié(s), 16 restant(s) sur 17.0 h) : 41-86 min
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  📖 5/7 articles lus en 0.9s (21 déjà en cache)
+  📄 6/28 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Ouest-France · The Block · Blockworks
+  ⛔ text-embedding-004 n'existe pas sur ce compte — écarté pour la suite du run
+  ⛔ embedding-001 n'existe pas sur ce compte — écarté pour la suite du run
+  🛑 Aucun couple clé+modèle disponible pour les vecteurs (0 restant(s))
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 5 → couple suivant
+  🧠 Même événement (jugé) : « Affaire Epstein : son nom est « partou… »
+  🧩 28 articles → 27 événement(s)
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : Marine Le Pen peut-elle être candidate à la présiden
+  🚨 Sujet chaud (breaking, 2 médias) : Affaire Epstein : Donald Trump met son veto à la p
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 81.0/100 = gravité 8/10 → 36 + 2 médias +4 + frais 0.3h +16 + thème porteur +10 + primeur +5 + portée internationale +10
+  🧩 7 affirmation(s) : 3 partagée(s) · 0 divergente(s) · 4 exclusive(s)
+      [2m] Donald Trump a opposé son veto à une loi exigeant la publication de documents 
+      [2m] Le veto a été exercé quelques minutes avant l'heure limite de promulgation.
+      [2m] Le projet de loi avait été adopté par le Congrès avec une très large majorité.
+      [1m] ⚡exclusif Donald Trump a justifié son veto en invoquant l'inconstitutionnalité du texte 
+      [1m] ⚡exclusif Alexandria Ocasio-Cortez accuse Donald Trump de vouloir dissimuler son implica
+      [1m] ⚡exclusif Donald Trump affirme avoir rompu ses liens avec Jeffrey Epstein avant les fait
+      [1m] ⚡exclusif Le Congrès pourrait passer outre le veto présidentiel par un nouveau vote aux 
+  🕒 Âge de l'article : 0.3h (frais ✅)
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 5 → couple suivant
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.6-flash épuisé sur la clé 5 → couple suivant
+  ❌ Breaking échoué : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci6qB2MXZm1Pk5qLNucJm'}
+  🕒 Sujet chaud mais article ancien (16h) → pas de breaking sur du réchauffé → suivant
+  ⚽ API football-data : 0 match(s) sur 48h, dont France : 0
+  → 28 articles à analyser...
+  ♻️ 8/10 [world] (déjà analysé, cache) : Affaire Epstein : Donald Trump met son veto à la p
+  ♻️ 9/10 [hommage] (déjà analysé, cache) : Jean-Luc Mélenchon se dit "très surpris" par le re
+  ♻️ 7/10 [world] (déjà analysé, cache) : Pierre Palmade s'exprime pour la première fois, de
+  ♻️ 8/10 [world] (déjà analysé, cache) : Marine Le Pen peut-elle être candidate à la présid
+  ♻️ 7/10 [sports] (déjà analysé, cache) : NBA. Les propriétaires des deux nouvelles franchis
+  ♻️ 9/10 [world] (déjà analysé, cache) : Affaire Epstein : son nom est « partout dans le do
+  ♻️ 6/10 [business] (déjà analysé, cache) : Colère des agriculteurs contre la fin de leur cont
+  ♻️ 6/10 [world] (déjà analysé, cache) : Israël : Les cinq travaux de Gadi Eisenkot
+  ♻️ 9/10 [world] (déjà analysé, cache) : Trump vetoes Epstein files bill minutes before dea
+  ♻️ 9/10 [world] (déjà analysé, cache) : Four UN peacekeepers killed by Israeli artillery i
+  ♻️ 9/10 [world] (déjà analysé, cache) : US envoys Kushner and Witkoff attend largest Ukrai
+  ♻️ 6/10 [markets] (déjà analysé, cache) : Europe’s major central banks poised to follow the 
+  ♻️ 8/10 [crypto] (déjà analysé, cache) : Justin Drake urges Tornado Cash users to exit ‘ove
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : SEC staff says certain DeFi lending activities don
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Nebraska sues Crypto.com and Underdog prediction m
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : SEC clarifies certain lending pools fall outside s
+  ♻️ 7/10 [ai] (déjà analysé, cache) : From Reading Lips to Guessing PINs: GPT-6.3 Astra 
+  ♻️ 9/10 [crypto] (déjà analysé, cache) : Chinese Researcher Uses OpenAI to Attack Bitcoin's
+  ♻️ 6/10 [ai] (déjà analysé, cache) : Anthropic Refuses to Share Full AI Safety Report W
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Venezuela’s sanctions are stablecoins’ proof of co
+  ♻️ 8/10 [ai] (déjà analysé, cache) : Russia lured foreigners to fight in Ukraine using 
+  ♻️ 7/10 [ai] (déjà analysé, cache) : Google’s hard stance on AI search in schools just 
+  🧠 Batch analyse de 6 articles...
+  ❌ Batch analyse: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci6qBJb5ufmKRYotaXE5C'}
+  🏁 Classement final (score · médias · âge) :
+     10/10 · 3 média(s) · 0.3h — Affaire Epstein : Donald Trump met son veto 
+     10/10 · 1 média(s) · 0.5h — Jean-Luc Mélenchon se dit "très surpris" par
+     10/10 · 3 média(s) · 0.4h — Affaire Epstein : son nom est « partout dans
+     10/10 · 3 média(s) · 0.4h — Trump vetoes Epstein files bill minutes befo
+     9/10 · 1 média(s) · 0.1h — Marine Le Pen peut-elle être candidate à la 
+  ⚠️ Histoire échouée : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci6qBdabW7MAMmUf5wcRR'}
+  → 1 sélectionné(s) [world]
+  ❌ Envoi 'Affaire Epstein : Donald Trump met son v': Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci6qBsbxEe6qH8X8x2A5a'}
+
+  ── Bilan du cycle (152 s) ──
+     écartés : 1 sujet banal
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         3. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         4. clé 1 × gemini-3.6-flash             🚫 quota
+         5. clé 1 × gemini-3-flash               ⛔ inexistant
+         6. clé 2 × gemini-3.5-flash-lite        🚫 quota
+         7. clé 2 × gemini-3.1-flash-lite        🚫 quota
+         8. clé 2 × gemini-2.5-flash-lite        ⛔ inexistant
+         9. clé 2 × gemini-3.6-flash             🚫 quota
+        10. clé 2 × gemini-3-flash               ⛔ inexistant
+        11. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        12. clé 3 × gemini-3.1-flash-lite        🚫 quota
+        13. clé 3 × gemini-2.5-flash-lite        ⛔ inexistant
+        14. clé 3 × gemini-3.6-flash             🚫 quota
+        15. clé 3 × gemini-3-flash               ⛔ inexistant
+        16. clé 4 × gemini-3.5-flash-lite        🚫 quota
+        17. clé 4 × gemini-3.1-flash-lite        ✅
+        18. clé 4 × gemini-3.1-flash-lite        🚫 quota
+        19. clé 4 × gemini-3.6-flash             🚫 quota
+        20. clé 5 × gemini-3.5-flash-lite        ✅
+        21. clé 5 × gemini-3.5-flash-lite        ✅
+        22. clé 1 × gemini-embedding-001         🚫 quota
+        23. clé 1 × text-embedding-004           ⛔ inexistant
+        24. clé 1 × embedding-001                ⛔ inexistant
+        25. clé 2 × gemini-embedding-001         🚫 quota
+        26. clé 2 × text-embedding-004           ⛔ inexistant
+        27. clé 2 × embedding-001                ⛔ inexistant
+        28. clé 3 × gemini-embedding-001         🚫 quota
+        29. clé 3 × text-embedding-004           ⛔ inexistant
+        30. clé 3 × embedding-001                ⛔ inexistant
+        31. clé 4 × gemini-embedding-001         🚫 quota
+        32. clé 4 × text-embedding-004           ⛔ inexistant
+        33. clé 4 × embedding-001                ⛔ inexistant
+        34. clé 5 × gemini-embedding-001         🚫 quota
+        35. clé 5 × text-embedding-004           ⛔ inexistant
+        36. clé 5 × embedding-001                ⛔ inexistant
+        37. clé 5 × gemini-3.5-flash-lite        ✅
+        38. clé 5 × gemini-3.5-flash-lite        ✅
+        39. clé 5 × gemini-3.5-flash-lite        🚫 quota
+        40. clé 5 × gemini-3.1-flash-lite        ✅
+        … et 9 autres
+     jamais essayé ce cycle : clé 4 × gemini-2.5-flash-lite · clé 4 × gemini-3-flash · clé 5 × gemini-2.5-flash-lite · clé 5 × gemini-3-flash
+     clés Gemini : 5/5 disponible(s)
+     texte : 0/15 couple(s) clé+modèle disponible(s)
+     vecteurs : 0/5 couple(s) clé+modèle disponible(s)
+     vecteurs restants : gemini 001 794
+     modèles écartés (inexistants) : embedding-001, gemini-2.5-flash-lite, gemini-3-flash, text-embedding-004
+     jetons Gemini : 4,120 entrée · 759 sortie
+     ⚠️ 4 appel(s) payés chez Claude (le gratuit n'a pas suffi)
