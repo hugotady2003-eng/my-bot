@@ -1,0 +1,177 @@
+
+[08:20] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : #ConvictSaraDuterte, Luka, Pia Cayetano, #VPOnTrial, #auPAYã§è¶ ãã£ã³ã¹
+  🌍 « ConvictSaraDuterte » : aucune reprise en français, source internationale retenue
+  🔎 « Luka » : 1 article(s) frais, le plus récent il y a 1.4 h (Basket USA)
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 3 → couple suivant
+  ⏭️  « Luka » écarté : trop secondaire (4/10)
+  🌍 « Pia Cayetano » : aucune reprise en français, source internationale retenue
+  🔎 « Pia Cayetano » : 1 article(s) frais, le plus récent il y a 1.3 h (Facebook)
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 4 → couple suivant
+  ⏭️  « Pia Cayetano » écarté : Actualite politique philippine sans impact direct en France.
+  🌍 « VPOnTrial » : aucune reprise en français, source internationale retenue
+  🔎 « Lakers » : 1 article(s) frais, le plus récent il y a 1.4 h (Basket USA)
+  ⏭️  « Lakers » écarté : trop secondaire (5/10)
+  🕐 8h (Paris) — rythme journée (39-81 min · 0 publié(s), 16 restant(s) sur 16.0 h) : 39-81 min
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  📖 4/6 articles lus en 1.7s (23 déjà en cache)
+  📄 5/29 article(s) sans corps lisible → recoupement sur titre et résumé seuls : The Block · Libération · Jeuxvideo.com · Blockworks
+  ⛔ text-embedding-004 n'existe pas sur ce compte — écarté pour la suite du run
+  ⛔ embedding-001 n'existe pas sur ce compte — écarté pour la suite du run
+  🛑 Aucun couple clé+modèle disponible pour les vecteurs (0 restant(s))
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 5 → couple suivant
+  🧠 Même événement (jugé) : « La chroniqueuse pro-russe Xenia Fedoro… »
+  🧩 29 articles → 28 événement(s)
+  🚨 Sujet chaud (breaking, 1 médias) : Affaire Epstein : Donald Trump met son veto à la p
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 59.0/100 = gravité 8/10 → 36 + frais 1.1h +8 + primeur +5 + portée internationale +10
+  🕒 Âge de l'article : 1.1h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ⚠️ Fetch image: HTTP Error 400: Bad Request
+  🖼️ 1 image(s) trouvée(s) mais aucune n'a pu être téléchargée
+  🖼️ miniature RSS trop petite, écartée
+  👤 Photo de Donald Trump (Wikipedia)
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : sobre:0
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : Hommage à Ginette Kolinka : cérémonie, éloge funèbre
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : La plateforme Parcoursup ouvre ce jeudi pour la cons
+  🚨 Sujet chaud (breaking, 1 médias) : La consommation mondiale de charbon bat un nouveau
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 62.5/100 = gravité 7/10 → 32 + frais 0.5h +13 + primeur absolue +8 + portée internationale +10
+  🕒 Âge de l'article : 0.5h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✂️ Tweet resserré localement (188 → 147 car.)
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  ⚽ API football-data : 0 match(s) sur 48h, dont France : 0
+  → 29 articles à analyser...
+  ♻️ 8/10 [world] (déjà analysé, cache) : Affaire Epstein : Donald Trump met son veto à la p
+  ♻️ 7/10 [world] (déjà analysé, cache) : Pierre Palmade s'exprime pour la première fois, de
+  ♻️ 7/10 [science] (déjà analysé, cache) : La consommation mondiale de charbon bat un nouveau
+  ♻️ 7/10 [world] (déjà analysé, cache) : Hommage à Ginette Kolinka : cérémonie, éloge funèb
+  ♻️ 6/10 [world] (déjà analysé, cache) : Israël : Les cinq travaux de Gadi Eisenkot
+  ♻️ 8/10 [ai] (déjà analysé, cache) : Google paie 1 milliard de dollars pour avoir ouver
+  ♻️ 9/10 [world] (déjà analysé, cache) : Trump vetoes Epstein files bill minutes before dea
+  ♻️ 9/10 [world] (déjà analysé, cache) : Four UN peacekeepers killed by Israeli artillery i
+  ♻️ 9/10 [world] (déjà analysé, cache) : US envoys Kushner and Witkoff attend largest Ukrai
+  ♻️ 6/10 [markets] (déjà analysé, cache) : Asian stock markets climb amid renewed faith in AI
+  ♻️ 6/10 [markets] (déjà analysé, cache) : Europe’s major central banks poised to follow the 
+  ♻️ 8/10 [crypto] (déjà analysé, cache) : Justin Drake urges Tornado Cash users to exit ‘ove
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : SEC staff says certain DeFi lending activities don
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Nebraska sues Crypto.com and Underdog prediction m
+  ♻️ 7/10 [ai] (déjà analysé, cache) : From Reading Lips to Guessing PINs: GPT-6.3 Astra 
+  ♻️ 9/10 [crypto] (déjà analysé, cache) : Chinese Researcher Uses OpenAI to Attack Bitcoin's
+  ♻️ 6/10 [ai] (déjà analysé, cache) : Anthropic Refuses to Share Full AI Safety Report W
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Venezuela’s sanctions are stablecoins’ proof of co
+  ♻️ 8/10 [ai] (déjà analysé, cache) : Russia lured foreigners to fight in Ukraine using 
+  ♻️ 7/10 [ai] (déjà analysé, cache) : Google’s hard stance on AI search in schools just 
+  🧠 Batch analyse de 9 articles...
+  ✅ 6/10 [world] large: Enquête ouverte sur la chroniqueuse prorusse Xen
+  📉 3/10: La plateforme Parcoursup ouvre ce jeudi pour la consult
+  📉 4/10: Alain Bokobza (Société Générale CIB) : Bourse, l'Europe
+  📉 3/10: Paul Seixas au départ du Tour de France 2027
+  ⏩ Doublon: La chroniqueuse pro-russe Xenia Fedorova visée par une 
+  📉 3/10: Présidentielle 2027 : David Lisnard et Raphaël Glucksma
+  📉 2/10: "Pas ça qu’il me dit" : Kylian défend Mosimann après le
+  📉 5/10: Microsoft a rendu le Solitaire quasiment payant alors q
+  📉 5/10: Solana’s Anatoly Yakovenko says Q1 target for post-quan
+  🏁 Classement final (score · médias · âge) :
+     9/10 · 1 média(s) · 0.5h — Google paie 1 milliard de dollars pour avoir
+     10/10 · 2 média(s) · 1.2h — Affaire Epstein : Donald Trump met son veto 
+     10/10 · 2 média(s) · 1.2h — Trump vetoes Epstein files bill minutes befo
+     10/10 · 1 média(s) · 2.7h — Four UN peacekeepers killed by Israeli artil
+     8/10 · 1 média(s) · 0.3h — Hommage à Ginette Kolinka : cérémonie, éloge
+  ⚠️ Histoire échouée : 'histoire'
+  → 1 sélectionné(s) [ai]
+  🔎 2 défaut(s) détecté(s) → une seule régénération
+     • ERREUR FACTUELLE
+     • LIGNE TROP LONGUE
+  📺 Bandeau d'information détecté sur l'image → écartée
+  ⚠️ gemini-2.5-flash-image indisponible (quota image épuisé)
+  ⚠️ gemini-3.1-flash-image indisponible (quota image épuisé)
+  🗓️ Aucun modèle d'image disponible → génération suspendue jusqu'à demain
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : tech:0
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  🕒 Âge de l'article à la publication : 0.5h (frais ✅)
+  📤 Upload vidéo sur X...
+  ✅ Vidéo uploadée
+  ❌ Post X échoué : 402 Payment Required
+credits depleted
+  📵 Meta ignoré (réservé aux rendez-vous : decryptage, recap, saviez)
+  ⏸️ Instagram en pause (anti-blocage : min 90 min entre posts)
+  ⚠️ Aucune plateforme n'a publié — sujet NON consommé, réessai au prochain run : Google paie 1 milliard de dollars pour avoir ouvert Gem
+
+  ── Bilan du cycle (228 s) ──
+     écartés : 2 sujet banal
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         3. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         4. clé 1 × gemini-3.6-flash             🚫 quota
+         5. clé 1 × gemini-3-flash               ⛔ inexistant
+         6. clé 2 × gemini-3.5-flash-lite        🚫 quota
+         7. clé 2 × gemini-3.1-flash-lite        🚫 quota
+         8. clé 2 × gemini-2.5-flash-lite        ⛔ inexistant
+         9. clé 2 × gemini-3.6-flash             🚫 quota
+        10. clé 2 × gemini-3-flash               ⛔ inexistant
+        11. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        12. clé 3 × gemini-3.1-flash-lite        🚫 quota
+        13. clé 3 × gemini-2.5-flash-lite        ⛔ inexistant
+        14. clé 3 × gemini-3.6-flash             🚫 quota
+        15. clé 3 × gemini-3-flash               ⛔ inexistant
+        16. clé 4 × gemini-3.5-flash-lite        ✅
+        17. clé 4 × gemini-3.5-flash-lite        🚫 quota
+        18. clé 4 × gemini-3.1-flash-lite        🚫 quota
+        19. clé 4 × gemini-3.6-flash             🚫 quota
+        20. clé 5 × gemini-3.5-flash-lite        ✅
+        21. clé 5 × gemini-3.5-flash-lite        ✅
+        22. clé 1 × gemini-embedding-001         🚫 quota
+        23. clé 1 × text-embedding-004           ⛔ inexistant
+        24. clé 1 × embedding-001                ⛔ inexistant
+        25. clé 2 × gemini-embedding-001         🚫 quota
+        26. clé 2 × text-embedding-004           ⛔ inexistant
+        27. clé 2 × embedding-001                ⛔ inexistant
+        28. clé 3 × gemini-embedding-001         🚫 quota
+        29. clé 3 × text-embedding-004           ⛔ inexistant
+        30. clé 3 × embedding-001                ⛔ inexistant
+        31. clé 4 × gemini-embedding-001         🚫 quota
+        32. clé 4 × text-embedding-004           ⛔ inexistant
+        33. clé 4 × embedding-001                ⛔ inexistant
+        34. clé 5 × gemini-embedding-001         🚫 quota
+        35. clé 5 × text-embedding-004           ⛔ inexistant
+        36. clé 5 × embedding-001                ⛔ inexistant
+        37. clé 5 × gemini-3.5-flash-lite        ✅
+        38. clé 5 × gemini-3.5-flash-lite        ✅
+        39. clé 5 × gemini-3.5-flash-lite        ✅
+        40. clé 5 × gemini-3.5-flash-lite        🚫 quota
+        … et 13 autres
+     jamais essayé ce cycle : clé 4 × gemini-2.5-flash-lite · clé 4 × gemini-3-flash · clé 5 × gemini-2.5-flash-lite · clé 5 × gemini-3.6-flash · clé 5 × gemini-3-flash
+     clés Gemini : 5/5 disponible(s)
+     texte : 2/15 couple(s) clé+modèle disponible(s)
+        prochain : clé 5 × gemini-3.1-flash-lite
+     vecteurs : 0/5 couple(s) clé+modèle disponible(s)
+     vecteurs restants : gemini 001 791
+     modèles écartés (inexistants) : embedding-001, gemini-2.5-flash-lite, gemini-3-flash, text-embedding-004
+     jetons Gemini : 45,353 entrée · 1,493 sortie
+     ✅ aucun appel payant
