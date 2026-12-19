@@ -1,0 +1,83 @@
+
+[00:31] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : Iowa, #deprem, Boise State, #StarAcademy, Cancelo
+  🔎 « Iowa » : 1 article(s) frais, le plus récent il y a 7.8 h (KarloBag.eu)
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  ⏭️  « Iowa » écarté : trop secondaire (2/10)
+  🌍 « deprem » : aucune reprise en français, source internationale retenue
+  🔎 « deprem » : 1 article(s) frais, le plus récent il y a 0.9 h (Son Dakika)
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  ⏭️  « deprem » écarté : Seisme a l'etranger sans impact direct en France
+  🔎 « Boise State » : 1 article(s) frais, le plus récent il y a 8.5 h (DAZN)
+  ⏭️  « Boise State » écarté : Sport universitaire americain sans interet en France
+  🔎 « Cancelo » : 1 article(s) frais, le plus récent il y a 1.8 h (Foot Mercato)
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  ⏭️  « Cancelo » écarté : Il s'agit d'un simple fait sportif passé.
+  🔎 « Raphinha » : 1 article(s) frais, le plus récent il y a 2.1 h (L'Équipe)
+  ⏭️  « Raphinha » écarté : trop secondaire (5/10)
+  🔎 « Adeyemi » : 1 article(s) frais, le plus récent il y a 1.4 h (Tribuna.com)
+  ⏭️  « Adeyemi » écarté : Information erronée, Adeyemi ne joue pas au Barça.
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  📖 1/2 articles lus en 0.3s (27 déjà en cache)
+  📄 7/29 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Ouest-France · The Block · CoinDesk · Blockworks
+  ⛔ text-embedding-004 n'existe pas sur ce compte — écarté pour la suite du run
+  ⛔ embedding-001 n'existe pas sur ce compte — écarté pour la suite du run
+  🧠 29 vecteurs calculés en 1 appel(s)
+  🧩 29 articles → 16 événement(s), dont 3 suivi(s) par 3 médias ou plus
+  🚨 Sujet chaud (breaking, 1 médias) : 16 morts dans l’explosion d’une usine d’armement e
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 48.0/100 = gravité 8/10 → 36 + frais 4.3h +2 + portée internationale +10
+  🌙 Sujet fort (score 48) mais nuit → il attendra le matin
+  ⚽ API football-data : 33 match(s) sur 48h, dont France : 0
+  🌙 Nuit : actualités normales suspendues (seules les alertes vitales passent)
+  → 29 articles à analyser...
+  → Rien à publier.
+
+  ── Bilan du cycle (46 s) ──
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         3. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         4. clé 1 × gemini-3.6-flash             🚫 quota
+         5. clé 1 × gemini-3-flash               ⛔ inexistant
+         6. clé 2 × gemini-3.5-flash-lite        🚫 quota
+         7. clé 2 × gemini-3.1-flash-lite        ✅
+         8. clé 2 × gemini-3.1-flash-lite        🚫 quota
+         9. clé 2 × gemini-3.6-flash             🚫 quota
+        10. clé 3 × gemini-3.5-flash-lite        ✅
+        11. clé 3 × gemini-3.5-flash-lite        ✅
+        12. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        13. clé 3 × gemini-3.1-flash-lite        ✅
+        14. clé 3 × gemini-3.1-flash-lite        ✅
+        15. clé 3 × gemini-3.1-flash-lite        ✅
+        16. clé 1 × gemini-embedding-001         🚫 quota
+        17. clé 1 × text-embedding-004           ⛔ inexistant
+        18. clé 1 × embedding-001                ⛔ inexistant
+        19. clé 2 × gemini-embedding-001         🚫 quota
+        20. clé 2 × text-embedding-004           ⛔ inexistant
+        21. clé 2 × embedding-001                ⛔ inexistant
+        22. clé 3 × gemini-embedding-001         🚫 quota
+        23. clé 3 × text-embedding-004           ⛔ inexistant
+        24. clé 3 × embedding-001                ⛔ inexistant
+        25. clé 4 × gemini-embedding-001         ✅
+        26. clé 3 × gemini-3.1-flash-lite        ✅
+        27. clé 3 × gemini-3.1-flash-lite        ✅
+     jamais essayé ce cycle : clé 2 × gemini-3-flash · clé 2 × gemini-2.5-flash-lite · clé 3 × gemini-3-flash · clé 3 × gemini-3.6-flash · clé 3 × gemini-2.5-flash-lite · clé 4 × gemini-3-flash · clé 4 × gemini-3.6-flash · clé 4 × gemini-2.5-flash-lite (+8)
+     clés Gemini : 5/5 disponible(s)
+     texte : 8/15 couple(s) clé+modèle disponible(s)
+        prochain : clé 3 × gemini-3.1-flash-lite
+     vecteurs : 2/5 couple(s) clé+modèle disponible(s)
+        prochain : clé 4 × gemini-embedding-001
+     vecteurs restants : gemini 001 0
+     modèles écartés (inexistants) : embedding-001, gemini-2.5-flash-lite, gemini-3-flash, text-embedding-004
+     jetons Gemini : 2,771 entrée · 261 sortie
+     ✅ aucun appel payant
