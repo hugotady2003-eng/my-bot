@@ -1,0 +1,80 @@
+
+[01:41] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : #ä»®é¢ã©ã¤ãã¼ãã¤ã¹, #precure, ããã¿ã³, Iowa, #ããããª
+  🔎 « Iowa » : 1 article(s) frais, le plus récent il y a 9.0 h (KarloBag.eu)
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  ⏭️  « Iowa » écarté : trop secondaire (2/10)
+  🔎 « Tennessee » : 1 article(s) frais, le plus récent il y a 10.9 h (Google Actualités)
+  ⏭️  « Tennessee » écarté : trop secondaire (4/10)
+  🌍 « deprem » : aucune reprise en français, source internationale retenue
+  🔎 « deprem » : 1 article(s) frais, le plus récent il y a 1.5 h (Cumhuriyet)
+  ✅ « deprem » retenu : Séisme de magnitude 5.7 survenu en Turquie. (6/10) (+1 au score)
+  📈 1 sujet(s) en tendance trouvé(s) dans l'actualité du jour : #Deprem
+  📖 33 articles, tous en cache
+  📄 7/33 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Ouest-France · The Block · CoinDesk · Blockworks
+  ⛔ text-embedding-004 n'existe pas sur ce compte — écarté pour la suite du run
+  ⛔ embedding-001 n'existe pas sur ce compte — écarté pour la suite du run
+  🧠 33 vecteurs calculés en 1 appel(s)
+  🧩 33 articles → 17 événement(s), dont 2 suivi(s) par 3 médias ou plus
+  🕒 Sujet chaud mais article ancien (8h) → pas de breaking sur du réchauffé → suivant
+  🚨 Sujet chaud (breaking, 10 médias) : 16 morts dans l’explosion d’une usine d’armement e
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧠 10 article(s) sur un autre sujet, écartés du dossier : Blockworks, CoinDesk, Cointelegraph, Decrypt, L'Express
+  🧮 Score 80.0/100 = gravité 8/10 → 36 + 10 médias +15 + frais 9.9h +1 + thème porteur +10 + portée mondiale +18
+  🌙 Sujet fort (score 80) mais nuit → il attendra le matin
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : Son dakika... Van'da 5.7 büyüklüğünde deprem!
+  ⚽ API football-data : 25 match(s) sur 48h, dont France : 0
+  🌙 Nuit : actualités normales suspendues (seules les alertes vitales passent)
+  → 33 articles à analyser...
+  → Rien à publier.
+
+  ── Bilan du cycle (42 s) ──
+     écartés : 1 sujet banal
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         3. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         4. clé 1 × gemini-3.6-flash             🚫 quota
+         5. clé 1 × gemini-3-flash               ⛔ inexistant
+         6. clé 2 × gemini-3.5-flash-lite        🚫 quota
+         7. clé 2 × gemini-3.1-flash-lite        🚫 quota
+         8. clé 2 × gemini-2.5-flash-lite        ⛔ inexistant
+         9. clé 2 × gemini-3.6-flash             🚫 quota
+        10. clé 2 × gemini-3-flash               ⛔ inexistant
+        11. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        12. clé 3 × gemini-3.1-flash-lite        ✅
+        13. clé 3 × gemini-3.1-flash-lite        ✅
+        14. clé 3 × gemini-3.1-flash-lite        ✅
+        15. clé 1 × gemini-embedding-001         🚫 quota
+        16. clé 1 × text-embedding-004           ⛔ inexistant
+        17. clé 1 × embedding-001                ⛔ inexistant
+        18. clé 2 × gemini-embedding-001         🚫 quota
+        19. clé 2 × text-embedding-004           ⛔ inexistant
+        20. clé 2 × embedding-001                ⛔ inexistant
+        21. clé 3 × gemini-embedding-001         🚫 quota
+        22. clé 3 × text-embedding-004           ⛔ inexistant
+        23. clé 3 × embedding-001                ⛔ inexistant
+        24. clé 4 × gemini-embedding-001         ✅
+        25. clé 3 × gemini-3.1-flash-lite        ✅
+        26. clé 3 × gemini-3.1-flash-lite        ✅
+     jamais essayé ce cycle : clé 3 × gemini-2.5-flash-lite · clé 3 × gemini-3-flash · clé 3 × gemini-3.6-flash · clé 4 × gemini-3.1-flash-lite · clé 4 × gemini-2.5-flash-lite · clé 4 × gemini-3-flash · clé 4 × gemini-3.5-flash-lite · clé 4 × gemini-3.6-flash (+6)
+     clés Gemini : 5/5 disponible(s)
+     texte : 8/15 couple(s) clé+modèle disponible(s)
+        prochain : clé 3 × gemini-3.1-flash-lite
+     vecteurs : 2/5 couple(s) clé+modèle disponible(s)
+        prochain : clé 4 × gemini-embedding-001
+     vecteurs restants : gemini 001 800
+     modèles écartés (inexistants) : embedding-001, gemini-2.5-flash-lite, gemini-3-flash, text-embedding-004
+     jetons Gemini : 2,884 entrée · 178 sortie
+     ✅ aucun appel payant
