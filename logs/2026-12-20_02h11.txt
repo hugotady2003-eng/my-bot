@@ -1,0 +1,93 @@
+
+[02:10] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : #ä»®é¢ã©ã¤ãã¼ãã¤ã¹, #precure, ããã¿ã³, Iowa, #ããããª
+  🔎 « Iowa » : 1 article(s) frais, le plus récent il y a 9.5 h (KarloBag.eu)
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  ⏭️  « Iowa » écarté : trop secondaire (2/10)
+  🔎 « Tennessee » : 1 article(s) frais, le plus récent il y a 11.4 h (Google Actualités)
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  ⏭️  « Tennessee » écarté : trop secondaire (4/10)
+  🌍 « deprem » : aucune reprise en français, source internationale retenue
+  🔎 « deprem » : 1 article(s) frais, le plus récent il y a 2.0 h (Cumhuriyet)
+  ✅ « deprem » retenu : Séisme de magnitude 5.7 survenu en Turquie. (6/10) (+1 au score)
+  📈 1 sujet(s) en tendance trouvé(s) dans l'actualité du jour : #Deprem
+  📖 1/1 articles lus en 0.1s (34 déjà en cache)
+  📄 7/35 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Ouest-France · The Block · CoinDesk · Blockworks
+  ⛔ text-embedding-004 n'existe pas sur ce compte — écarté pour la suite du run
+  ⛔ embedding-001 n'existe pas sur ce compte — écarté pour la suite du run
+  🧠 35 vecteurs calculés en 1 appel(s)
+  🧩 35 articles → 19 événement(s), dont 2 suivi(s) par 3 médias ou plus
+  🕒 Sujet chaud mais article ancien (9h) → pas de breaking sur du réchauffé → suivant
+  🚨 Sujet chaud (breaking, 10 médias) : 16 morts dans l’explosion d’une usine d’armement e
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧠 10 article(s) sur un autre sujet, écartés du dossier : Blockworks, Challenges, CoinDesk, Cointelegraph, Decrypt
+  🧮 Score 80.0/100 = gravité 8/10 → 36 + 10 médias +15 + frais 10.3h +1 + thème porteur +10 + portée mondiale +18
+  🔍 1 chiffre(s) confirmé(s) par plusieurs médias
+  🧩 7 affirmation(s) : 4 partagée(s) · 1 divergente(s) · 2 exclusive(s)
+      [2m] Des milliers de partisans de Benjamin Netanyahou ont manifesté à Tel-Aviv cont
+      [2m] Benjamin Netanyahou conteste la légitimité du gouvernement actuel en raison du
+      [2m] La manifestation a donné lieu à des affrontements avec la police et au blocage
+      [2m] Benjamin Netanyahou a déclaré qu'il se battrait à la Knesset et dans les rues 
+      [1m] ⚡exclusif Plus de 8 000 personnes ont participé à la manifestation.
+      [1m] La police a fait état de plus de vingt interpellations et vingt-neuf policiers
+         ↳ Sud Ouest : La police a annoncé que plusieurs dizaines de personnes ont été 
+         motif : Précision chiffrée différente selon la source ou le moment.
+      [1m] ⚡exclusif Benjamin Netanyahou s'est exprimé via une vidéo depuis un bâtiment voisin au l
+  🌙 Sujet fort (score 80) mais nuit → il attendra le matin
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : Son dakika... Van'da 5.7 büyüklüğünde deprem!
+  ⚽ API football-data : 25 match(s) sur 48h, dont France : 0
+  🌙 Nuit : actualités normales suspendues (seules les alertes vitales passent)
+  → 35 articles à analyser...
+  → Rien à publier.
+
+  ── Bilan du cycle (41 s) ──
+     écartés : 1 sujet banal
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         3. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         4. clé 1 × gemini-3.6-flash             🚫 quota
+         5. clé 1 × gemini-3-flash               ⛔ inexistant
+         6. clé 2 × gemini-3.5-flash-lite        🚫 quota
+         7. clé 2 × gemini-3.1-flash-lite        ✅
+         8. clé 2 × gemini-3.1-flash-lite        🚫 quota
+         9. clé 2 × gemini-3.6-flash             🚫 quota
+        10. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        11. clé 3 × gemini-3.1-flash-lite        ✅
+        12. clé 3 × gemini-3.1-flash-lite        ✅
+        13. clé 1 × gemini-embedding-001         🚫 quota
+        14. clé 1 × text-embedding-004           ⛔ inexistant
+        15. clé 1 × embedding-001                ⛔ inexistant
+        16. clé 2 × gemini-embedding-001         🚫 quota
+        17. clé 2 × text-embedding-004           ⛔ inexistant
+        18. clé 2 × embedding-001                ⛔ inexistant
+        19. clé 3 × gemini-embedding-001         🚫 quota
+        20. clé 3 × text-embedding-004           ⛔ inexistant
+        21. clé 3 × embedding-001                ⛔ inexistant
+        22. clé 4 × gemini-embedding-001         🚫 quota
+        23. clé 4 × text-embedding-004           ⛔ inexistant
+        24. clé 4 × embedding-001                ⛔ inexistant
+        25. clé 5 × gemini-embedding-001         ✅
+        26. clé 3 × gemini-3.1-flash-lite        ✅
+        27. clé 3 × gemini-3.1-flash-lite        ✅
+        28. clé 3 × gemini-3.1-flash-lite        ✅
+     jamais essayé ce cycle : clé 2 × gemini-3-flash · clé 2 × gemini-2.5-flash-lite · clé 3 × gemini-3-flash · clé 3 × gemini-2.5-flash-lite · clé 3 × gemini-3.6-flash · clé 4 × gemini-3-flash · clé 4 × gemini-3.1-flash-lite · clé 4 × gemini-2.5-flash-lite (+7)
+     clés Gemini : 5/5 disponible(s)
+     texte : 8/15 couple(s) clé+modèle disponible(s)
+        prochain : clé 3 × gemini-3.1-flash-lite
+     vecteurs : 1/5 couple(s) clé+modèle disponible(s)
+        prochain : clé 5 × gemini-embedding-001
+     vecteurs restants : gemini 001 800
+     modèles écartés (inexistants) : embedding-001, gemini-2.5-flash-lite, gemini-3-flash, text-embedding-004
+     jetons Gemini : 4,053 entrée · 821 sortie
+     ✅ aucun appel payant
