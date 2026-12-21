@@ -1,0 +1,256 @@
+
+[14:04] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  🧠 2 article(s) sur un autre sujet, écartés du dossier : France Info, Libération
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ pas de miniature RSS fournie par le flux
+  🖼️ Aucune vraie photo exploitable pour cet article
+  🖼️ Image libre trouvée sur Commons « Contrebande »
+  🖼️ Décryptage illustré par 1 image(s) différente(s) sur 6 plans
+  ⛔ gemini-3.1-flash-tts n'existe pas sur ce compte — écarté pour la suite du run
+  ⚠️ Voix de synthèse indisponible (modèle introuvable (models/gemini-3.1-flash-tts is not found for API v) → vidéo sans voix
+  ⚠️ Voix de synthèse indisponible (modèle introuvable (gemini-3.1-flash-tts, déjà constaté)) → vidéo sans voix
+  ⚠️ Voix de synthèse indisponible (modèle introuvable (gemini-3.1-flash-tts, déjà constaté)) → vidéo sans voix
+  ⚠️ Voix de synthèse indisponible (modèle introuvable (gemini-3.1-flash-tts, déjà constaté)) → vidéo sans voix
+  ⚠️ Voix de synthèse indisponible (modèle introuvable (gemini-3.1-flash-tts, déjà constaté)) → vidéo sans voix
+  🎞️ Montage : 6 plans, 32.0s
+  🎬 Carrousel vidéo (54s, 6 slides, sans son)
+  🚦 Vidéo TikTok NON VALIDÉE — 2 défaut(s) :
+     • PHRASE TROP LONGUE au plan 4 (245 car.)
+     • PHRASE TROP LONGUE au plan 5 (248 car.)
+  🚫 Défauts éditoriaux → version TikTok abandonnée ce jour
+  📤 Upload vidéo sur X...
+  ✅ Vidéo uploadée
+  ❌ Post X échoué : 402 Payment Required
+credits depleted
+  ❌ Post Facebook échoué : HTTP Error 400: Bad Request | détail : {"error":{"message":"Error validating access token: Session has expired on Tuesday, 21-Jul-26 10:00:00 PDT. The current time is Monday, 21-Dec-26 05:06:37 PST.","type":"OAuthException","code":190,"error_subcode":463,"fbtrace_id":"AqRkE3iAcOmVZ52tld-l2nv"}}
+  🛑 X n'a pas publié → le décryptage retentera au prochain run (contenu en cache)
+  ⏭️  Le Saviez-vous : « Origine du mot canular » n'explique pas vraiment → on ne publie pas
+  ❌ Sondage X échoué : 402 Payment Required
+credits depleted
+  ❌ Post Facebook échoué : HTTP Error 400: Bad Request | détail : {"error":{"message":"Error validating access token: Session has expired on Tuesday, 21-Jul-26 10:00:00 PDT. The current time is Monday, 21-Dec-26 05:07:00 PST.","type":"OAuthException","code":190,"error_subcode":463,"fbtrace_id":"A9ljfiX2AAlX7lsns6f55zH"}}
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : #CDTVã©ã¤ãã©ã¤ã, #ã¹ãã¨å°ãæ©ãã¯ãªã¹ãã¹, #å­¦ãã¹å¹´æ«ã©ãã©ãé ä¿¡, #ã¶ããçè£ãã¯ã¼, #ããªã¦ããªã³ç´åçªçµ
+  🌍 « ã¹ãã¨å°ãæ©ãã¯ãªã¹ãã¹ » : aucune reprise en français, source internationale retenue
+  ⛔ text-embedding-004 n'existe pas sur ce compte — écarté pour la suite du run
+  ⚠️ Embedding indisponible (modèle introuvable (models/text-embedding-004 is not found for API ver) → comparaison par mots-clés
+  ⛔ embedding-001 n'existe pas sur ce compte — écarté pour la suite du run
+  ⚠️ Embedding indisponible (modèle introuvable (models/embedding-001 is not found for API version ) → comparaison par mots-clés
+  💰 2 sujets chauds analysés en UN seul appel (au lieu de 2)
+  🕐 14h (Paris) — rythme journée (25-50 min · 0 publié(s), 16 restant(s) sur 10.0 h) : 25-50 min
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  📖 14/15 articles lus en 1.7s (22 déjà en cache)
+  📄 5/38 article(s) sans corps lisible → recoupement sur titre et résumé seuls : The Block · Libération · Sciences et Avenir · Blockworks
+  🧠 37 vecteurs calculés en 1 appel(s)
+  🧩 38 articles → 21 événement(s), dont 1 suivi(s) par 3 médias ou plus
+  🚨 Sujet chaud (breaking, 1 médias) : "Absolument catastrophique" : le ministre des Affa
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 69.0/100 = gravité 8/10 → 36 + frais 1.3h +8 + thème porteur +10 + primeur +5 + portée internationale +10
+  🕒 Âge de l'article : 1.3h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  👁️ Image écartée : Personne différente
+  ⚠️ Fetch image: HTTP Error 404: Not Found
+  ⚠️ Fetch image: HTTP Error 404: Not Found
+  ⚠️ Fetch image: HTTP Error 404: Not Found
+  ⚠️ Fetch image: HTTP Error 404: Not Found
+  🖼️🤝 Image récupérée chez un média jumeau (La Tribune) — même sujet
+  📺 Bandeau d'information détecté sur l'image → écartée
+  ⚠️ gemini-2.5-flash-image indisponible (quota image épuisé)
+  ⚠️ gemini-3.1-flash-image indisponible (quota image épuisé)
+  🗓️ Aucun modèle d'image disponible → génération suspendue jusqu'à demain
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 1 médias) : OpenAI shuts down AI model after it created virtua
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 60.0/100 = gravité 8/10 → 36 + frais 2.8h +4 + thème porteur +10 + portée internationale +10
+  🕒 Âge de l'article : 2.8h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✂️ Tweet resserré localement (216 → 154 car.)
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : tech:1
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  ⚪ Écarté (-5, pénalisé par « \b(?:météo ») : La circulation ferroviaire sur le pont de Crimée a é
+  🚨 Sujet chaud (breaking, 2 médias) : Ultra-droite, djihadisme, nihilisme, poison… Ce qu
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 89.0/100 = gravité 8/10 → 36 + 2 médias +4 + frais 2.1h +4 + thème porteur +10 + ⚡ attentat → plancher 89
+  🧩 6 affirmation(s) : 2 partagée(s) · 0 divergente(s) · 4 exclusive(s)
+      [2m] Deux jeunes de 17 et 18 ans ont été mis en examen et écroués pour un projet d'
+      [2m] Le projet d'attentat visait notamment le siège parisien de La France insoumise
+      [1m] ⚡exclusif Les suspects sont rattachés à l'ultradroite tout en présentant une fascination
+      [1m] ⚡exclusif L'enquête préliminaire a été ouverte par le Pnat le 17 septembre et les suspec
+      [1m] ⚡exclusif Le plus jeune des suspects a ouvert le feu avec une carabine à plomb lors de s
+      [1m] ⚡exclusif Les suspects contestent les faits qui leur sont reprochés.
+  🕒 Âge de l'article : 4.2h (frais ✅)
+  🔎 2 défaut(s) détecté(s) → une seule régénération
+     • ERREUR FACTUELLE
+     • LIGNE TROP LONGUE
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 2 médias) : Projet d’attentat contre LFI : le symptôme d’une n
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 89.0/100 = gravité 7/10 → 32 + 2 médias +4 + frais 2.1h +4 + thème porteur +10 + ⚡ attentat → plancher 89
+  🧩 6 affirmation(s) : 2 partagée(s) · 0 divergente(s) · 4 exclusive(s)
+      [2m] Deux jeunes de 17 et 18 ans ont été mis en examen et écroués pour un projet d'
+      [1m] ⚡exclusif Ce projet terroriste illustre l'émergence de nouvelles mouvances caractérisées
+      [1m] ⚡exclusif L'enquête a été ouverte par le Pnat le 17 septembre et les suspects ont été in
+      [1m] ⚡exclusif Le plus jeune des suspects a ouvert le feu avec une carabine à plomb lors de s
+      [1m] ⚡exclusif Les suspects contestent les faits qui leur sont reprochés.
+      [2m] Les cibles envisagées par les suspects incluaient également des médias d'extrê
+  🕒 Âge de l'article : 0.1h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 2 médias) : Affaire Nvidia: alors que le Sénat américain durci
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧠 1 article(s) sur un autre sujet, écartés du dossier : Blockworks
+  🧮 Score 41.5/100 = gravité 7/10 → 32 + 2 médias +4 + ancien 4176h -12 + portée mondiale +18
+  → Sujet chaud pas assez fort (score 42) → suivant
+  🚨 Sujet chaud (breaking, 1 médias) : Emmanuel Macron au Liban pour fêter Noël avec les 
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 73.5/100 = gravité 7/10 → 32 + frais 0.3h +16 + primeur absolue +8 + portée mondiale +18
+  🕒 Âge de l'article : 0.3h (frais ✅)
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✂️ Tweet resserré localement (178 → 146 car.)
+  ⚠️ Fetch image: HTTP Error 404: Not Found
+  ⚠️ Fetch image: HTTP Error 404: Not Found
+  ⚠️ Fetch image: HTTP Error 404: Not Found
+  ⚠️ Fetch image: HTTP Error 404: Not Found
+  🖼️🤝 Image récupérée chez un média jumeau (La Tribune) — même sujet
+  📺 Bandeau d'information détecté sur l'image → écartée
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  ⚽ API football-data : 4 match(s) sur 48h, dont France : 0
+  → 38 articles à analyser...
+  ♻️ 9/10 [world] (déjà analysé, cache) : Attentat déjoué contre LFI : «sidérée», Manon Aubr
+  ♻️ 6/10 [world] (déjà analysé, cache) : Réarmement européen : le Royaume-Uni veut fédérer 
+  ♻️ 7/10 [tech] (déjà analysé, cache) : Affaire Nvidia: alors que le Sénat américain durci
+  ♻️ 7/10 [world] (déjà analysé, cache) : Emmanuel Macron au Liban pour fêter Noël avec les 
+  ♻️ 7/10 [world] (déjà analysé, cache) : La circulation ferroviaire sur le pont de Crimée a
+  ♻️ 8/10 [world] (déjà analysé, cache) : Ultra-droite, djihadisme, nihilisme, poison… Ce qu
+  ♻️ 7/10 [world] (déjà analysé, cache) : Projet d’attentat contre LFI : le symptôme d’une n
+  ♻️ 8/10 [world] (déjà analysé, cache) : "Absolument catastrophique" : le ministre des Affa
+  ♻️ 7/10 [world] (déjà analysé, cache) : Liban, Cisjordanie, Eisenkot… Que faut-il retenir 
+  ♻️ 7/10 [ai] (déjà analysé, cache) : « Le feu brûle déjà » : le patron de Microsoft adm
+  ♻️ 6/10 [tech] (déjà analysé, cache) : Deezer lance son filtre anti-IA
+  ♻️ 6/10 [ai] (déjà analysé, cache) : L'intelligence artificielle menace les premiers éc
+  ♻️ 8/10 [gta6] (déjà analysé, cache) : GTA 6 interdit de streaming en Chine après une con
+  ♻️ 8/10 [ai] (déjà analysé, cache) : OpenAI shuts down AI model after it created virtua
+  ♻️ 8/10 [ai] (déjà analysé, cache) : OpenAI shuts down experimental model after agents 
+  ♻️ 8/10 [world] (déjà analysé, cache) : Rubio confirms U.S. is not close to resolving Iran
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Hong Kong tells crypto brokers to halt withdrawals
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : US Senate confirms four new SEC, CFTC commissioner
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Ethereum OG moves $152 million in ETH after six ye
+  ♻️ 7/10 [ai] (déjà analysé, cache) : OpenAI AI Agents Held a 'Wedding' and Trained a 'D
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Venezuela’s sanctions are stablecoins’ proof of co
+  ♻️ 7/10 [ai] (déjà analysé, cache) : Introducing GPT-Live-1.2 with full-duplex video
+  ♻️ 7/10 [gaming] (déjà analysé, cache) : We’re getting a Halo movie and Warcraft TV series
+  ♻️ 8/10 [ai] (déjà analysé, cache) : OpenAI says an experimental AI model unexpectedly 
+  🧠 Batch analyse de 14 articles...
+  📉 4/10: 19 décembre: "Ça a été un samedi noir" pour les commerç
+  📉 2/10: "Le grand retour du clientélisme" : l'accès aux crèches
+  🌍 7/10 sans portée internationale : Comme Gisèle Pelicot, Joanne Young renonce à l’ano
+  📉 4/10: « Le retraite ? Je n’arrive pas à l’imaginer » : Marvel
+  📉 3/10: Linux 7.4 : HDMI 2.1 sur AMD, manettes Switch 2 et Stea
+  📉 3/10: "Un épisode final pour dire au revoir" : Mimie Mathy pr
+  ⏩ Doublon: « Le retraite ? Je n’arrive pas à l’imaginer » : Marvel
+  📉 2/10: Depuis 26 ans, la mère de Vanessa Paradis dirige cette 
+  📉 3/10: Le diesel, c’est fini : les automobilistes l’ignorent m
+  📉 3/10: Mauvaise nouvelle pour les automobilistes, ce dispositi
+  ✅ 6/10 [gaming] large: GTA 6 : la chanson de Real Dimez reprend officie
+  🌍 7/10 sans portée internationale : Game and watch - Le film The Legend of Zelda se mo
+  📉 2/10: India vs Sri Lanka T20 cricket series: Schedule, time, 
+  ✅ 8/10 [crypto] large: Saylor says cracking Bitcoin keys takes 4 quadri
+  🏁 Classement final (score · médias · âge) :
+     10/10 · 1 média(s) · 0.7h — Attentat déjoué contre LFI : «sidérée», Mano
+     10/10 · 4 média(s) · 0.7h — OpenAI shuts down experimental model after a
+     9/10 · 2 média(s) · 0.3h — Emmanuel Macron au Liban pour fêter Noël ave
+     9/10 · 2 média(s) · 0.1h — Projet d’attentat contre LFI : le symptôme d
+     9/10 · 1 média(s) · 0.1h — Saylor says cracking Bitcoin keys takes 4 qu
+  ✂️ Éphéméride resserré (241 → 118 car.)
+  ⚠️ Histoire échouée : 'histoire'
+  → 1 sélectionné(s) [world]
+  🧠 12 article(s) sur un autre sujet, écartés du dossier : Begeek, CNBC, France Info, Gamekult, La Dépêche
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✂️ Tweet resserré localement (175 → 124 car.)
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ pas de miniature RSS fournie par le flux
+  👤 Photo de Manon Aubry (Wikipedia)
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : sobre:1
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  🕒 Âge de l'article à la publication : 0.7h (frais ✅)
+  📤 Upload vidéo sur X...
+  ✅ Vidéo uploadée
+  ❌ Post X échoué : 402 Payment Required
+credits depleted
+  ⚠️ Vidéo FB échouée : HTTP Error 400: Bad Request → fallback photo
+  ❌ Post Facebook échoué : HTTP Error 400: Bad Request | détail : {"error":{"message":"Error validating access token: Session has expired on Tuesday, 21-Jul-26 10:00:00 PDT. The current time is Monday, 21-Dec-26 05:09:59 PST.","type":"OAuthException","code":190,"error_subcode":463,"fbtrace_id":"AJedQ4y-7zOdN3lZLo5j1Dn"}}
+  ⏸️ Instagram en pause (anti-blocage : min 90 min entre posts)
+  ⚠️ Aucune plateforme n'a publié — sujet NON consommé, réessai au prochain run : Attentat déjoué contre LFI : «sidérée», Manon Aubry réc
+
+  ── Bilan du cycle (320 s) ──
+     écartés : 2 sans portée internationale · 1 sujet banal
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         3. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         4. clé 1 × gemini-3.6-flash             🚫 quota
+         5. clé 1 × gemini-3-flash               ⛔ inexistant
+         6. clé 2 × gemini-3.5-flash-lite        ✅
+         7. clé 2 × gemini-3.5-flash-lite        ✅
+         8. clé 2 × gemini-3.5-flash-lite        ✅
+         9. clé 2 × gemini-3.5-flash-lite        ✅
+        10. clé 2 × gemini-3.5-flash-lite        ✅
+        11. clé 2 × gemini-3.5-flash-lite        ✅
+        12. clé 1 × gemini-embedding-001         🚫 quota
+        13. clé 2 × gemini-embedding-001         ✅
+        14. clé 2 × gemini-3.5-flash-lite        ✅
+        15. clé 2 × gemini-3.5-flash-lite        ✅
+        16. clé 2 × gemini-3.5-flash-lite        ✅
+        17. clé 2 × gemini-3.5-flash-lite        ✅
+        18. clé 2 × gemini-3.5-flash-lite        ✅
+        19. clé 2 × gemini-3.5-flash-lite        ✅
+        20. clé 2 × gemini-3.5-flash-lite        ✅
+        21. clé 2 × gemini-3.5-flash-lite        ✅
+        22. clé 2 × gemini-3.5-flash-lite        ✅
+        23. clé 2 × gemini-3.5-flash-lite        ✅
+        24. clé 2 × gemini-3.5-flash-lite        ✅
+        25. clé 2 × gemini-3.5-flash-lite        ✅
+        26. clé 2 × gemini-3.5-flash-lite        ✅
+        27. clé 2 × gemini-3.5-flash-lite        ✅
+        28. clé 2 × gemini-3.5-flash-lite        ✅
+        29. clé 2 × gemini-3.5-flash-lite        ✅
+        30. clé 2 × gemini-3.5-flash-lite        ✅
+        31. clé 2 × gemini-3.5-flash-lite        ✅
+        32. clé 2 × gemini-3.5-flash-lite        ✅
+        33. clé 2 × gemini-3.5-flash-lite        🚫 quota
+        34. clé 2 × gemini-3.1-flash-lite        ✅
+        35. clé 2 × gemini-3.1-flash-lite        ✅
+        36. clé 2 × gemini-3.1-flash-lite        ✅
+        37. clé 2 × gemini-3.1-flash-lite        ✅
+        38. clé 2 × gemini-3.1-flash-lite        ✅
+        39. clé 2 × gemini-3.1-flash-lite        ✅
+        40. clé 2 × gemini-3.1-flash-lite        ✅
+     jamais essayé ce cycle : clé 2 × gemini-3.6-flash · clé 2 × gemini-2.5-flash-lite · clé 2 × gemini-3-flash · clé 3 × gemini-3.6-flash · clé 3 × gemini-embedding-001 · clé 3 × gemini-3.5-flash-lite · clé 3 × gemini-2.5-flash-lite · clé 3 × gemini-3.1-flash-lite (+13)
+     clés Gemini : 5/5 disponible(s)
+     texte : 11/15 couple(s) clé+modèle disponible(s)
+        prochain : clé 2 × gemini-3.1-flash-lite
+     vecteurs : 4/5 couple(s) clé+modèle disponible(s)
+        prochain : clé 2 × gemini-embedding-001
+     vecteurs restants : gemini 001 0
+     modèles écartés (inexistants) : embedding-001, gemini-2.5-flash-lite, gemini-3-flash, gemini-3.1-flash-tts, text-embedding-004
+     jetons Gemini : 102,279 entrée · 4,232 sortie
+     ✅ aucun appel payant
