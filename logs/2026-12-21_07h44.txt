@@ -1,0 +1,154 @@
+
+[07:41] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : ã°ã©ãã«, #FinalLaGranja, Vikings, Lions, Frankie Valli
+  🔎 « Vikings » : 1 article(s) frais, le plus récent il y a 0.2 h (Le Parisien)
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  ⏭️  « Vikings » écarté : Il s'agit d'une attraction touristique culturelle.
+  🔎 « Lions » : 1 article(s) frais, le plus récent il y a 2.5 h (ladepeche.fr)
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 4 → couple suivant
+  ⏭️  « Lions » écarté : Action locale mineure du Lions-Club
+  🌍 « æ±ããç¦ç®±2027 » : aucune reprise en français, source internationale retenue
+  📈 2 sujet(s) en tendance trouvé(s) dans l'actualité du jour : #FrankieValli, #TheFourSeasons
+  🕐 7h (Paris) — rythme journée (41-86 min · 0 publié(s), 16 restant(s) sur 17.0 h) : 41-86 min
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  📖 3/4 articles lus en 0.3s (40 déjà en cache)
+  📄 8/44 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Ouest-France · Libération · The Block · Blockworks
+  ⛔ text-embedding-004 n'existe pas sur ce compte — écarté pour la suite du run
+  ⛔ embedding-001 n'existe pas sur ce compte — écarté pour la suite du run
+  🛑 Aucun couple clé+modèle disponible pour les vecteurs (0 restant(s))
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 5 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 5 → couple suivant
+  ⚠️ gemini-3.6-flash (clé 5) : Expecting value: line 1 column 1 (char 0) → couple suivant
+  ⚠️ gemini-3.6-flash (clé 5) : 'parts' → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 5 → couple suivant
+  🧩 44 articles → 44 événement(s)
+  🚨 Sujet chaud (breaking, 1 médias) : Frankie Valli, crooner des Four Seasons et chanteu
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 60.0/100 = gravité 8/10 → 36 + frais 0.3h +16 + primeur absolue +8
+  🕒 Âge de l'article : 0.3h (frais ✅)
+  🛑 Hommage non vérifiable (Error code: 400 - {'type': 'error', 'error':) — traité en actualité normale
+  ↩️ Hommage non confirmé → actualité normale [world]
+  ❌ Breaking échoué : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiERCp3PwBGFyPCRLURpu'}
+  ⚪ Écarté (-2, pénalisé par « comment  ») : <strong></strong>Livret A : sans attendre la hausse 
+  🚨 Sujet chaud (breaking, 1 médias) : OpenAI shuts down experimental model after agents 
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 58.0/100 = gravité 8/10 → 36 + frais 5.1h +2 + thème porteur +10 + portée internationale +10
+  🕒 Âge de l'article : 5.1h (frais ✅)
+  ❌ Publication sujet chaud échouée : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiERD4CCT8MbLKnPXg8WX'}
+  🚨 Sujet chaud (breaking, 1 médias) : Guerre en Ukraine : au moins 33 Français ont été t
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 79.5/100 = gravité 9/10 → 40 + frais 0.7h +13 + primeur absolue +8 + portée mondiale +18
+  🕒 Âge de l'article : 0.7h (frais ✅)
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  ❌ Breaking échoué : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiERDK6PbR5arCFqJRMeF'}
+  🕒 Sujet chaud mais article ancien (12h) → pas de breaking sur du réchauffé → suivant
+  🚨 Sujet chaud (breaking, 1 médias) : Frankie Valli, notamment connu pour "Can’t take my
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 44.5/100 = gravité 7/10 → 32 + frais 1.8h +8 + primeur +5
+  → Sujet chaud pas assez fort (score 44) → suivant
+  ⚽ API football-data : 4 match(s) sur 48h, dont France : 0
+  → 44 articles à analyser...
+  ♻️ 9/10 [world] (déjà analysé, cache) : Guerre en Ukraine : au moins 33 Français ont été t
+  ♻️ 7/10 [ai] (déjà analysé, cache) : Guerre en Ukraine : comment la Russie détourne Cha
+  ♻️ 8/10 [sports] (déjà analysé, cache) : Euro de hand : « Elles sont monstrueuses »… Commen
+  ♻️ 8/10 [world] (déjà analysé, cache) : Frankie Valli, crooner des Four Seasons et chanteu
+  ♻️ 7/10 [world] (déjà analysé, cache) : Liban, Cisjordanie, Eisenkot… Que faut-il retenir 
+  ♻️ 7/10 [space] (déjà analysé, cache) : SpaceX va tenter d’attraper les 2 étages de la fus
+  ♻️ 7/10 [world] (déjà analysé, cache) : Frankie Valli, notamment connu pour "Can’t take my
+  ♻️ 9/10 [world] (déjà analysé, cache) : Fresh strikes on Putin's Crimean Bridge halt rail 
+  ♻️ 9/10 [world] (déjà analysé, cache) : Egypt to train new police force in Gaza after deal
+  ♻️ 7/10 [ai] (déjà analysé, cache) : Chat GPT-6.3 Astra: Has AI killed privacy forever?
+  ♻️ 8/10 [world] (déjà analysé, cache) : Rubio confirms U.S. is not close to resolving Iran
+  ♻️ 8/10 [ai] (déjà analysé, cache) : OpenAI shuts down experimental model after agents 
+  ♻️ 6/10 [tech] (déjà analysé, cache) : Senate approves AI chip export control bills amid 
+  ♻️ 7/10 [ai] (déjà analysé, cache) : Microsoft CEO warns AI risks tipping the scales in
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Attacker mints two septillion fake DOGE on doge.ga
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Bitcoin developers clash over Hashstone quantum up
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : North Korea Can Drain a Crypto Exchange in Minutes
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Base and Arbitrum Race to Quantum-Proof Your Crypt
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Crypto Thefts Topped a Record $10 Billion in 2026—
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Venezuela’s sanctions are stablecoins’ proof of co
+  ♻️ 7/10 [ai] (déjà analysé, cache) : Introducing GPT-Live-1.2 with full-duplex video
+  ♻️ 8/10 [ai] (déjà analysé, cache) : OpenAI says an experimental AI model unexpectedly 
+  ♻️ 7/10 [tech] (déjà analysé, cache) : Bought one of these iPhones? You have until Monday
+  🎯 Pré-classement : 1 articles écartés, les 20 plus prometteurs partent en analyse
+  🧠 Batch analyse de 19 articles...
+  ❌ Batch analyse: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiERDgz297CD7FeA2NqCu'}
+  🏁 Classement final (score · médias · âge) :
+     10/10 · 5 média(s) · 0.4h — Frankie Valli, crooner des Four Seasons et c
+     10/10 · 1 média(s) · 0.2h — Fresh strikes on Putin's Crimean Bridge halt
+     10/10 · 2 média(s) · 0.7h — Guerre en Ukraine : au moins 33 Français ont
+     10/10 · 5 média(s) · 1.8h — Frankie Valli, notamment connu pour "Can’t t
+     10/10 · 2 média(s) · 5.1h — OpenAI shuts down experimental model after a
+  ⚠️ Histoire échouée : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiERE2VHYfUrBCV5wWoKF'}
+  → 1 sélectionné(s) [world]
+  ✅ Décès CONFIRMÉ sur Wikipedia (Frankie Valli) → hommage
+  ❌ Envoi 'Frankie Valli, crooner des Four Seasons ': Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiEREHXugksm2g7UqfwfY'}
+
+  ── Bilan du cycle (170 s) ──
+     écartés : 1 hommage refusé · 1 sujet banal
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        ✅
+         3. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         4. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         5. clé 1 × gemini-3.6-flash             🚫 quota
+         6. clé 1 × gemini-3-flash               ⛔ inexistant
+         7. clé 2 × gemini-3.5-flash-lite        🚫 quota
+         8. clé 2 × gemini-3.1-flash-lite        🚫 quota
+         9. clé 2 × gemini-2.5-flash-lite        ⛔ inexistant
+        10. clé 2 × gemini-3.6-flash             🚫 quota
+        11. clé 2 × gemini-3-flash               ⛔ inexistant
+        12. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        13. clé 3 × gemini-3.1-flash-lite        🚫 quota
+        14. clé 3 × gemini-2.5-flash-lite        ⛔ inexistant
+        15. clé 3 × gemini-3.6-flash             🚫 quota
+        16. clé 3 × gemini-3-flash               ⛔ inexistant
+        17. clé 4 × gemini-3.5-flash-lite        🚫 quota
+        18. clé 4 × gemini-3.1-flash-lite        🚫 quota
+        19. clé 4 × gemini-2.5-flash-lite        ⛔ inexistant
+        20. clé 4 × gemini-3.6-flash             🚫 quota
+        21. clé 4 × gemini-3-flash               ⛔ inexistant
+        22. clé 5 × gemini-3.5-flash-lite        ✅
+        23. clé 1 × gemini-embedding-001         🚫 quota
+        24. clé 1 × text-embedding-004           ⛔ inexistant
+        25. clé 1 × embedding-001                ⛔ inexistant
+        26. clé 2 × gemini-embedding-001         🚫 quota
+        27. clé 2 × text-embedding-004           ⛔ inexistant
+        28. clé 2 × embedding-001                ⛔ inexistant
+        29. clé 3 × gemini-embedding-001         🚫 quota
+        30. clé 3 × text-embedding-004           ⛔ inexistant
+        31. clé 3 × embedding-001                ⛔ inexistant
+        32. clé 4 × gemini-embedding-001         🚫 quota
+        33. clé 4 × text-embedding-004           ⛔ inexistant
+        34. clé 4 × embedding-001                ⛔ inexistant
+        35. clé 5 × gemini-embedding-001         🚫 quota
+        36. clé 5 × text-embedding-004           ⛔ inexistant
+        37. clé 5 × embedding-001                ⛔ inexistant
+        38. clé 5 × gemini-3.5-flash-lite        🚫 quota
+        39. clé 5 × gemini-3.1-flash-lite        ✅
+        40. clé 5 × gemini-3.1-flash-lite        🚫 quota
+        … et 3 autres
+     jamais essayé ce cycle : clé 5 × gemini-3-flash · clé 5 × gemini-2.5-flash-lite
+     clés Gemini : 5/5 disponible(s)
+     texte : 0/15 couple(s) clé+modèle disponible(s)
+     vecteurs : 0/5 couple(s) clé+modèle disponible(s)
+     vecteurs restants : gemini 001 791
+     modèles écartés (inexistants) : embedding-001, gemini-2.5-flash-lite, gemini-3-flash, text-embedding-004
+     jetons Gemini : 1,385 entrée · 69 sortie
+     ⚠️ 15 appel(s) payés chez Claude (le gratuit n'a pas suffi)
