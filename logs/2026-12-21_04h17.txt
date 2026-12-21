@@ -1,0 +1,105 @@
+
+[04:16] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : Broncos, Cowboys, #XuxaNoMultishow, Tevez, Bo Nix
+  🔎 « Broncos » : 1 article(s) frais, le plus récent il y a 5.5 h (DAZN)
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 4 → couple suivant
+  ⚠️ gemini-3.6-flash (clé 4) : Expecting property name enclosed in double quotes: line 1 co → couple suivant
+  ⏭️  « Broncos » écarté : trop secondaire (2/10)
+  🔎 « Cowboys » : 1 article(s) frais, le plus récent il y a 0.9 h (KarloBag.eu)
+  🚫 gemini-3.6-flash épuisé sur la clé 4 → couple suivant
+  ⏭️  « Cowboys » écarté : Match de sport étranger sans enjeu français
+  🔎 « Tevez » : 1 article(s) frais, le plus récent il y a 0.6 h (Vietnam.vn)
+  ⏭️  « Tevez » écarté : Match d'adieu ancien sans actualité française marquante.
+  🔎 « Bo Nix » : 1 article(s) frais, le plus récent il y a 5.5 h (DAZN)
+  ⏭️  « Bo Nix » écarté : trop secondaire (2/10)
+  🔎 « Vikings » : 1 article(s) frais, le plus récent il y a 1.9 h (Eurosport)
+  ⏭️  « Vikings » écarté : Sport US mineur pour le public français
+  🔎 « Messi » : 1 article(s) frais, le plus récent il y a 7.0 h (Journal des Femmes)
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 5 → couple suivant
+  ⏭️  « Messi » écarté : trop secondaire (3/10)
+  📖 49 articles, tous en cache
+  📄 9/49 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Ouest-France · CoinDesk · The Block · Libération · Blockworks
+  ⛔ text-embedding-004 n'existe pas sur ce compte — écarté pour la suite du run
+  ⛔ embedding-001 n'existe pas sur ce compte — écarté pour la suite du run
+  🛑 Aucun couple clé+modèle disponible pour les vecteurs (0 restant(s))
+  🧠 Même événement (jugé) : « Menace russe : Poutine passe à la vite… »
+  🧠 Même événement (jugé) : « L'équipe de France sacrée championne d… »
+  🧠 Même événement (jugé) : « Euro de hand : « Elles sont monstrueus… »
+  🧠 Même événement (jugé) : « Projet d’attentat contre LFI déjoué : … »
+  🧩 49 articles → 45 événement(s), dont 1 suivi(s) par 3 médias ou plus
+  🕒 Sujet chaud mais article ancien (8h) → pas de breaking sur du réchauffé → suivant
+  🕒 Sujet chaud mais article ancien (7h) → pas de breaking sur du réchauffé → suivant
+  🕒 Sujet chaud mais article ancien (10h) → pas de breaking sur du réchauffé → suivant
+  🕒 Sujet chaud mais article ancien (11h) → pas de breaking sur du réchauffé → suivant
+  ⚽ API football-data : 4 match(s) sur 48h, dont France : 0
+  🌙 Nuit : actualités normales suspendues (seules les alertes vitales passent)
+  → 49 articles à analyser...
+  → Rien à publier.
+
+  ── Bilan du cycle (69 s) ──
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         3. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         4. clé 1 × gemini-3.6-flash             🚫 quota
+         5. clé 1 × gemini-3-flash               ⛔ inexistant
+         6. clé 2 × gemini-3.5-flash-lite        🚫 quota
+         7. clé 2 × gemini-3.1-flash-lite        🚫 quota
+         8. clé 2 × gemini-2.5-flash-lite        ⛔ inexistant
+         9. clé 2 × gemini-3.6-flash             🚫 quota
+        10. clé 2 × gemini-3-flash               ⛔ inexistant
+        11. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        12. clé 3 × gemini-3.1-flash-lite        🚫 quota
+        13. clé 3 × gemini-2.5-flash-lite        ⛔ inexistant
+        14. clé 3 × gemini-3.6-flash             🚫 quota
+        15. clé 3 × gemini-3-flash               ⛔ inexistant
+        16. clé 4 × gemini-3.5-flash-lite        🚫 quota
+        17. clé 4 × gemini-3.1-flash-lite        🚫 quota
+        18. clé 4 × gemini-2.5-flash-lite        ⛔ inexistant
+        19. clé 4 × gemini-3.6-flash             ⚠️ Expecting property nam
+        20. clé 4 × gemini-3-flash               ⛔ inexistant
+        21. clé 5 × gemini-3.5-flash-lite        ✅
+        22. clé 4 × gemini-3.6-flash             🚫 quota
+        23. clé 5 × gemini-3.5-flash-lite        ✅
+        24. clé 5 × gemini-3.5-flash-lite        ✅
+        25. clé 5 × gemini-3.5-flash-lite        ✅
+        26. clé 5 × gemini-3.5-flash-lite        ✅
+        27. clé 5 × gemini-3.5-flash-lite        🚫 quota
+        28. clé 5 × gemini-3.1-flash-lite        ✅
+        29. clé 1 × gemini-embedding-001         🚫 quota
+        30. clé 1 × text-embedding-004           ⛔ inexistant
+        31. clé 1 × embedding-001                ⛔ inexistant
+        32. clé 2 × gemini-embedding-001         🚫 quota
+        33. clé 2 × text-embedding-004           ⛔ inexistant
+        34. clé 2 × embedding-001                ⛔ inexistant
+        35. clé 3 × gemini-embedding-001         🚫 quota
+        36. clé 3 × text-embedding-004           ⛔ inexistant
+        37. clé 3 × embedding-001                ⛔ inexistant
+        38. clé 4 × gemini-embedding-001         🚫 quota
+        39. clé 4 × text-embedding-004           ⛔ inexistant
+        40. clé 4 × embedding-001                ⛔ inexistant
+        … et 10 autres
+     jamais essayé ce cycle : clé 5 × gemini-3-flash · clé 5 × gemini-2.5-flash-lite · clé 5 × gemini-3.6-flash
+     clés Gemini : 5/5 disponible(s)
+     texte : 2/15 couple(s) clé+modèle disponible(s)
+        prochain : clé 5 × gemini-3.1-flash-lite
+     vecteurs : 0/5 couple(s) clé+modèle disponible(s)
+     vecteurs restants : gemini 001 799
+     modèles écartés (inexistants) : embedding-001, gemini-2.5-flash-lite, gemini-3-flash, text-embedding-004
+     jetons Gemini : 4,183 entrée · 299 sortie
+     ✅ aucun appel payant
