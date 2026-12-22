@@ -1,0 +1,198 @@
+
+[11:05] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🧠 2 article(s) sur un autre sujet, écartés du dossier : Libération, Sud Ouest
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ pas de miniature RSS fournie par le flux
+  🖼️ Aucune vraie photo exploitable pour cet article
+  🖼️ Image libre trouvée sur Commons « Guerre »
+  🖼️ Image libre trouvée sur Commons « situation »
+  🖼️ Décryptage illustré par 2 image(s) différente(s) sur 6 plans
+  ⛔ gemini-3.1-flash-tts n'existe pas sur ce compte — écarté pour la suite du run
+  ⚠️ Voix de synthèse indisponible (modèle introuvable (models/gemini-3.1-flash-tts is not found for API v) → vidéo sans voix
+  ⚠️ Voix de synthèse indisponible (modèle introuvable (gemini-3.1-flash-tts, déjà constaté)) → vidéo sans voix
+  ⚠️ Voix de synthèse indisponible (modèle introuvable (gemini-3.1-flash-tts, déjà constaté)) → vidéo sans voix
+  ⚠️ Voix de synthèse indisponible (modèle introuvable (gemini-3.1-flash-tts, déjà constaté)) → vidéo sans voix
+  ⚠️ Voix de synthèse indisponible (modèle introuvable (gemini-3.1-flash-tts, déjà constaté)) → vidéo sans voix
+  🎞️ Montage : 6 plans, 32.4s
+  🎬 Carrousel vidéo (55s, 6 slides, sans son)
+  🚦 Vidéo TikTok NON VALIDÉE — 3 défaut(s) :
+     • PHRASE TROP LONGUE au plan 3 (260 car.)
+     • PHRASE TROP LONGUE au plan 4 (256 car.)
+     • PHRASE TROP LONGUE au plan 5 (258 car.)
+  🚫 Défauts éditoriaux → version TikTok abandonnée ce jour
+  📤 Upload vidéo sur X...
+  ⚠️ Upload vidéo échoué : 502 Bad Gateway → fallback image
+  ❌ Post X échoué : 402 Payment Required
+credits depleted
+  ❌ Post Facebook échoué : HTTP Error 400: Bad Request | détail : {"error":{"message":"Error validating access token: Session has expired on Tuesday, 21-Jul-26 10:00:00 PDT. The current time is Tuesday, 22-Dec-26 02:09:24 PST.","type":"OAuthException","code":190,"error_subcode":463,"fbtrace_id":"ArCV5i3KIHch-pZQFxOdn_t"}}
+  🛑 X n'a pas publié → le décryptage retentera au prochain run (contenu en cache)
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  ⚠️ gemini-2.5-flash-image indisponible (quota image épuisé)
+  ⚠️ gemini-3.1-flash-image indisponible (quota image épuisé)
+  🗓️ Aucun modèle d'image disponible → génération suspendue jusqu'à demain
+  🖼️ Image libre trouvée sur Commons « village sans habitant france »
+  👁️ Image écartée : Image contredit l'information.
+  👁️ Illustration hors-sujet → carte sans image
+  ❌ Post X échoué : 402 Payment Required
+credits depleted
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : #å¤¢ç ããããã, ãã³ã°ãã, #COPTERBANKXBANOBAGI, #OyumKademeye, #ç¡æè­ã«ããããã¨
+  🕐 11h (Paris) — rythme journée (31-65 min · 0 publié(s), 16 restant(s) sur 13.0 h) : 31-65 min
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  📖 13/16 articles lus en 1.6s (19 déjà en cache)
+  📄 8/36 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Ouest-France · Journal du Geek · CoinDesk · The Block · Blockworks
+  🧠 35 vecteurs calculés en 1 appel(s)
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🧠 Même événement (jugé) : « DOJ shuts down 48 websites allegedly t… »
+  🧠 Même événement (jugé) : « DOJ Seizes 48 Domains Behind 'PO Wealt… »
+  🧩 36 articles → 16 événement(s), dont 3 suivi(s) par 3 médias ou plus
+  ⚪ Écarté (-2, pénalisé par « comment  ») : Pourquoi Steve Rogers échoue avec Mjolnir dans Aveng
+  ⚪ Écarté (-3, pénalisé par « pourrait ») : Les stocks de Citroën C5 Aircross sont trop élevés: 
+  🕒 Sujet chaud mais article ancien (6h) → pas de breaking sur du réchauffé → suivant
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : La police de Charente-Maritime lance un appel à témo
+  🚨 Sujet chaud (breaking, 10 médias) : Guerre en Ukraine : "la première frappe 100 % effi
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧠 10 article(s) sur un autre sujet, écartés du dossier : BBC, Begeek, Blockworks, Frandroid, Gamekult
+  🧮 Score 72.5/100 = gravité 7/10 → 32 + 10 médias +15 + frais 0.2h +16 + thème porteur +10
+  ⚠️ Affirmations non analysables ('list' object has no attribute 'get')
+  🕒 Âge de l'article : 0.5h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : sobre:1
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 4 médias) : US Congress passes AI chip export restrictions in 
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 58.5/100 = gravité 7/10 → 32 + 4 médias +7 + frais 7.2h +2 + portée mondiale +18
+  🧩 6 affirmation(s) : 6 partagée(s) · 1 divergente(s) · 1 exclusive(s)
+      [4m] Le Congrès américain a adopté une législation stricte limitant l'exportation d
+      [4m] Cette législation intervient à la suite d'un scandale de sécurité chez Nvidia,
+      [4m] Le texte a été adopté avec une majorité écrasante : un vote de 331-0 à la Cham
+      [3m] Le paquet législatif regroupe ou incorpore trois propositions de loi distincte
+      [2m] ⚡exclusif La Chine a vivement réagi en déclarant qu'elle prendrait des mesures résolues 
+      [2m] Le président Donald Trump n'a pas encore indiqué s'il signerait le projet de l
+         ↳ The Verge, Wired : Le texte a été envoyé sur le bureau du président Donald Trump po
+         motif : Évolution du statut du texte et focus rédactionnel différent.
+  🕒 Âge de l'article : 3.3h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✂️ Tweet resserré localement (194 → 159 car.)
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 1 médias) : Plusieurs hauts responsables libanais, dont un anc
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🧮 Score 74.0/100 = gravité 8/10 → 36 + frais 0.2h +16 + imprévu 7/10 +4 + thème porteur +10 + primeur absolue +8
+  🕒 Âge de l'article : 0.2h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  📺 Bandeau d'information détecté sur l'image → écartée
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  ⚽ API football-data : 2 match(s) sur 48h, dont France : 0
+  → 36 articles à analyser...
+  ♻️ 8/10 [world] (déjà analysé, cache) : Plusieurs hauts responsables libanais, dont un anc
+  ♻️ 7/10 [world] (déjà analysé, cache) : « Leurs attentes sont contradictoires »… À quoi s’
+  ♻️ 7/10 [world] (déjà analysé, cache) : Guerre en Ukraine : "la première frappe 100 % effi
+  ♻️ 8/10 [world] (déjà analysé, cache) : Baptême du feu trumpien pour Gadi Eisenkot
+  ♻️ 6/10 [tech] (déjà analysé, cache) : Des smartphones Samsung Galaxy se mettent à jouer 
+  ♻️ 6/10 [ai] (déjà analysé, cache) : GPT-Ada : OpenAI promet un processeur et 72 % d'éc
+  ♻️ 8/10 [tech] (déjà analysé, cache) : L’UE frappe TikTok : le scroll infini officielleme
+  ♻️ 7/10 [tech] (déjà analysé, cache) : US Congress passes AI chip export restrictions in 
+  ♻️ 7/10 [world] (déjà analysé, cache) : 'They want to traumatise a generation': Iranians t
+  ♻️ 7/10 [tech] (déjà analysé, cache) : US Congress passes AI chip export restrictions in 
+  ♻️ 7/10 [space] (déjà analysé, cache) : Japan to launch satellite to monitor Chinese, Russ
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : U.S. seizes 48 domains tied to crypto-linked Ponzi
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Korea's Bitmax rode the bitcoin buying boom. Now i
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Ether ETFs notch 3-day inflow streak as Bitcoin ou
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : DOJ shuts down 48 websites allegedly tied to crypt
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Top 10 Best-Performing Crypto Assets of 2026
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Venezuela’s sanctions are stablecoins’ proof of co
+  ♻️ 7/10 [ai] (déjà analysé, cache) : Microsoft CEO blasts AI labs for creating a cybers
+  ♻️ 8/10 [tech] (déjà analysé, cache) : Nvidia scandal propels Congress to crack down on c
+  ♻️ 7/10 [tech] (déjà analysé, cache) : Congress approves warrantless surveillance — but s
+  ♻️ 8/10 [tech] (déjà analysé, cache) : Congress Just Took the AI Chip War Against China I
+  🧠 Batch analyse de 15 articles...
+  📉 4/10: Soldes d'hiver prolongés: "Le gouvernement a peut-être 
+  ⏩ Doublon: Soldes d'hiver prolongés: "Pour moi, je ne pense pas qu
+  🌍 6/10 sans portée internationale : Les stocks de Citroën C5 Aircross sont trop élevés
+  🌍 7/10 sans portée internationale : Les saisies de cocaïne restent "à un niveau complè
+  🌍 7/10 sans portée internationale : Carburants : le gouvernement demande aux distribut
+  📉 5/10: Grippe : la ministre de la Santé entend renforcer l'off
+  ✅ 7/10 [sports] large: NBA. Onze tirs à trois points de suite : cet anc
+  📉 3/10: La police de Charente-Maritime lance un appel à témoins
+  📉 4/10: Cette patiente atteinte d’un cancer pourrait vivre plus
+  📉 2/10: Est-ce vraiment efficace de mettre du papier d’aluminiu
+  📉 3/10: Pourquoi Steve Rogers échoue avec Mjolnir dans Avengers
+  📉 4/10: Bientôt le grand retour de Mega Man Legends chez Capcom
+  📉 4/10: SAP looks to catch up in AI with Pigment deal. Source p
+  ✅ 7/10 [crypto] large: DOJ Seizes 48 Domains Behind 'PO Wealth Sharing'
+  📉 2/10: Pebble Time 2 Review: Long Battery Life and Open-Source
+  🏁 Classement final (score · médias · âge) :
+     10/10 · 1 média(s) · 0.1h — NBA. Onze tirs à trois points de suite : cet
+     10/10 · 3 média(s) · 0.1h — DOJ Seizes 48 Domains Behind 'PO Wealth Shar
+     9/10 · 1 média(s) · 0.2h — Plusieurs hauts responsables libanais, dont 
+     10/10 · 3 média(s) · 2.0h — U.S. seizes 48 domains tied to crypto-linked
+     10/10 · 4 média(s) · 3.3h — US Congress passes AI chip export restrictio
+  ✂️ Éphéméride resserré (201 → 82 car.)
+  ⚠️ Histoire échouée : 'histoire'
+  → 1 sélectionné(s) [sports]
+  🧠 1 article(s) sur un autre sujet, écartés du dossier : Ouest-France
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✂️ Tweet resserré localement (169 → 122 car.)
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ miniature RSS trop petite, écartée
+  🖼️ Aucune vraie photo exploitable pour cet article
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ miniature RSS trop petite, écartée
+  🖼️ Aucune vraie photo exploitable pour cet article
+  🚫 Aucune vraie photo → publication SANS image (texte seul)
+  🕒 Âge de l'article à la publication : 0.1h (frais ✅)
+  ❌ Post X échoué : 402 Payment Required
+credits depleted
+  ❌ Post Facebook échoué : HTTP Error 400: Bad Request | détail : {"error":{"message":"Error validating access token: Session has expired on Tuesday, 21-Jul-26 10:00:00 PDT. The current time is Tuesday, 22-Dec-26 02:11:19 PST.","type":"OAuthException","code":190,"error_subcode":463,"fbtrace_id":"AwTFJCPsDv66qz3hwVxCGkC"}}
+  ⏸️ Instagram sauté pour ce post (pas d'image, texte seul)
+  ⚠️ Aucune plateforme n'a publié — sujet NON consommé, réessai au prochain run : NBA. Onze tirs à trois points de suite : cet ancien jou
+
+  ── Bilan du cycle (327 s) ──
+     écartés : 3 sujet banal · 3 sans portée internationale
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        ✅
+         2. clé 1 × gemini-3.5-flash-lite        ✅
+         3. clé 1 × gemini-3.5-flash-lite        ✅
+         4. clé 1 × gemini-3.5-flash-lite        ✅
+         5. clé 1 × gemini-embedding-001         ✅
+         6. clé 1 × gemini-3.5-flash-lite        ✅
+         7. clé 1 × gemini-3.5-flash-lite        ✅
+         8. clé 1 × gemini-3.5-flash-lite        ✅
+         9. clé 1 × gemini-3.5-flash-lite        ✅
+        10. clé 1 × gemini-3.5-flash-lite        ✅
+        11. clé 1 × gemini-3.5-flash-lite        ✅
+        12. clé 1 × gemini-3.5-flash-lite        ✅
+        13. clé 1 × gemini-3.5-flash-lite        ✅
+        14. clé 1 × gemini-3.5-flash-lite        ✅
+        15. clé 1 × gemini-3.5-flash-lite        ✅
+        16. clé 1 × gemini-3.5-flash-lite        ✅
+        17. clé 1 × gemini-3.5-flash-lite        ✅
+        18. clé 1 × gemini-3.5-flash-lite        🚫 quota
+        19. clé 1 × gemini-3.1-flash-lite        ✅
+        20. clé 1 × gemini-3.1-flash-lite        ✅
+        21. clé 1 × gemini-3.1-flash-lite        ✅
+        22. clé 1 × gemini-3.1-flash-lite        ✅
+        23. clé 1 × gemini-3.1-flash-lite        ✅
+        24. clé 1 × gemini-3.1-flash-lite        ✅
+        25. clé 1 × gemini-3.1-flash-lite        ✅
+        26. clé 1 × gemini-3.1-flash-lite        ✅
+     jamais essayé ce cycle : clé 1 × embedding-001 · clé 1 × gemini-2.5-flash-lite · clé 1 × gemini-3.6-flash · clé 1 × text-embedding-004 · clé 1 × gemini-3-flash · clé 2 × embedding-001 · clé 2 × gemini-2.5-flash-lite · clé 2 × gemini-3.6-flash (+29)
+     clés Gemini : 5/5 disponible(s)
+     texte : 24/25 couple(s) clé+modèle disponible(s)
+        prochain : clé 1 × gemini-3.1-flash-lite
+     vecteurs : 15/15 couple(s) clé+modèle disponible(s)
+     vecteurs restants : gemini 001 186 · text 004 800 · legacy 001 800
+     modèles écartés (inexistants) : gemini-3.1-flash-tts
+     jetons Gemini : 76,807 entrée · 3,608 sortie
+     ✅ aucun appel payant
