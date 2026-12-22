@@ -1,0 +1,154 @@
+
+[07:41] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : ãã³ã°ãã, Chiefs, Mahomes, Tommy DeVito, Patriots
+  🔎 « Chiefs » : 1 article(s) frais, le plus récent il y a 15.7 h (DAZN)
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  ⏭️  « Chiefs » écarté : trop secondaire (2/10)
+  🔎 « Mahomes » : 1 article(s) frais, le plus récent il y a 15.7 h (DAZN)
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 4 → couple suivant
+  ⏭️  « Mahomes » écarté : trop secondaire (3/10)
+  🔎 « Tommy DeVito » : 1 article(s) frais, le plus récent il y a 9.7 h (IMDb)
+  ⏭️  « Tommy DeVito » écarté : Information people sportive sans interet en France
+  🔎 « Patriots » : 1 article(s) frais, le plus récent il y a 15.8 h (DAZN)
+  ⏭️  « Patriots » écarté : trop secondaire (2/10)
+  🕐 7h (Paris) — rythme journée (41-86 min · 0 publié(s), 16 restant(s) sur 17.0 h) : 41-86 min
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  📖 1/2 articles lus en 0.1s (27 déjà en cache)
+  📄 8/30 article(s) sans corps lisible → recoupement sur titre et résumé seuls : CoinDesk · The Block · Libération · Journal du Geek · Blockworks
+  ⛔ text-embedding-004 n'existe pas sur ce compte — écarté pour la suite du run
+  ⛔ embedding-001 n'existe pas sur ce compte — écarté pour la suite du run
+  🛑 Aucun couple clé+modèle disponible pour les vecteurs (0 restant(s))
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 5 → couple suivant
+  🧠 Même événement (jugé) : « SpaceX va tenter d’attraper les 2 étag… »
+  🧩 30 articles → 29 événement(s)
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 5 → couple suivant
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.6-flash épuisé sur la clé 5 → couple suivant
+  🚨 Sujet chaud (breaking, 1 médias) : Bitcoin stalls near $45,500 as Asian chip stocks s
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 54.5/100 = gravité 7/10 → 32 + frais 1.4h +8 + primeur +5 + portée internationale +10
+  🕒 Âge de l'article : 1.4h (frais ✅)
+  ❌ Publication sujet chaud échouée : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiGK1RudxeDMLRWfoWBrJ'}
+  🚨 Sujet chaud (breaking, 1 médias) : US Congress passes AI chip export restrictions in 
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 73.5/100 = gravité 7/10 → 32 + frais 0.1h +16 + primeur absolue +8 + portée mondiale +18
+  🕒 Âge de l'article : 0.1h (frais ✅)
+  ❌ Publication sujet chaud échouée : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiGK1fgrbjrAsKBd8E2RA'}
+  🚨 Sujet chaud (breaking, 1 médias) : US passes bill to ban prediction market bets on de
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 35.5/100 = gravité 7/10 → 32 + frais 3.8h +4
+  → Sujet chaud pas assez fort (score 36) → suivant
+  🕒 Sujet chaud mais article ancien (9h) → pas de breaking sur du réchauffé → suivant
+  🚨 Sujet chaud (breaking, 1 médias) : Early Ethereum buyer turns $31,600 into $155 milli
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 67.0/100 = gravité 8/10 → 36 + frais 1.3h +8 + primeur +5 + portée mondiale +18
+  🕒 Âge de l'article : 1.3h (frais ✅)
+  ❌ Publication sujet chaud échouée : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiGK1ucmKZgsoP1rtwWkG'}
+  ⚽ API football-data : 2 match(s) sur 48h, dont France : 0
+  → 30 articles à analyser...
+  ♻️ 7/10 [world] (déjà analysé, cache) : Départ d’António Guterres à la tête de l’ONU : le 
+  ♻️ 6/10 [business] (déjà analysé, cache) : A7, la machine financière du Kremlin dans laquelle
+  ♻️ 7/10 [world] (déjà analysé, cache) : "Il ne faut pas sous-estimer le risque de vide séc
+  ♻️ 7/10 [world] (déjà analysé, cache) : « Leurs attentes sont contradictoires »… À quoi s’
+  ♻️ 8/10 [world] (déjà analysé, cache) : Baptême du feu trumpien pour Gadi Eisenkot
+  ♻️ 6/10 [business] (déjà analysé, cache) : En Espagne, la tempête Diane détruit 320 voitures 
+  ♻️ 8/10 [space] (déjà analysé, cache) : 16e vol du Starship : première grande étape réussi
+  ♻️ 7/10 [space] (déjà analysé, cache) : SpaceX va tenter d’attraper les 2 étages de la fus
+  ♻️ 6/10 [gaming] (déjà analysé, cache) : 5 ans de travail contre 20 minutes avec ChatGPT : 
+  ♻️ 7/10 [tech] (déjà analysé, cache) : US Congress passes AI chip export restrictions in 
+  ♻️ 7/10 [tech] (déjà analysé, cache) : US Congress passes AI chip export restrictions in 
+  ♻️ 7/10 [business] (déjà analysé, cache) : US passes bill to ban prediction market bets on de
+  ♻️ 7/10 [world] (déjà analysé, cache) : UN appoints caretaker chief as search for Guterres
+  ♻️ 7/10 [tech] (déjà analysé, cache) : House passes AI export control bills, sending them
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Speculation is part of markets and is maturing, no
+  ♻️ 8/10 [crypto] (déjà analysé, cache) : Early Ethereum buyer turns $31,600 into $155 milli
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Bitcoin stalls near $45,500 as Asian chip stocks s
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Bitcoin wallet provider Casa warns of phishing aft
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : DOJ shuts down 48 websites allegedly tied to crypt
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : House passes bill banning prediction market bets o
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Top 10 Best-Performing Crypto Assets of 2026
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Tom Lee's Bitmine Hits 5% of Ethereum Supply With 
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Venezuela’s sanctions are stablecoins’ proof of co
+  ♻️ 7/10 [ai] (déjà analysé, cache) : Microsoft CEO blasts AI labs for creating a cybers
+  ♻️ 8/10 [tech] (déjà analysé, cache) : Nvidia scandal propels Congress to crack down on c
+  ♻️ 7/10 [tech] (déjà analysé, cache) : Congress approves warrantless surveillance — but s
+  ♻️ 8/10 [tech] (déjà analysé, cache) : Congress Just Took the AI Chip War Against China I
+  🧠 Batch analyse de 3 articles...
+  ❌ Batch analyse: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiGK2AgdPcVhmz7tJqLAi'}
+  🏁 Classement final (score · médias · âge) :
+     10/10 · 5 média(s) · 0.1h — US Congress passes AI chip export restrictio
+     10/10 · 5 média(s) · 0.1h — US Congress passes AI chip export restrictio
+     9/10 · 1 média(s) · 0.2h — Baptême du feu trumpien pour Gadi Eisenkot
+     8/10 · 1 média(s) · 0.2h — Départ d’António Guterres à la tête de l’ONU
+     9/10 · 1 média(s) · 1.3h — Early Ethereum buyer turns $31,600 into $155
+  ⚠️ Histoire échouée : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiGK2VjbyV9YEjjs1saMg'}
+  → 1 sélectionné(s) [tech]
+  ❌ Envoi 'US Congress passes AI chip export restri': Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiGK2jjDp36u2rgqHNVsN'}
+
+  ── Bilan du cycle (178 s) ──
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         3. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         4. clé 1 × gemini-3.6-flash             🚫 quota
+         5. clé 1 × gemini-3-flash               ⛔ inexistant
+         6. clé 2 × gemini-3.5-flash-lite        🚫 quota
+         7. clé 2 × gemini-3.1-flash-lite        ✅
+         8. clé 2 × gemini-3.1-flash-lite        🚫 quota
+         9. clé 2 × gemini-3.6-flash             🚫 quota
+        10. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        11. clé 3 × gemini-3.1-flash-lite        🚫 quota
+        12. clé 3 × gemini-3.6-flash             🚫 quota
+        13. clé 4 × gemini-3.5-flash-lite        🚫 quota
+        14. clé 4 × gemini-3.1-flash-lite        🚫 quota
+        15. clé 4 × gemini-3.6-flash             🚫 quota
+        16. clé 5 × gemini-3.5-flash-lite        ✅
+        17. clé 5 × gemini-3.5-flash-lite        ✅
+        18. clé 5 × gemini-3.5-flash-lite        ✅
+        19. clé 1 × gemini-embedding-001         🚫 quota
+        20. clé 1 × text-embedding-004           ⛔ inexistant
+        21. clé 1 × embedding-001                ⛔ inexistant
+        22. clé 2 × gemini-embedding-001         🚫 quota
+        23. clé 2 × text-embedding-004           ⛔ inexistant
+        24. clé 2 × embedding-001                ⛔ inexistant
+        25. clé 3 × gemini-embedding-001         🚫 quota
+        26. clé 3 × text-embedding-004           ⛔ inexistant
+        27. clé 3 × embedding-001                ⛔ inexistant
+        28. clé 4 × gemini-embedding-001         🚫 quota
+        29. clé 4 × text-embedding-004           ⛔ inexistant
+        30. clé 4 × embedding-001                ⛔ inexistant
+        31. clé 5 × gemini-embedding-001         🚫 quota
+        32. clé 5 × text-embedding-004           ⛔ inexistant
+        33. clé 5 × embedding-001                ⛔ inexistant
+        34. clé 5 × gemini-3.5-flash-lite        ✅
+        35. clé 5 × gemini-3.5-flash-lite        ✅
+        36. clé 5 × gemini-3.5-flash-lite        ✅
+        37. clé 5 × gemini-3.5-flash-lite        🚫 quota
+        38. clé 5 × gemini-3.1-flash-lite        ✅
+        39. clé 5 × gemini-3.1-flash-lite        ✅
+        40. clé 5 × gemini-3.1-flash-lite        ✅
+        … et 4 autres
+     jamais essayé ce cycle : clé 2 × gemini-3-flash · clé 2 × gemini-2.5-flash-lite · clé 3 × gemini-3-flash · clé 3 × gemini-2.5-flash-lite · clé 4 × gemini-3-flash · clé 4 × gemini-2.5-flash-lite · clé 5 × gemini-3-flash · clé 5 × gemini-2.5-flash-lite
+     clés Gemini : 5/5 disponible(s)
+     texte : 0/15 couple(s) clé+modèle disponible(s)
+     vecteurs : 0/5 couple(s) clé+modèle disponible(s)
+     vecteurs restants : gemini 001 793
+     modèles écartés (inexistants) : embedding-001, gemini-2.5-flash-lite, gemini-3-flash, text-embedding-004
+     jetons Gemini : 2,980 entrée · 295 sortie
+     ⚠️ 8 appel(s) payés chez Claude (le gratuit n'a pas suffi)
