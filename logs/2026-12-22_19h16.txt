@@ -1,0 +1,197 @@
+
+[19:13] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  💾 Décryptage réutilisé (déjà généré aujourd'hui, 0 coût)
+  🖼️ 8 image(s) trouvée(s) mais aucune n'a pu être téléchargée
+  🖼️ pas de miniature RSS fournie par le flux
+  🖼️ Aucune vraie photo exploitable pour cet article
+  ⚠️ Décryptage reporté (aucune image) — le run continue.
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  ⚠️ gemini-2.5-flash-image indisponible (quota image épuisé)
+  ⚠️ gemini-3.1-flash-image indisponible (quota image épuisé)
+  🗓️ Aucun modèle d'image disponible → génération suspendue jusqu'à demain
+  ❌ Post X échoué : 402 Payment Required
+credits depleted
+  ❌ Sondage X échoué : 402 Payment Required
+credits depleted
+  ❌ Post Facebook échoué : HTTP Error 400: Bad Request | détail : {"error":{"message":"Error validating access token: Session has expired on Tuesday, 21-Jul-26 10:00:00 PDT. The current time is Tuesday, 22-Dec-26 10:13:48 PST.","type":"OAuthException","code":190,"error_subcode":463,"fbtrace_id":"AKduVaQym0aUOOX69FwDnjV"}}
+  → Scan RSS...
+  ❌ RSS Est Républicain: Remote end closed connection without response
+  📈 50 tendances lues sur trends24.in : Zelda, Ganondorf, #asgariÃ¼cret, #KNOW_TRAILER, LEE KNOW KNOW TRAILER
+  🔎 « Zelda » : 1 article(s) frais, le plus récent il y a 3.7 h (Ecran Large)
+  ⏭️  « Zelda » écarté : Simple rumeur sans annonce officielle concrète.
+  🔎 « Ganondorf » : 1 article(s) frais, le plus récent il y a 1.1 h (Just Focus)
+  ⏭️  « Ganondorf » écarté : trop secondaire (5/10)
+  🌍 « KNOW_TRAILER » : aucune reprise en français, source internationale retenue
+  🌍 « MCStan » : aucune reprise en français, source internationale retenue
+  📈 1 sujet(s) en tendance trouvé(s) dans l'actualité du jour : #Maradona
+  ⛔ text-embedding-004 n'existe pas sur ce compte — écarté pour la suite du run
+  ⚠️ Embedding indisponible (modèle introuvable (models/text-embedding-004 is not found for API ver) → comparaison par mots-clés
+  🕐 19h (Paris) — rythme journée (25-45 min · 0 publié(s), 16 restant(s) sur 5.0 h) : 25-45 min
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  📖 2/4 articles lus en 0.4s (18 déjà en cache)
+  📄 3/22 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Ouest-France · Journal du Geek · Blockworks
+  ⛔ embedding-001 n'existe pas sur ce compte — écarté pour la suite du run
+  🧠 22 vecteurs calculés en 1 appel(s)
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  🧠 Même événement (jugé) : « China and EU criticise US move to rest… »
+  🧠 Même événement (jugé) : « 'Leverage Has Not Left the Market' as … »
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  🧩 22 articles → 18 événement(s), dont 1 suivi(s) par 3 médias ou plus
+  🚨 Sujet chaud (breaking, 1 médias) : "J'ai donné le maximum de ce qu'on pouvait donner"
+  🧮 Score 87.5/100 = gravité 7/10 → 32 + frais 0.1h +16 + imprévu 6/10 +4 + thème porteur +10 + primeur absolue +8 + portée mondiale +18
+  🕒 Âge de l'article : 0.1h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 1 médias) : Congress just made it a lot harder for Trump to ke
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 67.0/100 = gravité 8/10 → 36 + frais 0.9h +13 + primeur absolue +8 + portée internationale +10
+  🕒 Âge de l'article : 0.9h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✂️ Tweet resserré localement (208 → 162 car.)
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 1 médias) : « La science de demain ne peut pas se construire à
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 79.0/100 = gravité 6/10 → 27 + frais 0.5h +16 + thème porteur +10 + primeur absolue +8 + portée mondiale +18
+  🕒 Âge de l'article : 0.5h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  ✂️ Tweet resserré localement (176 → 144 car.)
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : tension:0
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 2 médias) : Bitcoin holds near $45K as chip stocks fall, inves
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 64.0/100 = gravité 6/10 → 27 + 2 médias +4 + frais 2.0h +8 + thème porteur +10 + primeur +5 + portée internationale +10
+  🔍 6 chiffre(s) confirmé(s) par plusieurs médias
+  🧩 5 affirmation(s) : 1 partagée(s) · 0 divergente(s) · 4 exclusive(s)
+      [2m] Le cours du Bitcoin se maintient aux alentours de 45 000 dollars.
+      [1m] ⚡exclusif Les investisseurs attendent la publication des données sur l'inflation aux Éta
+      [1m] ⚡exclusif Les actions des entreprises du secteur des semi-conducteurs sont en baisse.
+      [1m] ⚡exclusif Le marché des cryptomonnaies présente encore un niveau de levier important.
+      [1m] ⚡exclusif Les sorties de capitaux des ETF Bitcoin au comptant approchent les 2 milliards
+  🕒 Âge de l'article : 1.0h (frais ✅)
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 1 médias) : Guerre en Ukraine: sitôt libérés, 400 prisonniers 
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 58.0/100 = gravité 8/10 → 36 + frais 2.7h +4 + portée mondiale +18
+  🕒 Âge de l'article : 2.7h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : Six members of Maradona's medical team guilty of con
+  ⚽ API football-data : 2 match(s) sur 48h, dont France : 0
+  → 22 articles à analyser...
+  ♻️ 7/10 [world] (déjà analysé, cache) : "J'ai donné le maximum de ce qu'on pouvait donner"
+  ♻️ 6/10 [tech] (déjà analysé, cache) : Intelligence artificielle, puces électroniques… Co
+  ♻️ 8/10 [world] (déjà analysé, cache) : Guerre en Ukraine: sitôt libérés, 400 prisonniers 
+  ♻️ 8/10 [world] (déjà analysé, cache) : Baptême du feu trumpien pour Gadi Eisenkot
+  ♻️ 6/10 [ai] (déjà analysé, cache) : Les jeunes diplômés frappés de plein fouet: l'IA b
+  ♻️ 6/10 [ai] (déjà analysé, cache) : « La science de demain ne peut pas se construire à
+  ♻️ 7/10 [space] (déjà analysé, cache) : Starship en route vers un doublé historique pour s
+  ♻️ 6/10 [science] (déjà analysé, cache) : El Niño 2026-2027 : même en baissant, il restera «
+  ♻️ 9/10 [world] (déjà analysé, cache) : Russia and Ukraine step up attacks on bridges ahea
+  ♻️ 8/10 [world] (déjà analysé, cache) : Six members of Maradona's medical team guilty of c
+  ♻️ 9/10 [breaking] (déjà analysé, cache) : Serbia blast death toll rises to 20 as Russia cont
+  ♻️ 7/10 [tech] (déjà analysé, cache) : China and EU criticise US move to restrict AI chip
+  ♻️ 8/10 [world] (déjà analysé, cache) : Israeli attacks kill five Palestinians across Gaza
+  ♻️ 8/10 [markets] (déjà analysé, cache) : Nvidia credit rating cut by S&P on potential expor
+  ♻️ 7/10 [world] (déjà analysé, cache) : Senate Democrat calls Hegseth to testify before Co
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Bitcoin holds near $45K as chip stocks fall, inves
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : 'Leverage Has Not Left the Market' as Bitcoin Hold
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Venezuela’s sanctions are stablecoins’ proof of co
+  ♻️ 8/10 [world] (déjà analysé, cache) : Congress just made it a lot harder for Trump to ke
+  🧠 Batch analyse de 3 articles...
+  📉 5/10: Entrer dans la zone de la mort, en hiver et sans sherpa
+  📉 3/10: Sécheresse : « Le changement climatique est dans nos ch
+  📉 2/10: On regarde quoi à Noël ? Voici 7 films à découvrir abso
+  🏁 Classement final (score · médias · âge) :
+     9/10 · 1 média(s) · 0.3h — Six members of Maradona's medical team guilt
+     9/10 · 1 média(s) · 0.2h — Nvidia credit rating cut by S&P on potential
+     10/10 · 1 média(s) · 3.0h — Russia and Ukraine step up attacks on bridge
+     9/10 · 1 média(s) · 0.9h — Congress just made it a lot harder for Trump
+     8/10 · 1 média(s) · 0.1h — "J'ai donné le maximum de ce qu'on pouvait d
+  ✂️ Éphéméride resserré (201 → 82 car.)
+  ⚠️ Histoire échouée : 'histoire'
+  → 1 sélectionné(s) [world]
+  📈 Hashtag(s) en tendance : #Maradona
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : sobre:1
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  🕒 Âge de l'article à la publication : 0.3h (frais ✅)
+  📤 Upload vidéo sur X...
+  ✅ Vidéo uploadée
+  ❌ Post X échoué : 402 Payment Required
+credits depleted
+  ⚠️ Vidéo FB échouée : HTTP Error 400: Bad Request → fallback photo
+  ❌ Post Facebook échoué : HTTP Error 400: Bad Request | détail : {"error":{"message":"Error validating access token: Session has expired on Tuesday, 21-Jul-26 10:00:00 PDT. The current time is Tuesday, 22-Dec-26 10:16:40 PST.","type":"OAuthException","code":190,"error_subcode":463,"fbtrace_id":"AwddjbHXw96Q8Ig5GfehZvn"}}
+  ⏸️ Instagram en pause (anti-blocage : min 90 min entre posts)
+  ⚠️ Aucune plateforme n'a publié — sujet NON consommé, réessai au prochain run : Six members of Maradona's medical team guilty of contri
+
+  ── Bilan du cycle (213 s) ──
+     écartés : 1 sujet banal
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         3. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         4. clé 1 × gemini-3.6-flash             🚫 quota
+         5. clé 1 × gemini-3-flash               ⛔ inexistant
+         6. clé 2 × gemini-3.5-flash-lite        ✅
+         7. clé 2 × gemini-3.5-flash-lite        ✅
+         8. clé 2 × gemini-3.5-flash-lite        ✅
+         9. clé 2 × gemini-3.5-flash-lite        ✅
+        10. clé 1 × gemini-embedding-001         🚫 quota
+        11. clé 1 × embedding-001                ⛔ inexistant
+        12. clé 2 × gemini-embedding-001         🚫 quota
+        13. clé 2 × embedding-001                ⛔ inexistant
+        14. clé 3 × gemini-embedding-001         ✅
+        15. clé 2 × gemini-3.5-flash-lite        🚫 quota
+        16. clé 2 × gemini-3.1-flash-lite        ✅
+        17. clé 2 × gemini-3.1-flash-lite        ✅
+        18. clé 2 × gemini-3.1-flash-lite        🚫 quota
+        19. clé 2 × gemini-3.6-flash             🚫 quota
+        20. clé 3 × gemini-3.5-flash-lite        ✅
+        21. clé 3 × gemini-3.5-flash-lite        ✅
+        22. clé 3 × gemini-3.5-flash-lite        ✅
+        23. clé 3 × gemini-3.5-flash-lite        ✅
+        24. clé 3 × gemini-3.5-flash-lite        ✅
+        25. clé 3 × gemini-3.5-flash-lite        ✅
+        26. clé 3 × gemini-3.5-flash-lite        ✅
+        27. clé 3 × gemini-3.5-flash-lite        ✅
+        28. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        29. clé 3 × gemini-3.1-flash-lite        ✅
+        30. clé 3 × gemini-3.1-flash-lite        ✅
+        31. clé 3 × gemini-3.1-flash-lite        ✅
+        32. clé 3 × gemini-3.1-flash-lite        ✅
+        33. clé 3 × gemini-3.1-flash-lite        ✅
+        34. clé 3 × gemini-3.1-flash-lite        ✅
+        35. clé 3 × gemini-3.1-flash-lite        ✅
+        36. clé 3 × gemini-3.1-flash-lite        ✅
+        37. clé 3 × gemini-3.1-flash-lite        ✅
+     jamais essayé ce cycle : clé 2 × gemini-2.5-flash-lite · clé 2 × gemini-3-flash · clé 3 × gemini-2.5-flash-lite · clé 3 × gemini-3.6-flash · clé 3 × gemini-3-flash · clé 4 × gemini-2.5-flash-lite · clé 4 × gemini-3.1-flash-lite · clé 4 × gemini-3.5-flash-lite (+9)
+     clés Gemini : 5/5 disponible(s)
+     texte : 8/15 couple(s) clé+modèle disponible(s)
+        prochain : clé 3 × gemini-3.1-flash-lite
+     vecteurs : 3/5 couple(s) clé+modèle disponible(s)
+        prochain : clé 3 × gemini-embedding-001
+     vecteurs restants : gemini 001 0
+     modèles écartés (inexistants) : embedding-001, gemini-2.5-flash-lite, gemini-3-flash, text-embedding-004
+     jetons Gemini : 77,305 entrée · 2,296 sortie
+     ✅ aucun appel payant
