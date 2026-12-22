@@ -1,0 +1,168 @@
+
+[08:41] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : ãã³ã°ãã, Chiefs, Mahomes, ããã¯ãã¼ã¯, Tommy DeVito
+  🔎 « Chiefs » : 1 article(s) frais, le plus récent il y a 0.9 h (L'Équipe)
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 4 → couple suivant
+  ⏭️  « Chiefs » écarté : trop secondaire (2/10)
+  🔎 « Mahomes » : 1 article(s) frais, le plus récent il y a 16.8 h (DAZN)
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 4 → couple suivant
+  ⏭️  « Mahomes » écarté : trop secondaire (3/10)
+  🔎 « Tommy DeVito » : 1 article(s) frais, le plus récent il y a 10.7 h (IMDb)
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 5 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 5 → couple suivant
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.6-flash épuisé sur la clé 5 → couple suivant
+  ⚠️ Jugement de « Tommy DeVito » impossible (Error code: 400 - {'type': 'error', 'error': {'typ) → écarté
+  ⏭️  « Tommy DeVito » écarté : jugement indisponible
+  🔎 « Patriots » : 1 article(s) frais, le plus récent il y a 1.0 h (L'Équipe)
+  ⚠️ Jugement de « Patriots » impossible (Error code: 400 - {'type': 'error', 'error': {'typ) → écarté
+  ⏭️  « Patriots » écarté : jugement indisponible
+  ⚠️ Embedding indisponible (quota texte épuisé) → comparaison par mots-clés
+  🕐 8h (Paris) — rythme journée (39-81 min · 0 publié(s), 16 restant(s) sur 16.0 h) : 39-81 min
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  📖 5/6 articles lus en 0.9s (40 déjà en cache)
+  📄 12/47 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Ouest-France · CoinDesk · Journal du Geek · The Block · Libération · Blockworks
+  ⛔ text-embedding-004 n'existe pas sur ce compte — écarté pour la suite du run
+  ⛔ embedding-001 n'existe pas sur ce compte — écarté pour la suite du run
+  🛑 Aucun couple clé+modèle disponible pour les vecteurs (0 restant(s))
+  🧩 47 articles → 47 événement(s)
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : Présidentielle 2027 : la campagne de Jean-Luc Mélenc
+  🚨 Sujet chaud (breaking, 1 médias) : Bitcoin stalls near $45,500 as Asian chip stocks s
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 45.5/100 = gravité 7/10 → 32 + frais 2.4h +4 + portée internationale +10
+  🕒 Âge de l'article : 2.4h (frais ✅)
+  ❌ Publication sujet chaud échouée : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiGPbXG1sgMzbrY7nAdtQ'}
+  🚨 Sujet chaud (breaking, 1 médias) : L’austère Gadi Eisenkot reçu par Donald Trump sous
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 80.5/100 = gravité 7/10 → 32 + frais 0.7h +13 + thème porteur +10 + primeur absolue +8 + portée mondiale +18
+  🕒 Âge de l'article : 0.7h (frais ✅)
+  ❌ Breaking échoué : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiGPbmcDjYZuyeHRt24gP'}
+  🚨 Sujet chaud (breaking, 1 médias) : US Congress passes AI chip export restrictions in 
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 70.5/100 = gravité 7/10 → 32 + frais 0.8h +13 + primeur absolue +8 + portée mondiale +18
+  🕒 Âge de l'article : 0.8h (frais ✅)
+  ❌ Publication sujet chaud échouée : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiGPc1n1Yufe3W1KxNz9g'}
+  🚨 Sujet chaud (breaking, 1 médias) : US passes bill to ban prediction market bets on de
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 33.5/100 = gravité 7/10 → 32 + frais 4.8h +2
+  → Sujet chaud pas assez fort (score 34) → suivant
+  🕒 Sujet chaud mais article ancien (10h) → pas de breaking sur du réchauffé → suivant
+  🚨 Sujet chaud (breaking, 1 médias) : Nintendo va diffuser le premier trailer du film Ze
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 60.0/100 = gravité 8/10 → 36 + frais 0.5h +16 + primeur absolue +8
+  🕒 Âge de l'article : 0.5h (frais ✅)
+  ❌ Publication sujet chaud échouée : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiGPcG8xPqj8c8opJS6Tg'}
+  🚨 Sujet chaud (breaking, 1 médias) : Early Ethereum buyer turns $31,600 into $155 milli
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 58.0/100 = gravité 8/10 → 36 + frais 2.3h +4 + portée mondiale +18
+  🕒 Âge de l'article : 2.3h (frais ✅)
+  ❌ Publication sujet chaud échouée : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiGPcWFmUtANrv2t7hNM7'}
+  🚨 Sujet chaud (breaking, 1 médias) : Donald Trump veut déloger la Croix-Rouge américain
+  ⚠️ Note de gravité hors bornes (77) → ramenée dans 0-10
+  🧮 Score 87.0/100 = gravité 10/10 → 45 + frais 0.2h +16 + primeur absolue +8 + portée mondiale +18
+  🕒 Âge de l'article : 0.2h (frais ✅)
+  ❌ Breaking échoué : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiGPd1Ljx9iwz2ojy3yx1'}
+  ⚽ API football-data : 2 match(s) sur 48h, dont France : 0
+  → 47 articles à analyser...
+  ♻️ 7/10 [world] (déjà analysé, cache) : L’austère Gadi Eisenkot reçu par Donald Trump sous
+  ♻️ 7/10 [world] (déjà analysé, cache) : "Il ne faut pas sous-estimer le risque de vide séc
+  ♻️ 7/10 [world] (déjà analysé, cache) : « Leurs attentes sont contradictoires »… À quoi s’
+  ♻️ 8/10 [world] (déjà analysé, cache) : Baptême du feu trumpien pour Gadi Eisenkot
+  ♻️ 6/10 [business] (déjà analysé, cache) : En Espagne, la tempête Diane détruit 320 voitures 
+  ♻️ 8/10 [space] (déjà analysé, cache) : 16e vol du Starship : première grande étape réussi
+  ♻️ 8/10 [gaming] (déjà analysé, cache) : Nintendo va diffuser le premier trailer du film Ze
+  ♻️ 6/10 [gaming] (déjà analysé, cache) : 5 ans de travail contre 20 minutes avec ChatGPT : 
+  ♻️ 7/10 [tech] (déjà analysé, cache) : US Congress passes AI chip export restrictions in 
+  ♻️ 7/10 [tech] (déjà analysé, cache) : US Congress passes AI chip export restrictions in 
+  ♻️ 7/10 [business] (déjà analysé, cache) : US passes bill to ban prediction market bets on de
+  ♻️ 7/10 [tech] (déjà analysé, cache) : House passes AI export control bills, sending them
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Speculation is part of markets and is maturing, no
+  ♻️ 8/10 [crypto] (déjà analysé, cache) : Early Ethereum buyer turns $31,600 into $155 milli
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Bitcoin stalls near $45,500 as Asian chip stocks s
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Bitcoin wallet provider Casa warns of phishing aft
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : DOJ shuts down 48 websites allegedly tied to crypt
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : House passes bill banning prediction market bets o
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Top 10 Best-Performing Crypto Assets of 2026
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Tom Lee's Bitmine Hits 5% of Ethereum Supply With 
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Venezuela’s sanctions are stablecoins’ proof of co
+  ♻️ 7/10 [ai] (déjà analysé, cache) : Microsoft CEO blasts AI labs for creating a cybers
+  ♻️ 8/10 [tech] (déjà analysé, cache) : Nvidia scandal propels Congress to crack down on c
+  ♻️ 7/10 [tech] (déjà analysé, cache) : Congress approves warrantless surveillance — but s
+  ♻️ 8/10 [tech] (déjà analysé, cache) : Congress Just Took the AI Chip War Against China I
+  🎯 Pré-classement : 2 articles écartés, les 20 plus prometteurs partent en analyse
+  🧠 Batch analyse de 20 articles...
+  ❌ Batch analyse: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiGPdHpSUsgLpLzHatqHR'}
+  🏁 Classement final (score · médias · âge) :
+     10/10 · 4 média(s) · 0.8h — L’austère Gadi Eisenkot reçu par Donald Trum
+     10/10 · 6 média(s) · 0.8h — US Congress passes AI chip export restrictio
+     10/10 · 6 média(s) · 0.8h — US Congress passes AI chip export restrictio
+     9/10 · 1 média(s) · 0.5h — Nintendo va diffuser le premier trailer du f
+     10/10 · 2 média(s) · 1.2h — Baptême du feu trumpien pour Gadi Eisenkot
+  ⚠️ Histoire échouée : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiGPdZ6hTb4vYTziCLsTK'}
+  → 1 sélectionné(s) [world]
+  ❌ Envoi 'L’austère Gadi Eisenkot reçu par Donald ': Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiGPdoRArmcbaJR7k5NDd'}
+
+  ── Bilan du cycle (208 s) ──
+     écartés : 1 sujet banal
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         3. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         4. clé 1 × gemini-3.6-flash             🚫 quota
+         5. clé 1 × gemini-3-flash               ⛔ inexistant
+         6. clé 2 × gemini-3.5-flash-lite        🚫 quota
+         7. clé 2 × gemini-3.1-flash-lite        🚫 quota
+         8. clé 2 × gemini-2.5-flash-lite        ⛔ inexistant
+         9. clé 2 × gemini-3.6-flash             🚫 quota
+        10. clé 2 × gemini-3-flash               ⛔ inexistant
+        11. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        12. clé 3 × gemini-3.1-flash-lite        🚫 quota
+        13. clé 3 × gemini-2.5-flash-lite        ⛔ inexistant
+        14. clé 3 × gemini-3.6-flash             🚫 quota
+        15. clé 3 × gemini-3-flash               ⛔ inexistant
+        16. clé 4 × gemini-3.5-flash-lite        🚫 quota
+        17. clé 4 × gemini-3.1-flash-lite        ✅
+        18. clé 4 × gemini-3.1-flash-lite        🚫 quota
+        19. clé 4 × gemini-3.6-flash             🚫 quota
+        20. clé 5 × gemini-3.5-flash-lite        ✅
+        21. clé 5 × gemini-3.5-flash-lite        🚫 quota
+        22. clé 5 × gemini-3.1-flash-lite        🚫 quota
+        23. clé 5 × gemini-3.6-flash             🚫 quota
+        24. clé 1 × text-embedding-004           ⛔ inexistant
+        25. clé 1 × embedding-001                ⛔ inexistant
+        26. clé 2 × gemini-embedding-001         🚫 quota
+        27. clé 2 × text-embedding-004           ⛔ inexistant
+        28. clé 2 × embedding-001                ⛔ inexistant
+        29. clé 3 × gemini-embedding-001         🚫 quota
+        30. clé 3 × text-embedding-004           ⛔ inexistant
+        31. clé 3 × embedding-001                ⛔ inexistant
+        32. clé 4 × gemini-embedding-001         🚫 quota
+        33. clé 4 × text-embedding-004           ⛔ inexistant
+        34. clé 4 × embedding-001                ⛔ inexistant
+        35. clé 5 × gemini-embedding-001         🚫 quota
+        36. clé 5 × text-embedding-004           ⛔ inexistant
+        37. clé 5 × embedding-001                ⛔ inexistant
+     jamais essayé ce cycle : clé 1 × gemini-embedding-001 · clé 4 × gemini-3-flash · clé 4 × gemini-2.5-flash-lite · clé 5 × gemini-3-flash · clé 5 × gemini-2.5-flash-lite
+     clés Gemini : 5/5 disponible(s)
+     texte : 0/15 couple(s) clé+modèle disponible(s)
+     vecteurs : 0/5 couple(s) clé+modèle disponible(s)
+     vecteurs restants : gemini 001 788
+     modèles écartés (inexistants) : embedding-001, gemini-2.5-flash-lite, gemini-3-flash, text-embedding-004
+     jetons Gemini : 780 entrée · 70 sortie
+     ⚠️ 21 appel(s) payés chez Claude (le gratuit n'a pas suffi)
