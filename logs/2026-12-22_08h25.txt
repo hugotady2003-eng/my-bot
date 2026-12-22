@@ -1,0 +1,231 @@
+
+[08:21] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : ãã³ã°ãã, Chiefs, Mahomes, ããã¯ãã¼ã¯, Tommy DeVito
+  🔎 « Chiefs » : 1 article(s) frais, le plus récent il y a 0.6 h (L'Équipe)
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 3 → couple suivant
+  ⏭️  « Chiefs » écarté : trop secondaire (3/10)
+  🔎 « Mahomes » : 1 article(s) frais, le plus récent il y a 16.4 h (DAZN)
+  ⏭️  « Mahomes » écarté : trop secondaire (3/10)
+  🔎 « Tommy DeVito » : 1 article(s) frais, le plus récent il y a 10.4 h (IMDb)
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 4 → couple suivant
+  ⏭️  « Tommy DeVito » écarté : Information people sportive sans interet en France
+  🔎 « Patriots » : 1 article(s) frais, le plus récent il y a 0.6 h (L'Équipe)
+  ⏭️  « Patriots » écarté : trop secondaire (3/10)
+  💰 2 sujets chauds analysés en UN seul appel (au lieu de 2)
+  🕐 8h (Paris) — rythme journée (39-81 min · 0 publié(s), 16 restant(s) sur 16.0 h) : 39-81 min
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  📖 1/2 articles lus en 0.0s (33 déjà en cache)
+  📄 13/36 article(s) sans corps lisible → recoupement sur titre et résumé seuls : CoinDesk · Ouest-France · Journal du Geek · The Block · Libération · Sciences et Avenir
+  ⛔ text-embedding-004 n'existe pas sur ce compte — écarté pour la suite du run
+  ⛔ embedding-001 n'existe pas sur ce compte — écarté pour la suite du run
+  🛑 Aucun couple clé+modèle disponible pour les vecteurs (0 restant(s))
+  🧠 Même événement (jugé) : « « Leurs attentes sont contradictoires … »
+  🧠 Même événement (jugé) : « Première rencontre entre Donald Trump … »
+  🧠 Même événement (jugé) : « Baptême du feu trumpien pour Gadi Eise… »
+  🧩 36 articles → 33 événement(s), dont 1 suivi(s) par 3 médias ou plus
+  ⏱️ gemini-3.5-flash-lite : 15 requêtes/min atteintes → pause 36 s
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : Présidentielle 2027 : Édouard Philippe ne veut pas c
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : US chip crackdown tests China trade truce ahead of J
+  🚨 Sujet chaud (breaking, 1 médias) : US Congress passes AI chip export restrictions in 
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 73.5/100 = gravité 7/10 → 32 + frais 0.5h +16 + primeur absolue +8 + portée mondiale +18
+  🕒 Âge de l'article : 0.5h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✂️ Tweet resserré localement (176 → 148 car.)
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : tech:1
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 4 médias) : L’austère Gadi Eisenkot reçu par Donald Trump sous
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 79.5/100 = gravité 7/10 → 32 + 4 médias +7 + frais 0.6h +13 + thème porteur +10 + portée mondiale +18
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 5 → couple suivant
+  🧩 5 affirmation(s) : 4 partagée(s) · 1 divergente(s) · 1 exclusive(s)
+      [4m] Donald Trump et Gadi Eisenkot se rencontrent pour la première fois le mardi 22
+         ↳ La Tribune : La rencontre a lieu à Miami.
+         motif : Confusion géographique entre la résidence et la ville proche.
+      [4m] La gestion du dossier iranien est le sujet principal de la rencontre.
+      [2m] La rencontre est décrite comme très courte ou express.
+      [1m] ⚡exclusif Gadi Eisenkot doit repartir immédiatement après la rencontre.
+      [2m] La rencontre inclut des discussions sur Gaza, l'Arabie saoudite, le Liban et l
+  🕒 Âge de l'article : 0.4h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ pas de miniature RSS fournie par le flux
+  👤 Photo de Gadi Eisenkot (Wikipedia)
+  ⚠️ Page article illisible pour vidéo (HTTP Error 403: Forbidden)
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 1 médias) : US passes bill to ban prediction market bets on de
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 33.5/100 = gravité 7/10 → 32 + frais 4.5h +2
+  → Sujet chaud pas assez fort (score 34) → suivant
+  🚨 Sujet chaud (breaking, 1 médias) : SpaceX va tenter un double rattrapage inédit de sa
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 83.5/100 = gravité 7/10 → 32 + frais 0.1h +16 + thème porteur +10 + primeur absolue +8 + portée mondiale +18
+  🕒 Âge de l'article : 0.1h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✂️ Tweet resserré localement (178 → 145 car.)
+  🖼️🤝 Image récupérée chez un média jumeau (Numerama) — même sujet
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  📺 BFMTV illustre en plateau → photo d'un autre média retenue
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : Puces : les États-Unis durcissent leurs mesures
+  🚨 Sujet chaud (breaking, 1 médias) : Nintendo va diffuser le premier trailer du film Ze
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 60.0/100 = gravité 8/10 → 36 + frais 0.1h +16 + primeur absolue +8
+  🕒 Âge de l'article : 0.1h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✂️ Tweet resserré localement (164 → 113 car.)
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : energie:1
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 1 médias) : Early Ethereum buyer turns $31,600 into $155 milli
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 67.0/100 = gravité 8/10 → 36 + frais 1.9h +8 + primeur +5 + portée mondiale +18
+  🕒 Âge de l'article : 1.9h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✂️ Tweet resserré localement (248 → 134 car.)
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : energie:2
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  ⚽ API football-data : 2 match(s) sur 48h, dont France : 0
+  → 36 articles à analyser...
+  ♻️ 7/10 [world] (déjà analysé, cache) : L’austère Gadi Eisenkot reçu par Donald Trump sous
+  ♻️ 7/10 [space] (déjà analysé, cache) : SpaceX va tenter un double rattrapage inédit de sa
+  ♻️ 7/10 [world] (déjà analysé, cache) : "Il ne faut pas sous-estimer le risque de vide séc
+  ♻️ 7/10 [world] (déjà analysé, cache) : « Leurs attentes sont contradictoires »… À quoi s’
+  ♻️ 8/10 [world] (déjà analysé, cache) : Baptême du feu trumpien pour Gadi Eisenkot
+  ♻️ 6/10 [business] (déjà analysé, cache) : En Espagne, la tempête Diane détruit 320 voitures 
+  ♻️ 8/10 [space] (déjà analysé, cache) : 16e vol du Starship : première grande étape réussi
+  ♻️ 8/10 [gaming] (déjà analysé, cache) : Nintendo va diffuser le premier trailer du film Ze
+  ♻️ 6/10 [gaming] (déjà analysé, cache) : 5 ans de travail contre 20 minutes avec ChatGPT : 
+  ♻️ 7/10 [tech] (déjà analysé, cache) : US Congress passes AI chip export restrictions in 
+  ♻️ 7/10 [tech] (déjà analysé, cache) : US Congress passes AI chip export restrictions in 
+  ♻️ 7/10 [business] (déjà analysé, cache) : US passes bill to ban prediction market bets on de
+  ♻️ 7/10 [world] (déjà analysé, cache) : UN appoints caretaker chief as search for Guterres
+  ♻️ 7/10 [tech] (déjà analysé, cache) : House passes AI export control bills, sending them
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Speculation is part of markets and is maturing, no
+  ♻️ 8/10 [crypto] (déjà analysé, cache) : Early Ethereum buyer turns $31,600 into $155 milli
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Bitcoin stalls near $45,500 as Asian chip stocks s
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Bitcoin wallet provider Casa warns of phishing aft
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : DOJ shuts down 48 websites allegedly tied to crypt
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : House passes bill banning prediction market bets o
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Top 10 Best-Performing Crypto Assets of 2026
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Tom Lee's Bitmine Hits 5% of Ethereum Supply With 
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Venezuela’s sanctions are stablecoins’ proof of co
+  ♻️ 7/10 [ai] (déjà analysé, cache) : Microsoft CEO blasts AI labs for creating a cybers
+  ♻️ 8/10 [tech] (déjà analysé, cache) : Nvidia scandal propels Congress to crack down on c
+  ♻️ 7/10 [tech] (déjà analysé, cache) : Congress approves warrantless surveillance — but s
+  ♻️ 8/10 [tech] (déjà analysé, cache) : Congress Just Took the AI Chip War Against China I
+  🧠 Batch analyse de 9 articles...
+  ✅ 8/10 [tech] mondiale: Puces : les États-Unis durcissent leurs mesures
+  ✅ 9/10 [world] mondiale: Première rencontre entre Donald Trump et le nouv
+  🌍 7/10 sans portée internationale : Le FC Barcelone, son ancien président et le frère 
+  📉 3/10: Neige industrielle, neige de pollution, neige de cultur
+  📉 4/10: Présidentielle 2027 : Édouard Philippe ne veut pas croi
+  🌍 6/10 sans portée internationale : AVC chez les jeunes : une tendance qui inquiète le
+  📉 5/10: Pendant que le PDG d’Epic Games chante les louanges de 
+  📉 3/10: Les jeux nommés aux Game Awards en promo sur Steam : en
+  ⏩ Doublon: US chip crackdown tests China trade truce ahead of Jan.
+  🏁 Classement final (score · médias · âge) :
+     10/10 · 4 média(s) · 0.4h — L’austère Gadi Eisenkot reçu par Donald Trum
+     10/10 · 4 média(s) · 0.3h — Première rencontre entre Donald Trump et le 
+     10/10 · 3 média(s) · 0.9h — Baptême du feu trumpien pour Gadi Eisenkot
+     10/10 · 5 média(s) · 0.5h — US Congress passes AI chip export restrictio
+     10/10 · 5 média(s) · 0.5h — US Congress passes AI chip export restrictio
+  ✂️ Éphéméride resserré (201 → 82 car.)
+  ⚠️ Histoire échouée : 'histoire'
+  → 1 sélectionné(s) [world]
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✂️ Tweet resserré localement (207 → 160 car.)
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ pas de miniature RSS fournie par le flux
+  👤 Photo de Gadi Eisenkot (Wikipedia)
+  🕒 Âge de l'article à la publication : 0.4h (frais ✅)
+  ❌ Post X échoué : 402 Payment Required
+credits depleted
+  📵 Meta ignoré (réservé aux rendez-vous : decryptage, recap, saviez)
+  ⏸️ Instagram en pause (anti-blocage : min 90 min entre posts)
+  ⚠️ Aucune plateforme n'a publié — sujet NON consommé, réessai au prochain run : L’austère Gadi Eisenkot reçu par Donald Trump sous les 
+
+  ── Bilan du cycle (264 s) ──
+     écartés : 3 sujet banal · 2 sans portée internationale
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         3. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         4. clé 1 × gemini-3.6-flash             🚫 quota
+         5. clé 1 × gemini-3-flash               ⛔ inexistant
+         6. clé 2 × gemini-3.5-flash-lite        🚫 quota
+         7. clé 2 × gemini-3.1-flash-lite        🚫 quota
+         8. clé 2 × gemini-2.5-flash-lite        ⛔ inexistant
+         9. clé 2 × gemini-3.6-flash             🚫 quota
+        10. clé 2 × gemini-3-flash               ⛔ inexistant
+        11. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        12. clé 3 × gemini-3.1-flash-lite        🚫 quota
+        13. clé 3 × gemini-2.5-flash-lite        ⛔ inexistant
+        14. clé 3 × gemini-3.6-flash             🚫 quota
+        15. clé 3 × gemini-3-flash               ⛔ inexistant
+        16. clé 4 × gemini-3.5-flash-lite        ✅
+        17. clé 4 × gemini-3.5-flash-lite        ✅
+        18. clé 4 × gemini-3.5-flash-lite        🚫 quota
+        19. clé 4 × gemini-3.1-flash-lite        🚫 quota
+        20. clé 4 × gemini-3.6-flash             🚫 quota
+        21. clé 5 × gemini-3.5-flash-lite        ✅
+        22. clé 5 × gemini-3.5-flash-lite        ✅
+        23. clé 5 × gemini-3.5-flash-lite        ✅
+        24. clé 1 × gemini-embedding-001         🚫 quota
+        25. clé 1 × text-embedding-004           ⛔ inexistant
+        26. clé 1 × embedding-001                ⛔ inexistant
+        27. clé 2 × gemini-embedding-001         🚫 quota
+        28. clé 2 × text-embedding-004           ⛔ inexistant
+        29. clé 2 × embedding-001                ⛔ inexistant
+        30. clé 3 × gemini-embedding-001         🚫 quota
+        31. clé 3 × text-embedding-004           ⛔ inexistant
+        32. clé 3 × embedding-001                ⛔ inexistant
+        33. clé 4 × gemini-embedding-001         🚫 quota
+        34. clé 4 × text-embedding-004           ⛔ inexistant
+        35. clé 4 × embedding-001                ⛔ inexistant
+        36. clé 5 × gemini-embedding-001         🚫 quota
+        37. clé 5 × text-embedding-004           ⛔ inexistant
+        38. clé 5 × embedding-001                ⛔ inexistant
+        39. clé 5 × gemini-3.5-flash-lite        ✅
+        40. clé 5 × gemini-3.5-flash-lite        ✅
+        … et 22 autres
+     jamais essayé ce cycle : clé 4 × gemini-3-flash · clé 4 × gemini-2.5-flash-lite · clé 5 × gemini-3-flash · clé 5 × gemini-2.5-flash-lite · clé 5 × gemini-3.6-flash
+     clés Gemini : 5/5 disponible(s)
+     texte : 2/15 couple(s) clé+modèle disponible(s)
+        prochain : clé 5 × gemini-3.1-flash-lite
+     vecteurs : 0/5 couple(s) clé+modèle disponible(s)
+     vecteurs restants : gemini 001 788
+     modèles écartés (inexistants) : embedding-001, gemini-2.5-flash-lite, gemini-3-flash, text-embedding-004
+     jetons Gemini : 87,003 entrée · 2,950 sortie
+     ✅ aucun appel payant
