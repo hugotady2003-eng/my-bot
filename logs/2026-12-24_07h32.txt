@@ -1,0 +1,134 @@
+
+[07:31] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : ã¯ãªã¹ãã¹, ããã«ã¤, ãµã³ã¿ãã, #ã¡ãªã¯ãªauPAY, #KingReview
+  🌍 « KingReview » : aucune reprise en français, source internationale retenue
+  🌍 « Christmas Eve » : aucune reprise en français, source internationale retenue
+  🔎 « Christmas Eve » : 1 article(s) frais, le plus récent il y a 3.0 h (WCVB)
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  ⏭️  « Christmas Eve » écarté : Météo hivernale locale aux USA, sans intérêt français
+  🕐 7h (Paris) — rythme journée (41-86 min · 0 publié(s), 16 restant(s) sur 17.0 h) : 41-86 min
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  📖 1/3 articles lus en 0.6s (67 déjà en cache)
+  📄 11/71 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Libération · Ouest-France · CoinDesk · Journal du Geek · Blockworks
+  ⛔ text-embedding-004 n'existe pas sur ce compte — écarté pour la suite du run
+  ⛔ embedding-001 n'existe pas sur ce compte — écarté pour la suite du run
+  🛑 Aucun couple clé+modèle disponible pour les vecteurs (0 restant(s))
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 5 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 5 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 5 → couple suivant
+  🧩 71 articles → 71 événement(s)
+  ⚪ Écarté (-2, pénalisé par « comment  ») : "Je pensais que ça allait être un énorme flop" : com
+  🕒 Sujet chaud mais article ancien (6h) → pas de breaking sur du réchauffé → suivant
+  🚨 Sujet chaud (breaking, 1 médias) : En Ukraine, sous couvert de « trêve de Noël », la 
+  ⚠️ Note de gravité hors bornes (77) → ramenée dans 0-10
+  🧮 Score 67.0/100 = gravité 10/10 → 45 + frais 2.0h +4 + portée mondiale +18
+  🕒 Âge de l'article : 2.0h (frais ✅)
+  ❌ Publication sujet chaud échouée : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiL5kJwmLyZDAbq4AiUx4'}
+  🚨 Sujet chaud (breaking, 1 médias) : Mélange des genres, conflit d’intérêts, enrichisse
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 72.5/100 = gravité 7/10 → 32 + frais 1.5h +8 + thème porteur +10 + primeur +5 + portée mondiale +18
+  🕒 Âge de l'article : 1.5h (frais ✅)
+  ❌ Publication sujet chaud échouée : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiL5kYycxZass3mncNDdP'}
+  🚨 Sujet chaud (breaking, 1 médias) : Guerre en Ukraine : la trêve de Noël a débuté aprè
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 79.5/100 = gravité 9/10 → 40 + frais 0.9h +13 + primeur absolue +8 + portée mondiale +18
+  🕒 Âge de l'article : 0.9h (frais ✅)
+  ❌ Breaking échoué : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiL5kpznPMCwZrdWQ26Jq'}
+  🕒 Sujet chaud mais article ancien (14h) → pas de breaking sur du réchauffé → suivant
+  ⚽ API football-data : 0 match(s) sur 48h, dont France : 0
+  → 71 articles à analyser...
+  ♻️ 7/10 [world] (déjà analysé, cache) : Mélange des genres, conflit d’intérêts, enrichisse
+  ♻️ 9/10 [world] (déjà analysé, cache) : La trêve de Noël entre la Russie et l'Ukraine a dé
+  ♻️ 9/10 [world] (déjà analysé, cache) : Guerre en Ukraine : la trêve de Noël a débuté aprè
+  ♻️ 7/10 [world] (déjà analysé, cache) : En Ukraine, l’espoir d’un cessez-le-feu avec la Ru
+  ♻️ 7/10 [business] (déjà analysé, cache) : Virements bloqués à Noël et au Nouvel An : attenti
+  ♻️ 10/10 [breaking] (déjà analysé, cache) : Mort de Brigitte Bardot
+  ♻️ 8/10 [space] (déjà analysé, cache) : Musk's SpaceX says it restricted Starlink in Ukrai
+  ♻️ 7/10 [world] (déjà analysé, cache) : Trump administration blocked from deporting Somali
+  ♻️ 7/10 [world] (déjà analysé, cache) : Trump signs farm bill into law, shoring up ag safe
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Crypto inflows to sanctioned entities fell 32% to 
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : SEC, CFTC face mounting political headwinds as the
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : The Year in Bitcoin 2026: War and Cryptography Thr
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Venezuela’s sanctions are stablecoins’ proof of co
+  ♻️ 7/10 [ai] (déjà analysé, cache) : Sam Altman proposes a new federal agency, says AI 
+  ♻️ 7/10 [tech] (déjà analysé, cache) : Tesla delivers its first Cybercab to a private cus
+  ♻️ 7/10 [space] (déjà analysé, cache) : SpaceX says it deliberately slowed Starlink in Ukr
+  ♻️ 7/10 [tech] (déjà analysé, cache) : Tesla delivers first steering-wheel-less Cybercab 
+  ♻️ 7/10 [space] (déjà analysé, cache) : Facing congressional inquiries, SpaceX details its
+  🎯 Pré-classement : 33 articles écartés, les 20 plus prometteurs partent en analyse
+  🧠 Batch analyse de 20 articles...
+  ❌ Batch analyse: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiL5m6gbkhJaxkJDaioGk'}
+  🏁 Classement final (score · médias · âge) :
+     10/10 · 4 média(s) · 0.9h — Guerre en Ukraine : la trêve de Noël a début
+     10/10 · 4 média(s) · 1.5h — Mélange des genres, conflit d’intérêts, enri
+     10/10 · 5 média(s) · 8.1h — La trêve de Noël entre la Russie et l'Ukrain
+     10/10 · 3 média(s) · 6.6h — Musk's SpaceX says it restricted Starlink in
+     10/10 · 3 média(s) · 8.9h — SpaceX says it deliberately slowed Starlink 
+  ⚠️ Histoire échouée : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiL5mR97CgcbK87LyJwX5'}
+  → 1 sélectionné(s) [world]
+  ❌ Envoi 'Guerre en Ukraine : la trêve de Noël a d': Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiL5mg2p1x6Ck5dW4exi3'}
+
+  ── Bilan du cycle (85 s) ──
+     écartés : 1 sujet banal
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         3. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         4. clé 1 × gemini-3.6-flash             🚫 quota
+         5. clé 1 × gemini-3-flash               ⛔ inexistant
+         6. clé 2 × gemini-3.5-flash-lite        ✅
+         7. clé 1 × gemini-embedding-001         🚫 quota
+         8. clé 1 × text-embedding-004           ⛔ inexistant
+         9. clé 1 × embedding-001                ⛔ inexistant
+        10. clé 2 × gemini-embedding-001         🚫 quota
+        11. clé 2 × text-embedding-004           ⛔ inexistant
+        12. clé 2 × embedding-001                ⛔ inexistant
+        13. clé 3 × gemini-embedding-001         🚫 quota
+        14. clé 3 × text-embedding-004           ⛔ inexistant
+        15. clé 3 × embedding-001                ⛔ inexistant
+        16. clé 4 × gemini-embedding-001         🚫 quota
+        17. clé 4 × text-embedding-004           ⛔ inexistant
+        18. clé 4 × embedding-001                ⛔ inexistant
+        19. clé 5 × gemini-embedding-001         🚫 quota
+        20. clé 5 × text-embedding-004           ⛔ inexistant
+        21. clé 5 × embedding-001                ⛔ inexistant
+        22. clé 2 × gemini-3.5-flash-lite        🚫 quota
+        23. clé 2 × gemini-3.1-flash-lite        🚫 quota
+        24. clé 2 × gemini-3.6-flash             🚫 quota
+        25. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        26. clé 3 × gemini-3.1-flash-lite        🚫 quota
+        27. clé 3 × gemini-3.6-flash             🚫 quota
+        28. clé 4 × gemini-3.5-flash-lite        🚫 quota
+        29. clé 4 × gemini-3.1-flash-lite        ✅
+        30. clé 4 × gemini-3.1-flash-lite        🚫 quota
+        31. clé 4 × gemini-3.6-flash             🚫 quota
+        32. clé 5 × gemini-3.5-flash-lite        🚫 quota
+        33. clé 5 × gemini-3.1-flash-lite        ✅
+        34. clé 5 × gemini-3.1-flash-lite        ✅
+        35. clé 5 × gemini-3.1-flash-lite        🚫 quota
+        36. clé 5 × gemini-3.6-flash             🚫 quota
+     jamais essayé ce cycle : clé 2 × gemini-3-flash · clé 2 × gemini-2.5-flash-lite · clé 3 × gemini-3-flash · clé 3 × gemini-2.5-flash-lite · clé 4 × gemini-3-flash · clé 4 × gemini-2.5-flash-lite · clé 5 × gemini-3-flash · clé 5 × gemini-2.5-flash-lite
+     clés Gemini : 5/5 disponible(s)
+     texte : 0/15 couple(s) clé+modèle disponible(s)
+     vecteurs : 0/5 couple(s) clé+modèle disponible(s)
+     vecteurs restants : gemini 001 787
+     modèles écartés (inexistants) : embedding-001, gemini-2.5-flash-lite, gemini-3-flash, text-embedding-004
+     jetons Gemini : 992 entrée · 44 sortie
+     ⚠️ 13 appel(s) payés chez Claude (le gratuit n'a pas suffi)
