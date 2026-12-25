@@ -1,0 +1,199 @@
+
+[19:31] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  💾 Décryptage réutilisé (déjà généré aujourd'hui, 0 coût)
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ pas de miniature RSS fournie par le flux
+  🖼️ Aucune vraie photo exploitable pour cet article
+  ⚠️ Décryptage reporté (aucune image) — le run continue.
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  ⚠️ gemini-2.5-flash-image indisponible (quota image épuisé)
+  ⚠️ gemini-3.1-flash-image indisponible (quota image épuisé)
+  🗓️ Aucun modèle d'image disponible → génération suspendue jusqu'à demain
+  ❌ Post X échoué : 402 Payment Required
+credits depleted
+  ❌ Sondage X échoué : 402 Payment Required
+credits depleted
+  ❌ Post Facebook échoué : HTTP Error 400: Bad Request | détail : {"error":{"message":"Error validating access token: Session has expired on Tuesday, 21-Jul-26 10:00:00 PDT. The current time is Friday, 25-Dec-26 10:31:49 PST.","type":"OAuthException","code":190,"error_subcode":463,"fbtrace_id":"A49o4geM1wrnhcbLSHppv_T"}}
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : Christmas, Harry Potter, ã¿ã¢ãªãã, #ç±çã¸ã¥ãã¢, #ãã­ã¤ã
+  🔎 « Harry Potter » : 1 article(s) frais, le plus récent il y a 2.7 h (Le Monde.fr)
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  ⏭️  « Harry Potter » écarté : Simple article de presse sans annonce officielle récente.
+  📈 2 sujet(s) en tendance trouvé(s) dans l'actualité du jour : #Kh101, #Christmas
+  🕐 19h (Paris) — rythme journée (25-45 min · 0 publié(s), 16 restant(s) sur 5.0 h) : 25-45 min
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  📖 4/5 articles lus en 0.8s (23 déjà en cache)
+  📄 7/28 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Libération · Ouest-France · CoinDesk · Blockworks
+  ⛔ text-embedding-004 n'existe pas sur ce compte — écarté pour la suite du run
+  ⛔ embedding-001 n'existe pas sur ce compte — écarté pour la suite du run
+  🧠 28 vecteurs calculés en 1 appel(s)
+  🧩 28 articles → 16 événement(s), dont 2 suivi(s) par 3 médias ou plus
+  🕒 Sujet chaud mais article ancien (6h) → pas de breaking sur du réchauffé → suivant
+  🚨 Sujet chaud (breaking, 3 médias) : Cancer du pancréas : «Je suis la plus heureuse du 
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧠 3 article(s) sur un autre sujet, écartés du dossier : BBC, La Tribune
+  🧮 Score 40.5/100 = gravité 7/10 → 32 + 3 médias +7 + frais 6.7h +2
+  → Sujet chaud pas assez fort (score 40) → suivant
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : Élection présidentielle, candidats: "Il faut qu'un t
+  🚨 Sujet chaud (breaking, 1 médias) : Athlétisme : mort à 28 ans du sprinteur sud-africa
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 75.5/100 = gravité 7/10 → 32 + frais 0.3h +16 + thème porteur +10 + primeur absolue +8 + portée internationale +10
+  🕒 Âge de l'article : 0.3h (frais ✅)
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ pas de miniature RSS fournie par le flux
+  🖼️ Aucune vraie photo exploitable pour cet article
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ pas de miniature RSS fournie par le flux
+  🖼️ Aucune vraie photo exploitable pour cet article
+  🚫 Aucune vraie photo → breaking SANS image (texte seul)
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🕒 Sujet chaud mais article ancien (21h) → pas de breaking sur du réchauffé → suivant
+  🚨 Sujet chaud (breaking, 8 médias) : Guerre en Ukraine : un missile russe pénètre dans 
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧠 1 article(s) sur un autre sujet, écartés du dossier : Ouest-France
+  🧮 Score 96.5/100 = gravité 9/10 → 40 + 8 médias +15 + frais 0.9h +13 + thème porteur +10 + portée mondiale +18
+  🔍 2 chiffre(s) confirmé(s) par plusieurs médias
+  🧩 9 affirmation(s) : 5 partagée(s) · 0 divergente(s) · 4 exclusive(s)
+      [6m] L'engin abattu en Finlande le 23 décembre était très probablement un missile d
+      [6m] Rien n'indique qu'il s'agissait d'un acte délibéré visant spécifiquement la Fi
+      [3m] La Finlande a convoqué l'ambassadeur russe pour demander des explications sur 
+      [6m] L'OTAN et plusieurs pays européens ont exprimé leur solidarité avec la Finland
+      [1m] ⚡exclusif Il s'agit de la première interception de ce type dans la région nordique et ba
+      [1m] ⚡exclusif Le missile a été abattu en partie parce qu'il volait à proximité d'un dépôt de
+      [1m] ⚡exclusif La Finlande avait reçu un avertissement de Saint-Pétersbourg concernant un obj
+      [2m] Une enquête préliminaire pour violation présumée du territoire a été ouverte p
+  🕒 Âge de l'article : 1.3h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 1 médias) : Russia and Ukraine Christmas truce holds but Kreml
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 51.5/100 = gravité 7/10 → 32 + frais 5.5h +2 + portée mondiale +18
+  🕒 Âge de l'article : 5.5h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  ⚽ API football-data : 0 match(s) sur 48h, dont France : 0
+  → 28 articles à analyser...
+  ♻️ 9/10 [world] (déjà analysé, cache) : Finlande : l’engin volant abattu mercredi était « 
+  ♻️ 7/10 [science] (déjà analysé, cache) : Cancer du pancréas : «Je suis la plus heureuse du 
+  ♻️ 7/10 [sports] (déjà analysé, cache) : Athlétisme : mort à 28 ans du sprinteur sud-africa
+  ♻️ 9/10 [world] (déjà analysé, cache) : L’engin volant abattu en Finlande est «probablemen
+  ♻️ 7/10 [world] (déjà analysé, cache) : La Finlande convoque l'ambassadeur de la Russie ap
+  ♻️ 7/10 [world] (déjà analysé, cache) : Engin volant abattu en Finlande: la France condamn
+  ♻️ 9/10 [world] (déjà analysé, cache) : Ce que l'on sait de l'engin volant abattu en Finla
+  ♻️ 6/10 [world] (déjà analysé, cache) : Tempêtes de neige, fortes pluies et vents violents
+  ♻️ 7/10 [world] (déjà analysé, cache) : Guerre en Ukraine : La trêve de Noël touche à sa f
+  ♻️ 7/10 [tech] (déjà analysé, cache) : Vol de données liées aux contraventions : un pirat
+  ♻️ 9/10 [world] (déjà analysé, cache) : Guerre en Ukraine : un missile russe pénètre dans 
+  ♻️ 7/10 [business] (déjà analysé, cache) : AOP : la nouvelle loi agricole de Donald Trump inq
+  ♻️ 6/10 [markets] (déjà analysé, cache) : Japon : un budget record de 875 milliards d’euros,
+  ♻️ 7/10 [world] (déjà analysé, cache) : Russia and Ukraine Christmas truce holds but Kreml
+  ♻️ 8/10 [world] (déjà analysé, cache) : 'We're on constant combat alert': Uneasy Christmas
+  ♻️ 8/10 [business] (déjà analysé, cache) : China warns of global economic chaos over US chip 
+  ♻️ 7/10 [tech] (déjà analysé, cache) : Sale of Meta smart glasses banned in Netherlands
+  ♻️ 7/10 [world] (déjà analysé, cache) : US and China agree to extend trade truce by six mo
+  ♻️ 7/10 [world] (déjà analysé, cache) : Trump administration blocked from deporting Somali
+  ♻️ 8/10 [crypto] (déjà analysé, cache) : UAE ‘Spy Sheikh’ gives up 49% stake in Trump famil
+  ♻️ 8/10 [crypto] (déjà analysé, cache) : Coinbase exploited for more than $80 million throu
+  ♻️ 8/10 [crypto] (déjà analysé, cache) : Bitcoin taps $50K, but Glassnode warns the market 
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Venezuela’s sanctions are stablecoins’ proof of co
+  🧠 Batch analyse de 5 articles...
+  📉 3/10: Élection présidentielle, candidats: "Il faut qu'un tri 
+  🌍 8/10 sans portée internationale : Une première mondiale : un hôpital espagnol réalis
+  📉 2/10: NordPass : -60 % sur le gestionnaire de mots de passe a
+  🌍 7/10 sans portée internationale : Al Jazeera ‘condemns’ Pakistan decision to close i
+  📉 5/10: How is Iran exporting oil despite the US naval blockade
+  🏁 Classement final (score · médias · âge) :
+     10/10 · 6 média(s) · 0.7h — L’engin volant abattu en Finlande est «proba
+     10/10 · 5 média(s) · 0.6h — Engin volant abattu en Finlande: la France c
+     10/10 · 5 média(s) · 0.6h — Guerre en Ukraine : La trêve de Noël touche 
+     10/10 · 6 média(s) · 1.1h — Ce que l'on sait de l'engin volant abattu en
+     10/10 · 6 média(s) · 1.3h — Guerre en Ukraine : un missile russe pénètre
+  ⚠️ Histoire échouée : 'histoire'
+  → 1 sélectionné(s) [world]
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  ⏱️ gemini-3.5-flash-lite : 15 requêtes/min atteintes → pause 19 s
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ pas de miniature RSS fournie par le flux
+  🖼️ Aucune vraie photo exploitable pour cet article
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ pas de miniature RSS fournie par le flux
+  🖼️ Aucune vraie photo exploitable pour cet article
+  🖼️ 8 image(s) trouvée(s) mais aucune n'a pu être téléchargée
+  🖼️ miniature RSS trop petite, écartée
+  🖼️ Aucune vraie photo exploitable pour cet article
+  🖼️🤝 Image récupérée chez un média jumeau (BFMTV) — même sujet
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : sobre:1
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  🕒 Âge de l'article à la publication : 0.7h (frais ✅)
+  📤 Upload vidéo sur X...
+  ✅ Vidéo uploadée
+  ❌ Post X échoué : 402 Payment Required
+credits depleted
+  ⚠️ Vidéo FB échouée : HTTP Error 400: Bad Request → fallback photo
+  ❌ Post Facebook échoué : HTTP Error 400: Bad Request | détail : {"error":{"message":"Error validating access token: Session has expired on Tuesday, 21-Jul-26 10:00:00 PDT. The current time is Friday, 25-Dec-26 10:34:00 PST.","type":"OAuthException","code":190,"error_subcode":463,"fbtrace_id":"ADQweTCIs61tmtvaJqUAkrH"}}
+  ❌ Post Instagram échoué : HTTP Error 400: Bad Request | détail : {"error":{"message":"Error validating access token: Session has expired on Tuesday, 21-Jul-26 10:00:00 PDT. The current time is Friday, 25-Dec-26 10:34:02 PST.","type":"OAuthException","code":190,"error_subcode":463,"fbtrace_id":"AHnCIUWz5CyNUDZq9vcpCCt"}}
+  ⚠️ Aucune plateforme n'a publié — sujet NON consommé, réessai au prochain run : L’engin volant abattu en Finlande est «probablement» un
+
+  ── Bilan du cycle (167 s) ──
+     écartés : 2 sans portée internationale · 1 sujet banal
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         3. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         4. clé 1 × gemini-3.6-flash             🚫 quota
+         5. clé 1 × gemini-3-flash               ⛔ inexistant
+         6. clé 2 × gemini-3.5-flash-lite        ✅
+         7. clé 2 × gemini-3.5-flash-lite        ✅
+         8. clé 2 × gemini-3.5-flash-lite        🚫 quota
+         9. clé 2 × gemini-3.1-flash-lite        🚫 quota
+        10. clé 2 × gemini-3.6-flash             🚫 quota
+        11. clé 3 × gemini-3.5-flash-lite        ✅
+        12. clé 1 × gemini-embedding-001         🚫 quota
+        13. clé 1 × text-embedding-004           ⛔ inexistant
+        14. clé 1 × embedding-001                ⛔ inexistant
+        15. clé 2 × gemini-embedding-001         🚫 quota
+        16. clé 2 × text-embedding-004           ⛔ inexistant
+        17. clé 2 × embedding-001                ⛔ inexistant
+        18. clé 3 × gemini-embedding-001         🚫 quota
+        19. clé 3 × text-embedding-004           ⛔ inexistant
+        20. clé 3 × embedding-001                ⛔ inexistant
+        21. clé 4 × gemini-embedding-001         ✅
+        22. clé 3 × gemini-3.5-flash-lite        ✅
+        23. clé 3 × gemini-3.5-flash-lite        ✅
+        24. clé 3 × gemini-3.5-flash-lite        ✅
+        25. clé 3 × gemini-3.5-flash-lite        ✅
+        26. clé 3 × gemini-3.5-flash-lite        ✅
+        27. clé 3 × gemini-3.5-flash-lite        ✅
+        28. clé 3 × gemini-3.5-flash-lite        ✅
+        29. clé 3 × gemini-3.5-flash-lite        ✅
+        30. clé 3 × gemini-3.5-flash-lite        ✅
+        31. clé 3 × gemini-3.5-flash-lite        ✅
+        32. clé 3 × gemini-3.5-flash-lite        ✅
+        33. clé 3 × gemini-3.5-flash-lite        ✅
+        34. clé 3 × gemini-3.5-flash-lite        ✅
+        35. clé 3 × gemini-3.5-flash-lite        ✅
+     jamais essayé ce cycle : clé 2 × gemini-3-flash · clé 2 × gemini-2.5-flash-lite · clé 3 × gemini-3.6-flash · clé 3 × gemini-3.1-flash-lite · clé 3 × gemini-3-flash · clé 3 × gemini-2.5-flash-lite · clé 4 × gemini-3.6-flash · clé 4 × gemini-3.1-flash-lite (+9)
+     clés Gemini : 5/5 disponible(s)
+     texte : 9/15 couple(s) clé+modèle disponible(s)
+        prochain : clé 3 × gemini-3.5-flash-lite
+     vecteurs : 2/5 couple(s) clé+modèle disponible(s)
+        prochain : clé 4 × gemini-embedding-001
+     vecteurs restants : gemini 001 0
+     modèles écartés (inexistants) : embedding-001, gemini-2.5-flash-lite, gemini-3-flash, text-embedding-004
+     jetons Gemini : 56,889 entrée · 2,337 sortie
+     ✅ aucun appel payant
