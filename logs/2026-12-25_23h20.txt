@@ -1,0 +1,230 @@
+
+[23:16] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  💾 Décryptage réutilisé (déjà généré aujourd'hui, 0 coût)
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ pas de miniature RSS fournie par le flux
+  🖼️ Aucune vraie photo exploitable pour cet article
+  ⚠️ Décryptage reporté (aucune image) — le run continue.
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  ❌ Sondage X échoué : 402 Payment Required
+credits depleted
+  📵 Meta ignoré (réservé aux rendez-vous : decryptage, recap, saviez)
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : Christmas, Packers, Zaire Franklin, Harry Potter, Celtics
+  🔎 « Packers » : 1 article(s) frais, le plus récent il y a 1.1 h (Touchdown Actu)
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  ⏭️  « Packers » écarté : trop secondaire (3/10)
+  🌍 « Zaire Franklin » : aucune reprise en français, source internationale retenue
+  🔎 « Zaire Franklin » : 1 article(s) frais, le plus récent il y a 1.3 h (NBC Sports)
+  ⏭️  « Zaire Franklin » écarté : trop secondaire (2/10)
+  🔎 « Harry Potter » : 1 article(s) frais, le plus récent il y a 6.5 h (Le Monde.fr)
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  ⏭️  « Harry Potter » écarté : Simple rediffusion sans annonce concrète.
+  🔎 « Celtics » : 1 article(s) frais, le plus récent il y a 2.8 h (Eurosport)
+  ⏭️  « Celtics » écarté : trop secondaire (4/10)
+  🔎 « Wemby » : 1 article(s) frais, le plus récent il y a 2.1 h (RDS)
+  ✅ « Wemby » retenu : Performance sportive exceptionnelle d'un joueur français maj (6/10) (+1 au score)
+  📈 3 sujet(s) en tendance trouvé(s) dans l'actualité du jour : #Knicks, #Christmas, #Wemby
+  ⛔ text-embedding-004 n'existe pas sur ce compte — écarté pour la suite du run
+  ⚠️ Embedding indisponible (modèle introuvable (models/text-embedding-004 is not found for API ver) → comparaison par mots-clés
+  🕐 23h (Paris) — rythme journée (25-45 min · 0 publié(s), 16 restant(s) sur 1.0 h) : 25-45 min
+  📖 1/1 articles lus en 0.0s (19 déjà en cache)
+  📄 3/21 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Libération · CoinDesk · Blockworks
+  ⛔ embedding-001 n'existe pas sur ce compte — écarté pour la suite du run
+  🧠 20 vecteurs calculés en 1 appel(s)
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 3 → couple suivant
+  🧠 Même événement (jugé) : « Christmas truce between Russia and Ukr… »
+  🧠 Même événement (jugé) : « Ukrainians fear renewed attacks as Chr… »
+  🧩 21 articles → 12 événement(s), dont 2 suivi(s) par 3 médias ou plus
+  🚨 Sujet chaud (breaking, 5 médias) : Ce que l'on sait de l'engin volant abattu en Finla
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 81.5/100 = gravité 9/10 → 40 + 5 médias +11 + frais 4.8h +2 + thème porteur +10 + portée mondiale +18
+  🔍 1 chiffre(s) confirmé(s) par plusieurs médias
+  🧩 9 affirmation(s) : 5 partagée(s) · 1 divergente(s) · 4 exclusive(s)
+      [5m] L'engin abattu dans l'espace aérien finlandais est très probablement un missil
+      [3m] Le président finlandais Alexander Stubb a qualifié l'incident de très grave et
+      [3m] Les autorités estiment qu'il ne s'agit pas d'un acte délibéré visant spécifiqu
+      [2m] La Finlande a convoqué l'ambassadeur de Russie pour lui demander des explicati
+      [2m] C'est la première fois qu'une telle interception de missile a lieu dans la rég
+         ↳ France Info : Il s'agit d'un incident inédit depuis plus de quatre-vingts ans 
+         motif : Référence à des époques différentes pour souligner le caractère inédit
+      [1m] ⚡exclusif Le missile a été abattu en partie parce qu'il volait à proximité d'un dépôt de
+      [1m] ⚡exclusif La France a fermement condamné la violation de l'espace aérien finlandais et e
+      [1m] ⚡exclusif La Finlande avait reçu un avertissement préalable du centre régional de contrô
+  🕒 Âge de l'article : 4.8h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 5 médias) : Missile russe abattu en Finlande : nouveau signe d
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 81.5/100 = gravité 9/10 → 40 + 5 médias +11 + frais 4.8h +2 + thème porteur +10 + portée mondiale +18
+  🔍 1 chiffre(s) confirmé(s) par plusieurs médias
+  ⏱️ gemini-3.5-flash-lite : 15 requêtes/min atteintes → pause 15 s
+  🧩 9 affirmation(s) : 5 partagée(s) · 0 divergente(s) · 4 exclusive(s)
+      [5m] Un missile de croisière russe Kh-101 a pénétré dans l'espace aérien finlandais
+      [3m] Le président finlandais Alexander Stubb a qualifié l'incident de très grave et
+      [3m] Les autorités finlandaises estiment qu'il ne s'agit pas d'un acte délibéré vis
+      [2m] C'est la première fois qu'une telle interception de missile russe a lieu dans 
+      [2m] La Finlande a convoqué l'ambassadeur russe pour exiger des explications sur ce
+      [1m] ⚡exclusif Le missile a été abattu en partie parce qu'il volait à proximité d'un dépôt de
+      [1m] ⚡exclusif La Finlande avait reçu un avertissement préalable du centre régional de contrô
+      [1m] ⚡exclusif La France a officiellement condamné cette violation de l'espace aérien et expr
+  🕒 Âge de l'article : 2.5h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ⏱️ gemini-3.5-flash-lite : 15 requêtes/min atteintes → pause 20 s
+  🖼️ 8 image(s) trouvée(s) mais aucune n'a pu être téléchargée
+  🖼️ miniature RSS trop petite, écartée
+  👤 Photo de Alexander Stubb (Wikipedia)
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 3 médias) : Le cessez-le-feu de 48 heures à l'occasion de Noël
+  ⏱️ gemini-3.5-flash-lite : 15 requêtes/min atteintes → pause 4 s
+  🧮 Score 68.5/100 = gravité 7/10 → 32 + 3 médias +7 + frais 1.1h +8 + imprévu 6/10 +4 + portée mondiale +18
+  ⏱️ gemini-3.5-flash-lite : 15 requêtes/min atteintes → pause 3 s
+  🧩 5 affirmation(s) : 2 partagée(s) · 0 divergente(s) · 3 exclusive(s)
+      [3m] Le cessez-le-feu de 48 heures à l'occasion de Noël entre la Russie et l'Ukrain
+      [1m] ⚡exclusif La trêve temporaire était la première de trois trêves négociées par les États-
+      [1m] ⚡exclusif La Russie affirme que l'Ukraine a violé le cessez-le-feu 3 210 fois, tandis qu
+      [1m] ⚡exclusif Quatre personnes ont été blessées dans des attaques russes dans la région de Z
+      [2m] Des alertes ont été entendues en Ukraine et les habitants redoutent de nouvell
+  🕒 Âge de l'article : 0.1h (frais ✅)
+  ⚠️ gemini-2.5-flash-image indisponible (quota image épuisé)
+  ⚠️ gemini-3.1-flash-image indisponible (quota image épuisé)
+  🗓️ Aucun modèle d'image disponible → génération suspendue jusqu'à demain
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : sobre:1
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 1 médias) : Dix points dans la dernière minute, 41 au total : 
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 69.0/100 = gravité 8/10 → 36 + frais 1.7h +8 + thème porteur +10 + primeur +5 + portée internationale +10
+  🕒 Âge de l'article : 1.7h (frais ✅)
+  📈 Hashtag(s) en tendance : #Spurs, #Knicks
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  📈 Hashtag(s) en tendance : #Spurs, #Knicks
+  ✂️ Tweet resserré localement (212 → 150 car.)
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 3 médias) : Christmas truce between Russia and Ukraine ends wi
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 64.5/100 = gravité 7/10 → 32 + 3 médias +7 + frais 1.1h +8 + portée mondiale +18
+  🧩 5 affirmation(s) : 2 partagée(s) · 0 divergente(s) · 3 exclusive(s)
+      [3m] Le cessez-le-feu de Noël de 48 heures entre la Russie et l'Ukraine a pris fin 
+      [1m] ⚡exclusif La Russie accuse l'Ukraine d'avoir violé le cessez-le-feu à 3 210 reprises, ta
+      [1m] ⚡exclusif Quatre personnes ont été blessées par des attaques russes dans la région de Za
+      [2m] La trêve temporaire a été négociée par les États-Unis dans le cadre d'une séri
+      [1m] ⚡exclusif Moscou a refusé de prolonger le cessez-le-feu malgré les appels de Kiev et de 
+  🕒 Âge de l'article : 1.1h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : sobre:0
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : NBA : 41 points de Wemby et les Spurs prennent leur 
+  ⚽ API football-data : 0 match(s) sur 48h, dont France : 0
+  → 21 articles à analyser...
+  ♻️ 9/10 [world] (déjà analysé, cache) : Missile russe abattu en Finlande : nouveau signe d
+  ♻️ 7/10 [sports] (déjà analysé, cache) : Athlétisme : mort à 28 ans du sprinteur sud-africa
+  ♻️ 7/10 [world] (déjà analysé, cache) : La Finlande convoque l'ambassadeur de la Russie ap
+  ♻️ 7/10 [world] (déjà analysé, cache) : Le cessez-le-feu de 48 heures à l'occasion de Noël
+  ♻️ 9/10 [world] (déjà analysé, cache) : Ce que l'on sait de l'engin volant abattu en Finla
+  ♻️ 9/10 [world] (déjà analysé, cache) : Guerre en Ukraine : un missile russe pénètre dans 
+  ♻️ 7/10 [world] (déjà analysé, cache) : La France condamne "la violation de l’espace aérie
+  ♻️ 8/10 [sports] (déjà analysé, cache) : Dix points dans la dernière minute, 41 au total : 
+  ♻️ 7/10 [business] (déjà analysé, cache) : AOP : la nouvelle loi agricole de Donald Trump inq
+  ♻️ 6/10 [markets] (déjà analysé, cache) : Japon : un budget record de 875 milliards d’euros,
+  ♻️ 7/10 [world] (déjà analysé, cache) : Christmas truce between Russia and Ukraine ends wi
+  ♻️ 8/10 [business] (déjà analysé, cache) : China warns of global economic chaos over US chip 
+  ♻️ 8/10 [business] (déjà analysé, cache) : China warns of global economic chaos over US chip 
+  ♻️ 7/10 [tech] (déjà analysé, cache) : Sale of Meta smart glasses banned in Netherlands
+  ♻️ 7/10 [world] (déjà analysé, cache) : Trump administration blocked from deporting Somali
+  ♻️ 7/10 [world] (déjà analysé, cache) : Ukrainians fear renewed attacks as Christmas cease
+  ♻️ 8/10 [crypto] (déjà analysé, cache) : UAE ‘Spy Sheikh’ gives up 49% stake in Trump famil
+  ♻️ 8/10 [crypto] (déjà analysé, cache) : Coinbase exploited for more than $80 million throu
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Lido operator Launchnodes to exit Ethereum validat
+  ♻️ 8/10 [crypto] (déjà analysé, cache) : Bitcoin taps $50K, but Glassnode warns the market 
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Venezuela’s sanctions are stablecoins’ proof of co
+  🏁 Classement final (score · médias · âge) :
+     10/10 · 3 média(s) · 2.6h — Missile russe abattu en Finlande : nouveau s
+     10/10 · 3 média(s) · 2.1h — La France condamne "la violation de l’espace
+     10/10 · 1 média(s) · 1.7h — Dix points dans la dernière minute, 41 au to
+     8/10 · 1 média(s) · 0.2h — Le cessez-le-feu de 48 heures à l'occasion d
+     8/10 · 1 média(s) · 0.5h — Lido operator Launchnodes to exit Ethereum v
+  ⚠️ Histoire échouée : 'histoire'
+  → 1 sélectionné(s) [world]
+  🖼️ 8 image(s) trouvée(s) mais aucune n'a pu être téléchargée
+  🖼️ miniature RSS trop petite, écartée
+  👤 Photo de Alexander Stubb (Wikipedia)
+  🕒 Âge de l'article à la publication : 2.6h (frais ✅)
+  ❌ Post X échoué : 402 Payment Required
+credits depleted
+  📵 Meta ignoré (réservé aux rendez-vous : decryptage, recap, saviez)
+  ⏸️ Instagram en pause (anti-blocage : min 90 min entre posts)
+  ⚠️ Aucune plateforme n'a publié — sujet NON consommé, réessai au prochain run : Missile russe abattu en Finlande : nouveau signe de la 
+
+  ── Bilan du cycle (230 s) ──
+     écartés : 1 sujet banal
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         3. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         4. clé 1 × gemini-3.6-flash             🚫 quota
+         5. clé 1 × gemini-3-flash               ⛔ inexistant
+         6. clé 2 × gemini-3.5-flash-lite        🚫 quota
+         7. clé 2 × gemini-3.1-flash-lite        ✅
+         8. clé 2 × gemini-3.1-flash-lite        🚫 quota
+         9. clé 2 × gemini-3.6-flash             🚫 quota
+        10. clé 3 × gemini-3.5-flash-lite        ✅
+        11. clé 3 × gemini-3.5-flash-lite        ✅
+        12. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        13. clé 3 × gemini-3.1-flash-lite        ✅
+        14. clé 3 × gemini-3.1-flash-lite        ✅
+        15. clé 3 × gemini-3.1-flash-lite        ✅
+        16. clé 1 × gemini-embedding-001         🚫 quota
+        17. clé 1 × embedding-001                ⛔ inexistant
+        18. clé 2 × gemini-embedding-001         🚫 quota
+        19. clé 2 × embedding-001                ⛔ inexistant
+        20. clé 3 × gemini-embedding-001         🚫 quota
+        21. clé 3 × embedding-001                ⛔ inexistant
+        22. clé 4 × gemini-embedding-001         🚫 quota
+        23. clé 4 × embedding-001                ⛔ inexistant
+        24. clé 5 × gemini-embedding-001         ✅
+        25. clé 3 × gemini-3.1-flash-lite        🚫 quota
+        26. clé 3 × gemini-3.6-flash             🚫 quota
+        27. clé 4 × gemini-3.5-flash-lite        ✅
+        28. clé 4 × gemini-3.5-flash-lite        ✅
+        29. clé 4 × gemini-3.5-flash-lite        ✅
+        30. clé 4 × gemini-3.5-flash-lite        ✅
+        31. clé 4 × gemini-3.5-flash-lite        ✅
+        32. clé 4 × gemini-3.5-flash-lite        ✅
+        33. clé 4 × gemini-3.5-flash-lite        ✅
+        34. clé 4 × gemini-3.5-flash-lite        ✅
+        35. clé 4 × gemini-3.5-flash-lite        ✅
+        36. clé 4 × gemini-3.5-flash-lite        ✅
+        37. clé 4 × gemini-3.5-flash-lite        ✅
+        38. clé 4 × gemini-3.5-flash-lite        ✅
+        39. clé 4 × gemini-3.5-flash-lite        ✅
+        40. clé 4 × gemini-3.5-flash-lite        ✅
+        … et 9 autres
+     jamais essayé ce cycle : clé 2 × gemini-3-flash · clé 2 × gemini-2.5-flash-lite · clé 3 × gemini-3-flash · clé 3 × gemini-2.5-flash-lite · clé 4 × gemini-3-flash · clé 4 × gemini-3.1-flash-lite · clé 4 × gemini-3.6-flash · clé 4 × gemini-2.5-flash-lite (+5)
+     clés Gemini : 5/5 disponible(s)
+     texte : 6/15 couple(s) clé+modèle disponible(s)
+        prochain : clé 4 × gemini-3.5-flash-lite
+     vecteurs : 1/5 couple(s) clé+modèle disponible(s)
+        prochain : clé 5 × gemini-embedding-001
+     vecteurs restants : gemini 001 0
+     modèles écartés (inexistants) : embedding-001, gemini-2.5-flash-lite, gemini-3-flash, text-embedding-004
+     jetons Gemini : 81,411 entrée · 4,491 sortie
+     ✅ aucun appel payant
