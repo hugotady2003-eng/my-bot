@@ -1,0 +1,144 @@
+
+[00:01] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : Christmas, Packers, Zaire Franklin, Harry Potter, Celtics
+  🔎 « Packers » : 1 article(s) frais, le plus récent il y a 1.9 h (Touchdown Actu)
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 4 → couple suivant
+  ⏭️  « Packers » écarté : trop secondaire (2/10)
+  🌍 « Zaire Franklin » : aucune reprise en français, source internationale retenue
+  🔎 « Zaire Franklin » : 1 article(s) frais, le plus récent il y a 0.7 h (Bleacher Report)
+  ⏭️  « Zaire Franklin » écarté : trop secondaire (1/10)
+  🔎 « Harry Potter » : 1 article(s) frais, le plus récent il y a 7.2 h (Le Monde.fr)
+  ⏭️  « Harry Potter » écarté : Simple rediffusion sans annonce concrète.
+  🔎 « Celtics » : 1 article(s) frais, le plus récent il y a 3.5 h (Eurosport)
+  ⏭️  « Celtics » écarté : trop secondaire (4/10)
+  🔎 « Wemby » : 1 article(s) frais, le plus récent il y a 2.9 h (RDS)
+  ⏭️  « Wemby » écarté : trop secondaire (5/10)
+  🌍 « Monangai » : aucune reprise en français, source internationale retenue
+  🔎 « Monangai » : 1 article(s) frais, le plus récent il y a 1.8 h (FOX Sports)
+  ⏭️  « Monangai » écarté : trop secondaire (1/10)
+  📈 2 sujet(s) en tendance trouvé(s) dans l'actualité du jour : #Knicks, #Christmas
+  ⛔ text-embedding-004 n'existe pas sur ce compte — écarté pour la suite du run
+  ⚠️ Embedding indisponible (modèle introuvable (models/text-embedding-004 is not found for API ver) → comparaison par mots-clés
+  📖 1/1 articles lus en 0.1s (20 déjà en cache)
+  📄 3/22 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Libération · CoinDesk · Blockworks
+  ⛔ embedding-001 n'existe pas sur ce compte — écarté pour la suite du run
+  🧠 21 vecteurs calculés en 1 appel(s)
+  🧠 Même événement (jugé) : « Christmas truce between Russia and Ukr… »
+  🧩 22 articles → 13 événement(s), dont 1 suivi(s) par 3 médias ou plus
+  🚨 Sujet chaud (breaking, 5 médias) : Missile russe abattu en Finlande : nouveau signe d
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 81.5/100 = gravité 9/10 → 40 + 5 médias +11 + frais 5.6h +2 + thème porteur +10 + portée mondiale +18
+  🔍 1 chiffre(s) confirmé(s) par plusieurs médias
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 4 → couple suivant
+  ⚠️ gemini-3.6-flash (clé 4) : Expecting value: line 1 column 1 (char 0) → couple suivant
+  🧩 7 affirmation(s) : 4 partagée(s) · 1 divergente(s) · 3 exclusive(s)
+      [5m] Un missile de croisière russe Kh-101 a pénétré dans l'espace aérien finlandais
+         ↳ France Info : L'engin abattu est qualifié prudemment d'objet volant non identi
+         motif : Précisions obtenues lors de l'enquête ultérieure.
+      [4m] Le président finlandais Alexander Stubb a déclaré qu'il n'y avait aucune preuv
+      [2m] Helsinki a convoqué l'ambassadeur russe et qualifié l'incident de très grave e
+      [2m] C'est la première fois qu'une telle interception d'un missile russe se produit
+      [1m] ⚡exclusif Le missile a été abattu en partie parce qu'il volait à proximité d'un dépôt de
+      [1m] ⚡exclusif La Finlande avait reçu un avertissement du centre de contrôle aérien de Saint-
+      [1m] ⚡exclusif La France a condamné fermement la violation de l'espace aérien finlandais et e
+  🌙 Sujet fort (score 82) mais nuit → il attendra le matin
+  🕒 Sujet chaud mais article ancien (8h) → pas de breaking sur du réchauffé → suivant
+  🚨 Sujet chaud (breaking, 2 médias) : Au moins deux explosions entendues à Kiev peu aprè
+  ⚠️ gemini-3.6-flash (clé 4) : Expecting property name enclosed in double quotes: line 5 co → couple suivant
+  ⚠️ gemini-3.6-flash (clé 4) : Unterminated string starting at: line 2 column 3 (char 4) → couple suivant
+  🧮 Score 75.0/100 = gravité 8/10 → 36 + 2 médias +4 + frais 0.4h +16 + imprévu 7/10 +4 + primeur +5 + portée internationale +10
+  ⚠️ gemini-3.6-flash (clé 4) : Expecting value: line 1 column 1 (char 0) → couple suivant
+  🧩 5 affirmation(s) : 2 partagée(s) · 0 divergente(s) · 3 exclusive(s)
+      [1m] ⚡exclusif Au moins deux explosions ont été entendues à Kiev peu après la fin du cessez-l
+      [2m] La trêve de Noël de 48 heures entre la Russie et l'Ukraine a officiellement pr
+      [2m] Les deux camps s'accusent mutuellement d'avoir violé le cessez-le-feu à de mul
+      [1m] ⚡exclusif La Russie affirme avoir pleinement respecté la trêve tandis que l'Ukraine l'ac
+      [1m] ⚡exclusif Quatre personnes ont été blessées dans des attaques russes dans la région de Z
+  🌙 Sujet fort (score 75) mais nuit → il attendra le matin
+  🚨 Sujet chaud (breaking, 1 médias) : Dix points dans la dernière minute, 41 au total : 
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 60.0/100 = gravité 8/10 → 36 + frais 2.5h +4 + thème porteur +10 + portée internationale +10
+  🌙 Sujet fort (score 60) mais nuit → il attendra le matin
+  🚨 Sujet chaud (breaking, 2 médias) : Christmas truce between Russia and Ukraine ends wi
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 66.5/100 = gravité 7/10 → 32 + 2 médias +4 + frais 0.4h +16 + primeur +5 + portée internationale +10
+  ⚠️ gemini-3.6-flash (clé 4) : Unterminated string starting at: line 5 column 18 (char 148) → couple suivant
+  🧩 4 affirmation(s) : 1 partagée(s) · 0 divergente(s) · 3 exclusive(s)
+      [2m] Le cessez-le-feu de Noël de 48 heures entre la Russie et l'Ukraine a pris fin 
+      [1m] ⚡exclusif Des explosions et des alertes aux missiles ont été constatées à Kiev peu de te
+      [1m] ⚡exclusif La Russie affirme avoir respecté pleinement le cessez-le-feu tout en accusant 
+      [1m] ⚡exclusif L'Ukraine accuse la Russie de centaines de violations de la trêve et rapporte 
+  🌙 Sujet fort (score 66) mais nuit → il attendra le matin
+  ⚽ API football-data : 0 match(s) sur 48h, dont France : 0
+  🌙 Nuit : actualités normales suspendues (seules les alertes vitales passent)
+  → 22 articles à analyser...
+  → Rien à publier.
+
+  ── Bilan du cycle (148 s) ──
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         3. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         4. clé 1 × gemini-3.6-flash             🚫 quota
+         5. clé 1 × gemini-3-flash               ⛔ inexistant
+         6. clé 2 × gemini-3.5-flash-lite        🚫 quota
+         7. clé 2 × gemini-3.1-flash-lite        🚫 quota
+         8. clé 2 × gemini-2.5-flash-lite        ⛔ inexistant
+         9. clé 2 × gemini-3.6-flash             🚫 quota
+        10. clé 2 × gemini-3-flash               ⛔ inexistant
+        11. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        12. clé 3 × gemini-3.1-flash-lite        🚫 quota
+        13. clé 3 × gemini-2.5-flash-lite        ⛔ inexistant
+        14. clé 3 × gemini-3.6-flash             🚫 quota
+        15. clé 3 × gemini-3-flash               ⛔ inexistant
+        16. clé 4 × gemini-3.5-flash-lite        🚫 quota
+        17. clé 4 × gemini-3.1-flash-lite        ✅
+        18. clé 4 × gemini-3.1-flash-lite        ✅
+        19. clé 4 × gemini-3.1-flash-lite        ✅
+        20. clé 4 × gemini-3.1-flash-lite        ✅
+        21. clé 4 × gemini-3.1-flash-lite        ✅
+        22. clé 4 × gemini-3.1-flash-lite        ✅
+        23. clé 1 × gemini-embedding-001         🚫 quota
+        24. clé 1 × embedding-001                ⛔ inexistant
+        25. clé 2 × gemini-embedding-001         🚫 quota
+        26. clé 2 × embedding-001                ⛔ inexistant
+        27. clé 3 × gemini-embedding-001         🚫 quota
+        28. clé 3 × embedding-001                ⛔ inexistant
+        29. clé 4 × gemini-embedding-001         🚫 quota
+        30. clé 4 × embedding-001                ⛔ inexistant
+        31. clé 5 × gemini-embedding-001         ✅
+        32. clé 4 × gemini-3.1-flash-lite        ✅
+        33. clé 4 × gemini-3.1-flash-lite        ✅
+        34. clé 4 × gemini-3.1-flash-lite        ✅
+        35. clé 4 × gemini-3.1-flash-lite        ✅
+        36. clé 4 × gemini-3.1-flash-lite        🚫 quota
+        37. clé 4 × gemini-3.6-flash             ⚠️ Expecting value: line 
+        38. clé 5 × gemini-3.5-flash-lite        ✅
+        39. clé 4 × gemini-3.6-flash             ⚠️ Expecting property nam
+        40. clé 5 × gemini-3.5-flash-lite        ✅
+        … et 6 autres
+     jamais essayé ce cycle : clé 4 × gemini-3-flash · clé 4 × gemini-2.5-flash-lite · clé 5 × gemini-3-flash · clé 5 × gemini-2.5-flash-lite · clé 5 × gemini-3.6-flash · clé 5 × gemini-3.1-flash-lite
+     clés Gemini : 5/5 disponible(s)
+     texte : 4/15 couple(s) clé+modèle disponible(s)
+        prochain : clé 4 × gemini-3.6-flash
+     vecteurs : 1/5 couple(s) clé+modèle disponible(s)
+        prochain : clé 5 × gemini-embedding-001
+     vecteurs restants : gemini 001 0
+     modèles écartés (inexistants) : embedding-001, gemini-2.5-flash-lite, gemini-3-flash, text-embedding-004
+     jetons Gemini : 20,511 entrée · 1,986 sortie
+     ✅ aucun appel payant
