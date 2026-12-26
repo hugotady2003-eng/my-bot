@@ -1,0 +1,142 @@
+
+[07:55] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : ã¹ãã¤ã«ã¹ã«ã¼, ã¨ã³ã­ãã¥ã¨ã«, ä¸­å±±å¤§éå®³, ãã¤ã¤ã¢ã³ãããã, éªç¥ã«ãã
+  🕐 7h (Paris) — rythme journée (41-86 min · 0 publié(s), 16 restant(s) sur 17.0 h) : 41-86 min
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  📖 2/3 articles lus en 0.6s (15 déjà en cache)
+  📄 2/19 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Ouest-France · Blockworks
+  ⛔ text-embedding-004 n'existe pas sur ce compte — écarté pour la suite du run
+  ⛔ embedding-001 n'existe pas sur ce compte — écarté pour la suite du run
+  🛑 Aucun couple clé+modèle disponible pour les vecteurs (0 restant(s))
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 3 → couple suivant
+  ⚠️ gemini-3.6-flash (clé 3) : Unterminated string starting at: line 1 column 2 (char 1) → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 5 → couple suivant
+  🧠 Même événement (jugé) : « Guerre en Ukraine : Kiev de nouveau fr… »
+  🧠 Même événement (jugé) : « Guerre en Ukraine : une attaque de mis… »
+  🧩 19 articles → 17 événement(s)
+  🚨 Sujet chaud (breaking, 2 médias) : EN DIRECT, guerre en Ukraine : la Russie a repris 
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 80.5/100 = gravité 9/10 → 40 + 2 médias +4 + frais 0.8h +13 + primeur +5 + portée mondiale +18
+  🧩 5 affirmation(s) : 0 partagée(s) · 0 divergente(s) · 5 exclusive(s)
+      [1m] ⚡exclusif La Russie a repris ses frappes sur Kiev peu après l'expiration de la trêve de 
+      [1m] ⚡exclusif La trêve de Noël de 48 heures entre la Russie et l'Ukraine a pris fin vendredi
+      [1m] ⚡exclusif Le maire de Kiev, Vitali Klitschko, a ordonné aux habitants de se réfugier dan
+      [1m] ⚡exclusif Deux autres trêves sont prévues pour le Nouvel An et le Noël orthodoxe.
+      [1m] ⚡exclusif Le Monde traite l'actualité de la guerre en Ukraine via un format de suivi en 
+  🕒 Âge de l'article : 1.5h (frais ✅)
+  🖼️ 8 image(s) trouvée(s) mais aucune n'a pu être téléchargée
+  🖼️ miniature RSS trop petite, écartée
+  👤 Photo de Vitali Klitschko (Wikipedia)
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : tension:0
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  🕒 Sujet chaud mais article ancien (13h) → pas de breaking sur du réchauffé → suivant
+  ⚽ API football-data : 19 match(s) sur 48h, dont France : 0
+  → 19 articles à analyser...
+  ♻️ 9/10 [breaking] (déjà analysé, cache) : EN DIRECT, guerre en Ukraine : la Russie a repris 
+  ♻️ 9/10 [world] (déjà analysé, cache) : Kiev frappée par des missiles russes dès la fin de
+  ♻️ 9/10 [world] (déjà analysé, cache) : Ce que l'on sait de l'engin volant abattu en Finla
+  ♻️ 9/10 [world] (déjà analysé, cache) : Guerre en Ukraine : Kiev de nouveau frappé par des
+  ♻️ 7/10 [business] (déjà analysé, cache) : AOP : la nouvelle loi agricole de Donald Trump inq
+  ♻️ 6/10 [markets] (déjà analysé, cache) : Japon : un budget record de 875 milliards d’euros,
+  ♻️ 7/10 [world] (déjà analysé, cache) : Russia strikes leave much of Kyiv without water af
+  ♻️ 8/10 [business] (déjà analysé, cache) : China warns of global economic chaos over US chip 
+  ♻️ 8/10 [business] (déjà analysé, cache) : China warns of global economic chaos over US chip 
+  ♻️ 7/10 [tech] (déjà analysé, cache) : Sale of Meta smart glasses banned in Netherlands
+  ♻️ 7/10 [world] (déjà analysé, cache) : Trump administration blocked from deporting Somali
+  ♻️ 8/10 [crypto] (déjà analysé, cache) : UAE ‘Spy Sheikh’ gives up 49% stake in Trump famil
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Lido operator Launchnodes to exit Ethereum validat
+  ♻️ 8/10 [crypto] (déjà analysé, cache) : Bitcoin taps $50K, but Glassnode warns the market 
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Venezuela’s sanctions are stablecoins’ proof of co
+  ♻️ 6/10 [ai] (déjà analysé, cache) : 2026 was the year AI pace-quitting became a thing
+  🧠 Batch analyse de 3 articles...
+  📉 5/10: "Ils n'ont plus d'âme dans les yeux" : en Russie, la bo
+  📉 2/10: Il mène l’enquête pour retrouver la trace de son père q
+  ✅ 8/10 [world] mondiale: Guerre en Ukraine : une attaque de missiles vise
+  🏁 Classement final (score · médias · âge) :
+     10/10 · 5 média(s) · 0.4h — Guerre en Ukraine : Kiev de nouveau frappé p
+     10/10 · 5 média(s) · 0.1h — Guerre en Ukraine : une attaque de missiles 
+     10/10 · 3 média(s) · 0.7h — Kiev frappée par des missiles russes dès la 
+     10/10 · 4 média(s) · 1.5h — EN DIRECT, guerre en Ukraine : la Russie a r
+     8/10 · 1 média(s) · 2.0h — Russia strikes leave much of Kyiv without wa
+  ⚠️ Histoire échouée : 'histoire'
+  → 1 sélectionné(s) [world]
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✂️ Tweet resserré localement (173 → 128 car.)
+  🕒 Âge de l'article à la publication : 0.4h (frais ✅)
+  ❌ Post X échoué : 402 Payment Required
+credits depleted
+  📵 Meta ignoré (réservé aux rendez-vous : decryptage, recap, saviez)
+  ⏸️ Instagram en pause (anti-blocage : min 90 min entre posts)
+  ⚠️ Aucune plateforme n'a publié — sujet NON consommé, réessai au prochain run : Guerre en Ukraine : Kiev de nouveau frappé par des miss
+
+  ── Bilan du cycle (154 s) ──
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-embedding-001         🚫 quota
+         2. clé 1 × text-embedding-004           ⛔ inexistant
+         3. clé 1 × embedding-001                ⛔ inexistant
+         4. clé 2 × gemini-embedding-001         🚫 quota
+         5. clé 2 × text-embedding-004           ⛔ inexistant
+         6. clé 2 × embedding-001                ⛔ inexistant
+         7. clé 3 × gemini-embedding-001         🚫 quota
+         8. clé 3 × text-embedding-004           ⛔ inexistant
+         9. clé 3 × embedding-001                ⛔ inexistant
+        10. clé 4 × gemini-embedding-001         🚫 quota
+        11. clé 4 × text-embedding-004           ⛔ inexistant
+        12. clé 4 × embedding-001                ⛔ inexistant
+        13. clé 5 × gemini-embedding-001         🚫 quota
+        14. clé 5 × text-embedding-004           ⛔ inexistant
+        15. clé 5 × embedding-001                ⛔ inexistant
+        16. clé 1 × gemini-3.5-flash-lite        🚫 quota
+        17. clé 1 × gemini-3.1-flash-lite        🚫 quota
+        18. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+        19. clé 1 × gemini-3.6-flash             🚫 quota
+        20. clé 1 × gemini-3-flash               ⛔ inexistant
+        21. clé 2 × gemini-3.5-flash-lite        🚫 quota
+        22. clé 2 × gemini-3.1-flash-lite        🚫 quota
+        23. clé 2 × gemini-2.5-flash-lite        ⛔ inexistant
+        24. clé 2 × gemini-3.6-flash             🚫 quota
+        25. clé 2 × gemini-3-flash               ⛔ inexistant
+        26. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        27. clé 3 × gemini-3.1-flash-lite        🚫 quota
+        28. clé 3 × gemini-2.5-flash-lite        ⛔ inexistant
+        29. clé 3 × gemini-3.6-flash             ⚠️ Unterminated string st
+        30. clé 3 × gemini-3-flash               ⛔ inexistant
+        31. clé 4 × gemini-3.5-flash-lite        🚫 quota
+        32. clé 4 × gemini-3.1-flash-lite        🚫 quota
+        33. clé 4 × gemini-2.5-flash-lite        ⛔ inexistant
+        34. clé 4 × gemini-3.6-flash             🚫 quota
+        35. clé 4 × gemini-3-flash               ⛔ inexistant
+        36. clé 5 × gemini-3.5-flash-lite        ✅
+        37. clé 3 × gemini-3.6-flash             🚫 quota
+        38. clé 5 × gemini-3.5-flash-lite        🚫 quota
+        39. clé 5 × gemini-3.1-flash-lite        ✅
+        40. clé 5 × gemini-3.1-flash-lite        ✅
+        … et 13 autres
+     jamais essayé ce cycle : clé 5 × gemini-3-flash · clé 5 × gemini-3.6-flash · clé 5 × gemini-2.5-flash-lite
+     clés Gemini : 5/5 disponible(s)
+     texte : 2/15 couple(s) clé+modèle disponible(s)
+        prochain : clé 5 × gemini-3.1-flash-lite
+     vecteurs : 0/5 couple(s) clé+modèle disponible(s)
+     vecteurs restants : gemini 001 798
+     modèles écartés (inexistants) : embedding-001, gemini-2.5-flash-lite, gemini-3-flash, text-embedding-004
+     jetons Gemini : 27,446 entrée · 1,258 sortie
+     ✅ aucun appel payant
