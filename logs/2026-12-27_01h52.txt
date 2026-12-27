@@ -1,0 +1,99 @@
+
+[01:51] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : Cuba, ããã¿ã³, #precure, Anthony Richardson, #ããããª
+  🔎 « Anthony Richardson » : 1 article(s) frais, le plus récent il y a 0.1 h (Touchdown Actu)
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  ⏭️  « Anthony Richardson » écarté : trop secondaire (3/10)
+  🌍 « ããããª » : aucune reprise en français, source internationale retenue
+  🔎 « Donnarumma » : 1 article(s) frais, le plus récent il y a 3.8 h (Eurosport)
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 3 → couple suivant
+  ⏭️  « Donnarumma » écarté : trop secondaire (5/10)
+  🔎 « Colts » : 1 article(s) frais, le plus récent il y a 0.1 h (Touchdown Actu)
+  ⏭️  « Colts » écarté : trop secondaire (3/10)
+  📈 1 sujet(s) en tendance trouvé(s) dans l'actualité du jour : #Cuba
+  📖 31 articles, tous en cache
+  📄 3/31 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Libération · Ouest-France · Blockworks
+  ⛔ text-embedding-004 n'existe pas sur ce compte — écarté pour la suite du run
+  ⛔ embedding-001 n'existe pas sur ce compte — écarté pour la suite du run
+  🧠 31 vecteurs calculés en 1 appel(s)
+  🧩 31 articles → 13 événement(s), dont 1 suivi(s) par 3 médias ou plus
+  🚨 Sujet chaud (breaking, 1 médias) : Manifestation à Tel-Aviv à l'appel de Benjamin Net
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 60.0/100 = gravité 8/10 → 36 + frais 2.2h +4 + thème porteur +10 + portée internationale +10
+  🌙 Sujet fort (score 60) mais nuit → il attendra le matin
+  🚨 Sujet chaud (breaking, 11 médias) : Avions ravitailleurs déployés en Floride, navire d
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧠 16 article(s) sur un autre sujet, écartés du dossier : 20 Minutes, Al Jazeera, BBC, BFMTV, Blockworks
+  🧮 Score 73.0/100 = gravité 8/10 → 36 + 11 médias +15 + frais 3.1h +4 + portée mondiale +18
+  🌙 Sujet fort (score 73) mais nuit → il attendra le matin
+  🚨 Sujet chaud (breaking, 1 médias) : North Korean hackers breached two Binance executiv
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧠 1 article(s) sur un autre sujet, écartés du dossier : The Block
+  🧮 Score 48.0/100 = gravité 8/10 → 36 + frais 5.7h +2 + portée internationale +10
+  🧩 2 affirmation(s) : 0 partagée(s) · 0 divergente(s) · 2 exclusive(s)
+      [1m] ⚡exclusif Des pirates informatiques nord-coréens ont piraté les ordinateurs de deux cadr
+      [1m] ⚡exclusif Les hackers ont utilisé des modèles d'intelligence artificielle provenant d'Op
+  🌙 Sujet fort (score 48) mais nuit → il attendra le matin
+  ⚽ API football-data : 4 match(s) sur 48h, dont France : 0
+  🌙 Nuit : actualités normales suspendues (seules les alertes vitales passent)
+  → 31 articles à analyser...
+  → Rien à publier.
+
+  ── Bilan du cycle (53 s) ──
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         3. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         4. clé 1 × gemini-3.6-flash             🚫 quota
+         5. clé 1 × gemini-3-flash               ⛔ inexistant
+         6. clé 2 × gemini-3.5-flash-lite        🚫 quota
+         7. clé 2 × gemini-3.1-flash-lite        🚫 quota
+         8. clé 2 × gemini-2.5-flash-lite        ⛔ inexistant
+         9. clé 2 × gemini-3.6-flash             🚫 quota
+        10. clé 2 × gemini-3-flash               ⛔ inexistant
+        11. clé 3 × gemini-3.5-flash-lite        ✅
+        12. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        13. clé 3 × gemini-3.1-flash-lite        🚫 quota
+        14. clé 3 × gemini-3.6-flash             🚫 quota
+        15. clé 4 × gemini-3.5-flash-lite        ✅
+        16. clé 4 × gemini-3.5-flash-lite        ✅
+        17. clé 1 × gemini-embedding-001         🚫 quota
+        18. clé 1 × text-embedding-004           ⛔ inexistant
+        19. clé 1 × embedding-001                ⛔ inexistant
+        20. clé 2 × gemini-embedding-001         🚫 quota
+        21. clé 2 × text-embedding-004           ⛔ inexistant
+        22. clé 2 × embedding-001                ⛔ inexistant
+        23. clé 3 × gemini-embedding-001         🚫 quota
+        24. clé 3 × text-embedding-004           ⛔ inexistant
+        25. clé 3 × embedding-001                ⛔ inexistant
+        26. clé 4 × gemini-embedding-001         🚫 quota
+        27. clé 4 × text-embedding-004           ⛔ inexistant
+        28. clé 4 × embedding-001                ⛔ inexistant
+        29. clé 5 × gemini-embedding-001         ✅
+        30. clé 4 × gemini-3.5-flash-lite        ✅
+        31. clé 4 × gemini-3.5-flash-lite        ✅
+        32. clé 4 × gemini-3.5-flash-lite        ✅
+        33. clé 4 × gemini-3.5-flash-lite        ✅
+        34. clé 4 × gemini-3.5-flash-lite        ✅
+     jamais essayé ce cycle : clé 3 × gemini-2.5-flash-lite · clé 3 × gemini-3-flash · clé 4 × gemini-3.1-flash-lite · clé 4 × gemini-2.5-flash-lite · clé 4 × gemini-3.6-flash · clé 4 × gemini-3-flash · clé 5 × gemini-3.1-flash-lite · clé 5 × gemini-2.5-flash-lite (+3)
+     clés Gemini : 5/5 disponible(s)
+     texte : 6/15 couple(s) clé+modèle disponible(s)
+        prochain : clé 4 × gemini-3.5-flash-lite
+     vecteurs : 1/5 couple(s) clé+modèle disponible(s)
+        prochain : clé 5 × gemini-embedding-001
+     vecteurs restants : gemini 001 800
+     modèles écartés (inexistants) : embedding-001, gemini-2.5-flash-lite, gemini-3-flash, text-embedding-004
+     jetons Gemini : 5,500 entrée · 387 sortie
+     ✅ aucun appel payant
