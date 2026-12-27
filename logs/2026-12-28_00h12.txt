@@ -1,0 +1,124 @@
+
+[00:10] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : Ravens, Browns, Arsenal, Howard, Steelers
+  🔎 « Ravens » : 1 article(s) frais, le plus récent il y a 1.2 h (Sofascore)
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  ⏭️  « Ravens » écarté : Sport US mineur pour le public francais
+  🔎 « Browns » : 1 article(s) frais, le plus récent il y a 1.2 h (Sofascore)
+  ⏭️  « Browns » écarté : trop secondaire (2/10)
+  🔎 « Arsenal » : 1 article(s) frais, le plus récent il y a 1.3 h (Eurosport)
+  ⏭️  « Arsenal » écarté : Simple pronostic de match de football sans fait nouveau.
+  🔎 « Howard » : 1 article(s) frais, le plus récent il y a 1.2 h (RDS)
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 3 → couple suivant
+  ⏭️  « Howard » écarté : trop secondaire (2/10)
+  🔎 « Steelers » : 1 article(s) frais, le plus récent il y a 1.4 h (La Presse)
+  ⏭️  « Steelers » écarté : Sport americain hors actualite francaise majeure
+  🔎 « Arteta » : 1 article(s) frais, le plus récent il y a 3.2 h (L'Équipe)
+  ⏭️  « Arteta » écarté : Information fictive ou erreur sur l'evenement.
+  📈 2 sujet(s) en tendance trouvé(s) dans l'actualité du jour : #Cuba, #Jets
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  📖 0/1 articles lus en 0.1s (28 déjà en cache)
+  📄 3/29 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Ouest-France · Journal du Geek · Blockworks
+  ⛔ text-embedding-004 n'existe pas sur ce compte — écarté pour la suite du run
+  ⛔ embedding-001 n'existe pas sur ce compte — écarté pour la suite du run
+  🧠 29 vecteurs calculés en 1 appel(s)
+  🧠 Même événement (jugé) : « Funeral held for Hezbollah commander k… »
+  🧠 Même événement (jugé) : « Lawmakers recoil from potential war wi… »
+  🧩 29 articles → 13 événement(s), dont 1 suivi(s) par 3 médias ou plus
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 4 → couple suivant
+  🚨 Sujet chaud (breaking, 12 médias) : Finlande : l’engin volant abattu mercredi était bi
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧠 12 article(s) sur un autre sujet, écartés du dossier : Al Jazeera, BFM People, CNBC, France Info, Frandroid
+  🧮 Score 91.5/100 = gravité 9/10 → 40 + 12 médias +18 + frais 1.0h +13 + thème porteur +10 + portée internationale +10
+  🌙 Sujet fort (score 92) mais nuit → il attendra le matin
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : Le Cameroun sidéré après la bousculade meurtrière lo
+  🚨 Sujet chaud (breaking, 12 médias) : Mort de Brigitte Bardot
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 96.0/100 = gravité 10/10 → 45 + 12 médias +18 + frais 1.0h +13 + thème porteur +10 + portée internationale +10
+  🕒 Âge de l'article : 0.6h (frais ✅)
+  🕊️ Hommage validé par le modèle — Décès d'une icône du cinéma français. · décès : 28 décembre
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  🖼️ Portrait Wikipédia récupéré pour Brigitte Bardot (321 ko)
+  ⏱️ gemini-3.5-flash-lite : 15 requêtes/min atteintes → pause 15 s
+  ⚠️ Repérage du visage indisponible (quota vision épuisé) → détection classique
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 1 médias) : Trump says he will not sign bill that puts tight l
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 70.0/100 = gravité 8/10 → 36 + frais 0.2h +16 + primeur absolue +8 + portée internationale +10
+  🌙 Sujet fort (score 70) mais nuit → il attendra le matin
+  🕒 Sujet chaud mais article ancien (10h) → pas de breaking sur du réchauffé → suivant
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : Crise entre les États-Unis et Cuba: l'alliance régio
+  ⚪ Écarté (2, aucun signal d'actualité majeure) : Le parquet prend feu : la finale féminine de la Coup
+  ⚽ API football-data : 4 match(s) sur 48h, dont France : 0
+  🌙 Nuit : actualités normales suspendues (seules les alertes vitales passent)
+  → 29 articles à analyser...
+  → Rien à publier.
+
+  ── Bilan du cycle (89 s) ──
+     écartés : 3 sujet banal
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         3. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         4. clé 1 × gemini-3.6-flash             🚫 quota
+         5. clé 1 × gemini-3-flash               ⛔ inexistant
+         6. clé 2 × gemini-3.5-flash-lite        🚫 quota
+         7. clé 2 × gemini-3.1-flash-lite        🚫 quota
+         8. clé 2 × gemini-2.5-flash-lite        ⛔ inexistant
+         9. clé 2 × gemini-3.6-flash             🚫 quota
+        10. clé 2 × gemini-3-flash               ⛔ inexistant
+        11. clé 3 × gemini-3.5-flash-lite        ✅
+        12. clé 3 × gemini-3.5-flash-lite        ✅
+        13. clé 3 × gemini-3.5-flash-lite        ✅
+        14. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        15. clé 3 × gemini-3.1-flash-lite        🚫 quota
+        16. clé 3 × gemini-3.6-flash             🚫 quota
+        17. clé 4 × gemini-3.5-flash-lite        ✅
+        18. clé 4 × gemini-3.5-flash-lite        ✅
+        19. clé 4 × gemini-3.5-flash-lite        ✅
+        20. clé 1 × gemini-embedding-001         🚫 quota
+        21. clé 1 × text-embedding-004           ⛔ inexistant
+        22. clé 1 × embedding-001                ⛔ inexistant
+        23. clé 2 × gemini-embedding-001         🚫 quota
+        24. clé 2 × text-embedding-004           ⛔ inexistant
+        25. clé 2 × embedding-001                ⛔ inexistant
+        26. clé 3 × gemini-embedding-001         🚫 quota
+        27. clé 3 × text-embedding-004           ⛔ inexistant
+        28. clé 3 × embedding-001                ⛔ inexistant
+        29. clé 4 × gemini-embedding-001         🚫 quota
+        30. clé 4 × text-embedding-004           ⛔ inexistant
+        31. clé 4 × embedding-001                ⛔ inexistant
+        32. clé 5 × gemini-embedding-001         ✅
+        33. clé 4 × gemini-3.5-flash-lite        ✅
+        34. clé 4 × gemini-3.5-flash-lite        ✅
+        35. clé 4 × gemini-3.5-flash-lite        ✅
+        36. clé 4 × gemini-3.5-flash-lite        ✅
+        37. clé 4 × gemini-3.5-flash-lite        🚫 quota
+        38. clé 4 × gemini-3.1-flash-lite        ✅
+        39. clé 4 × gemini-3.1-flash-lite        ✅
+        40. clé 4 × gemini-3.1-flash-lite        ✅
+        … et 2 autres
+     jamais essayé ce cycle : clé 3 × gemini-2.5-flash-lite · clé 3 × gemini-3-flash · clé 4 × gemini-2.5-flash-lite · clé 4 × gemini-3-flash · clé 4 × gemini-3.6-flash · clé 5 × gemini-3.5-flash-lite · clé 5 × gemini-2.5-flash-lite · clé 5 × gemini-3-flash (+2)
+     clés Gemini : 5/5 disponible(s)
+     texte : 5/15 couple(s) clé+modèle disponible(s)
+        prochain : clé 4 × gemini-3.1-flash-lite
+     vecteurs : 1/5 couple(s) clé+modèle disponible(s)
+        prochain : clé 5 × gemini-embedding-001
+     vecteurs restants : gemini 001 0
+     modèles écartés (inexistants) : embedding-001, gemini-2.5-flash-lite, gemini-3-flash, text-embedding-004
+     jetons Gemini : 16,803 entrée · 570 sortie
+     ✅ aucun appel payant
