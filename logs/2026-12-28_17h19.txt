@@ -1,0 +1,322 @@
+
+[17:10] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  💾 Décryptage réutilisé (déjà généré aujourd'hui, 0 coût)
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ pas de miniature RSS fournie par le flux
+  🖼️ Aucune vraie photo exploitable pour cet article
+  ⚠️ Décryptage reporté (aucune image) — le run continue.
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  ⚠️ gemini-2.5-flash-image indisponible (quota image épuisé)
+  ⚠️ gemini-3.1-flash-image indisponible (quota image épuisé)
+  🗓️ Aucun modèle d'image disponible → génération suspendue jusqu'à demain
+  ❌ Post X échoué : 402 Payment Required
+credits depleted
+  ❌ Sondage X échoué : 402 Payment Required
+credits depleted
+  ❌ Post Facebook échoué : HTTP Error 400: Bad Request | détail : {"error":{"message":"Error validating access token: Session has expired on Tuesday, 21-Jul-26 10:00:00 PDT. The current time is Monday, 28-Dec-26 08:11:10 PST.","type":"OAuthException","code":190,"error_subcode":463,"fbtrace_id":"AQzotAPBLsqKdiHATNtkwJW"}}
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : Cuba, #ä»å¹´ã¤ããã³è´ããæ­, #å¹´æ«å¹´å§ã¯ã¢ã³ã¹ããã¤ã³ãããã·ã§ã³, EEUU, #Niã¢ã¯ã¼ã2026
+  📈 3 sujet(s) en tendance trouvé(s) dans l'actualité du jour : #Cuba, #DonaldTrump, #Iran
+  ⛔ text-embedding-004 n'existe pas sur ce compte — écarté pour la suite du run
+  ⚠️ Embedding indisponible (modèle introuvable (models/text-embedding-004 is not found for API ver) → comparaison par mots-clés
+  ⛔ embedding-001 n'existe pas sur ce compte — écarté pour la suite du run
+  ⚠️ Embedding indisponible (modèle introuvable (models/embedding-001 is not found for API version ) → comparaison par mots-clés
+  💰 3 sujets chauds analysés en UN seul appel (au lieu de 3)
+  🕐 17h (Paris) — rythme journée (25-45 min · 0 publié(s), 16 restant(s) sur 7.0 h) : 25-45 min
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  📖 11/17 articles lus en 1.4s (27 déjà en cache)
+  📄 10/46 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Libération · Ouest-France · CoinDesk · Journal du Geek · Jeuxvideo.com · Blockworks
+  🧠 44 vecteurs calculés en 1 appel(s)
+  🧠 Même événement (jugé) : « "Une opération de communication de pol… »
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  🧠 Même événement (jugé) : « Frappes américaines sur Cuba: le chef … »
+  🧠 Même événement (jugé) : « Raisons de sécurité ou volonté de renv… »
+  🧠 Même événement (jugé) : « Attaque contre Cuba : Position clef, r… »
+  🧠 Même événement (jugé) : « Trump le va-t-en-guerre : pourquoi Cub… »
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  🧠 Même événement (jugé) : « Trump says Cuba posed ‘direct threat t… »
+  🧩 46 articles → 6 événement(s), dont 1 suivi(s) par 3 médias ou plus
+  🚨 Sujet chaud (breaking, 30 médias) : EN DIRECT, Cuba : Donald Trump menace Cuba d’une n
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧠 24 article(s) sur un autre sujet, écartés du dossier : BBC, BBC Business, BFM People, BFMTV, Begeek
+  🧮 Score 100.0/100 = gravité 9/10 → 40 + 30 médias +20 + frais 0.6h +13 + thème porteur +10 + portée mondiale +18
+  🔍 3 chiffre(s) confirmé(s) par plusieurs médias
+  🧩 7 affirmation(s) : 4 partagée(s) · 1 divergente(s) · 3 exclusive(s)
+      [6m] Les États-Unis ont mené une frappe militaire contre des installations au port 
+      [1m] ⚡exclusif Le gouvernement cubain a annoncé la rupture des relations diplomatiques avec l
+      [4m] Donald Trump affirme que l'attaque visait à détruire un important stock d'arme
+         ↳ BFMTV, 20 Minutes : Plusieurs analystes estiment que la menace militaire invoquée es
+         motif : Discours officiel de Washington versus analyse géopolitique
+      [1m] ⚡exclusif Le ministre cubain des Affaires étrangères a démenti l'existence d'un programm
+      [1m] ⚡exclusif Donald Trump a menacé Cuba d'une riposte encore plus puissante en cas de contr
+      [3m] L'attaque a provoqué un incendie et des explosions audibles par les habitants,
+      [2m] Cette opération militaire américaine est la première du genre à Cuba depuis le
+  🕒 Âge de l'article : 1.0h (frais ✅)
+  📈 Hashtag(s) en tendance : #DonaldTrump, #Cuba
+  🖼️ 8 image(s) trouvée(s) mais aucune n'a pu être téléchargée
+  🖼️ miniature RSS trop petite, écartée
+  👤 Photo de Donald Trump (Wikipedia)
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : «You Can See Everything», après son carton aux Etats
+  🚨 Sujet chaud (breaking, 30 médias) : Attaque contre Cuba : Position clef, revanche hist
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 69.0/100 = gravité 4/10 → 18 + 30 médias +20 + frais 0.6h +13 + portée mondiale +18
+  🔍 3 chiffre(s) confirmé(s) par plusieurs médias
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 3 → couple suivant
+  ⚠️ gemini-3.6-flash (clé 3) : Expecting property name enclosed in double quotes: line 4 co → couple suivant
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 4 → couple suivant
+  🧩 8 affirmation(s) : 5 partagée(s) · 1 divergente(s) · 3 exclusive(s)
+      [6m] Les États-Unis ont mené des frappes aériennes contre des installations militai
+      [1m] ⚡exclusif Le gouvernement cubain a annoncé la rupture des relations diplomatiques avec l
+      [4m] Donald Trump justifie l'attaque par la nécessité de neutraliser un programme c
+         ↳ BFMTV : Le gouvernement cubain dément catégoriquement posséder ou dévelo
+         motif : Opposition entre la version officielle américaine et la réponse cubain
+      [2m] Des experts estiment que la menace militaire cubaine est un prétexte et que l'
+      [2m] L'attaque a provoqué un incendie et des dégâts matériels, sans faire de victim
+      [2m] Il s'agit de la première attaque militaire directe des États-Unis contre Cuba 
+      [1m] ⚡exclusif Donald Trump affirme qu'aucune troupe au sol n'a été impliquée dans l'opératio
+      [1m] ⚡exclusif Le gouvernement cubain dément toute discussion avec les États-Unis avant ou ap
+  🕒 Âge de l'article : 0.3h (frais ✅)
+  ⚠️ gemini-3.6-flash (clé 3) : Unterminated string starting at: line 3 column 18 (char 98) → couple suivant
+  📈 Hashtag(s) en tendance : #DonaldTrump, #Cuba
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.6-flash épuisé sur la clé 3 → couple suivant
+  📈 Hashtag(s) en tendance : #DonaldTrump, #Cuba
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 30 médias) : Une enquête ouverte après la découverte du corps s
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 60.0/100 = gravité 2/10 → 9 + 30 médias +20 + frais 0.6h +13 + portée mondiale +18
+  🔍 3 chiffre(s) confirmé(s) par plusieurs médias
+  🧩 9 affirmation(s) : 4 partagée(s) · 3 divergente(s) · 3 exclusive(s)
+      [6m] Les États-Unis ont mené une frappe militaire contre des installations à La Hav
+      [1m] ⚡exclusif Le gouvernement cubain a annoncé la rupture des relations diplomatiques avec l
+      [4m] Donald Trump justifie l'attaque par la nécessité de neutraliser un programme c
+         ↳ BFMTV : Le gouvernement cubain dément catégoriquement posséder ou dévelo
+         motif : Opposition entre la version officielle américaine et la réponse cubain
+      [5m] L'attaque a causé des dégâts matériels sur des infrastructures militaires et u
+      [1m] L'attaque n'a fait aucune victime humaine.
+         ↳ Libération : L'attaque a fait un blessé.
+         motif : Contradiction sur le bilan humain immédiat.
+      [2m] Il s'agit de la première attaque directe américaine contre Cuba depuis la baie
+      [1m] Donald Trump a affirmé que Marco Rubio s'était entretenu avec des dirigeants c
+         ↳ BFMTV : Le chef de la diplomatie cubaine dément toute discussion avec le
+         motif : Démenti officiel cubain face aux affirmations de Trump.
+      [1m] ⚡exclusif Des experts estiment que la menace militaire cubaine est un prétexte politique
+  🕒 Âge de l'article : 0.2h (frais ✅)
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ miniature RSS trop petite, écartée
+  🖼️ Aucune vraie photo exploitable pour cet article
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ miniature RSS trop petite, écartée
+  🖼️ Aucune vraie photo exploitable pour cet article
+  🚫 Aucune vraie photo → breaking SANS image (texte seul)
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🕒 Sujet chaud mais article ancien (7h) → pas de breaking sur du réchauffé → suivant
+  🕒 Sujet chaud mais article ancien (8h) → pas de breaking sur du réchauffé → suivant
+  ⚪ Écarté (-1, pénalisé par « \b(?:téléréalité ») : Frappes américaines sur Cuba: le chef de la diplomat
+  🚨 Sujet chaud (breaking, 30 médias) : Missile russe abattu: Vladimir Poutine reconnaît u
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 100.0/100 = gravité 9/10 → 40 + 30 médias +20 + frais 0.6h +13 + thème porteur +10 + portée mondiale +18
+  🔍 3 chiffre(s) confirmé(s) par plusieurs médias
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 4 → couple suivant
+  ⚠️ gemini-3.6-flash (clé 4) : Unterminated string starting at: line 5 column 7 (char 170) → couple suivant
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 5 → couple suivant
+  🧩 8 affirmation(s) : 4 partagée(s) · 2 divergente(s) · 3 exclusive(s)
+      [6m] Les États-Unis ont mené une frappe militaire contre des installations à La Hav
+      [1m] ⚡exclusif Le gouvernement cubain a rompu ses relations diplomatiques avec les États-Unis
+      [4m] Donald Trump justifie l'attaque par la nécessité de neutraliser un programme c
+         ↳ 20 Minutes : Des experts estiment que la menace des drones est un prétexte sa
+         motif : Analyse géopolitique opposée à la communication officielle américaine.
+      [5m] L'attaque a visé spécifiquement des infrastructures militaires et un chantier 
+      [2m] Il s'agit de la première attaque militaire directe des États-Unis contre Cuba 
+      [1m] L'attaque n'a fait aucune victime humaine.
+         ↳ Libération : L'attaque a fait un blessé.
+         motif : Divergence sur le bilan humain immédiat.
+      [1m] ⚡exclusif L'opération était initialement prévue pour le 4 juillet mais a été repoussée.
+      [1m] ⚡exclusif L'Iran a condamné la frappe américaine contre Cuba.
+  🕒 Âge de l'article : 0.2h (frais ✅)
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.6-flash épuisé sur la clé 4 → couple suivant
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  🖼️🤝 Image récupérée chez un média jumeau (Sud Ouest) — même sujet
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  📺 BFMTV illustre en plateau → photo d'un autre média retenue
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : Forza Horizon 6 sur PS5 : date et heure de sortie, p
+  🕒 Sujet chaud mais article ancien (12h) → pas de breaking sur du réchauffé → suivant
+  🕒 Sujet chaud mais article ancien (17h) → pas de breaking sur du réchauffé → suivant
+  🚨 Sujet chaud (breaking, 30 médias) : Attaque américaine à Cuba : Donald Trump affirme q
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 100.0/100 = gravité 10/10 → 45 + 30 médias +20 + frais 0.7h +13 + thème porteur +10 + portée mondiale +18
+  🔍 3 chiffre(s) confirmé(s) par plusieurs médias
+  🧩 8 affirmation(s) : 3 partagée(s) · 4 divergente(s) · 3 exclusive(s)
+      [6m] Les États-Unis ont mené une frappe militaire contre des installations à La Hav
+      [1m] ⚡exclusif Le gouvernement cubain a rompu ses relations diplomatiques avec les États-Unis
+      [4m] L'attaque visait des infrastructures liées à un programme de drones et d'armes
+         ↳ 20 Minutes : Des experts estiment que la menace des drones est un prétexte sa
+         motif : Analyse géopolitique critique opposée à la version officielle américai
+      [1m] L'attaque n'a fait aucune victime humaine.
+         ↳ Libération : L'attaque a fait un blessé.
+         motif : Contradiction sur le bilan humain immédiat.
+      [1m] Donald Trump affirme que les États-Unis n'en ont pas fini avec Cuba.
+         ↳ L'Express : Donald Trump affirme que les États-Unis ne cherchent pas à frapp
+         motif : Contradiction interne dans les déclarations du président américain.
+      [2m] L'attaque a eu lieu dans la nuit de dimanche à lundi.
+         ↳ Libération : L'attaque a eu lieu lundi matin.
+         motif : Différence de précision temporelle sur le fuseau horaire.
+      [1m] ⚡exclusif L'opération était initialement envisagée pour le 4 juillet.
+      [1m] ⚡exclusif L'Iran a condamné la frappe américaine contre Cuba.
+  🕒 Âge de l'article : 0.5h (frais ✅)
+  📈 Hashtag(s) en tendance : #DonaldTrump, #Cuba
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ pas de miniature RSS fournie par le flux
+  👤 Photo de Donald Trump (Wikipedia)
+  ⚠️ Page article illisible pour vidéo (HTTP Error 403: Forbidden)
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 30 médias) : Trump le va-t-en-guerre : pourquoi Cuba représente
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 92.5/100 = gravité 7/10 → 32 + 30 médias +20 + frais 0.7h +13 + thème porteur +10 + portée mondiale +18
+  🔍 3 chiffre(s) confirmé(s) par plusieurs médias
+  🧩 7 affirmation(s) : 3 partagée(s) · 3 divergente(s) · 2 exclusive(s)
+      [6m] Les États-Unis ont mené des frappes aériennes contre des installations militai
+      [1m] ⚡exclusif Le gouvernement cubain a annoncé la rupture des relations diplomatiques avec l
+      [4m] Donald Trump justifie l'attaque par la nécessité de neutraliser un programme c
+         ↳ BFMTV, 20 Minutes : Des experts estiment que la menace militaire est un prétexte et 
+         motif : Analyse géopolitique opposée à la communication officielle de la Maiso
+      [1m] L'attaque n'a fait aucune victime humaine.
+         ↳ Libération : L'attaque a fait un blessé.
+         motif : Divergence sur le bilan humain immédiat.
+      [2m] Cette opération est la première attaque militaire directe des États-Unis contr
+      [1m] Donald Trump affirme que Marco Rubio a eu des échanges avec des dirigeants cub
+         ↳ BFMTV : Le ministre cubain des Affaires étrangères dément catégoriquemen
+         motif : Confrontation entre la version américaine et le démenti officiel cubai
+      [1m] ⚡exclusif L'intervention était initialement envisagée pour le 4 juillet, mais a été repo
+  🕒 Âge de l'article : 3.1h (frais ✅)
+  📈 Hashtag(s) en tendance : #DonaldTrump, #Cuba
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 5 → couple suivant
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.6-flash épuisé sur la clé 5 → couple suivant
+  ❌ Breaking échoué : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiURmLMysodYcNpCR8nBG'}
+  ⚽ API football-data : 3 match(s) sur 48h, dont France : 0
+  → 46 articles à analyser...
+  ♻️ 9/10 [world] (déjà analysé, cache) : EN DIRECT, Cuba : Donald Trump menace Cuba d’une n
+  ♻️ 10/10 [world] (déjà analysé, cache) : Attaque américaine à Cuba : Donald Trump affirme q
+  ♻️ 9/10 [world] (déjà analysé, cache) : Cuba : Donald Trump salue un "succès total" après 
+  ♻️ 9/10 [breaking] (déjà analysé, cache) : Missile russe abattu: Vladimir Poutine reconnaît u
+  ♻️ 10/10 [world] (déjà analysé, cache) : Frappes américaines sur Cuba: le chef de la diplom
+  ♻️ 10/10 [breaking] (déjà analysé, cache) : Chantier naval touché, "explosions" : ce que l'on 
+  ♻️ 9/10 [world] (déjà analysé, cache) : EN DIRECT Attaque contre Cuba : Trump menace le ré
+  ♻️ 6/10 [tech] (déjà analysé, cache) : Le site amendes.gouv.fr est en maintenance depuis 
+  ♻️ 10/10 [breaking] (déjà analysé, cache) : EN DIRECT Frappes américaines à Cuba : prise de pa
+  ♻️ 10/10 [world] (déjà analysé, cache) : Les États-Unis lancent une frappe « de précision »
+  ♻️ 7/10 [world] (déjà analysé, cache) : Un radar russe surpuissant permettant de surveille
+  ♻️ 7/10 [world] (déjà analysé, cache) : Trump le va-t-en-guerre : pourquoi Cuba représente
+  ♻️ 7/10 [world] (déjà analysé, cache) : Bernard d'Ormale, veuf de Brigitte Bardot, présent
+  ♻️ 10/10 [breaking] (déjà analysé, cache) : Mort de Brigitte Bardot
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Crypto : comment l’IA a musclé les piratages nord-
+  ♻️ 8/10 [ai] (déjà analysé, cache) : Trump says he will not sign bill that puts tight l
+  ♻️ 8/10 [tech] (déjà analysé, cache) : Singapore becomes first country to charge Megaspee
+  ♻️ 8/10 [ai] (déjà analysé, cache) : Trump says he will not sign bill that puts tight l
+  ♻️ 8/10 [tech] (déjà analysé, cache) : Singapore becomes first country to charge Megaspee
+  ♻️ 9/10 [breaking] (déjà analysé, cache) : At least 21 die in Cameroon stadium crush before s
+  ♻️ 9/10 [world] (déjà analysé, cache) : Trump says Cuba posed ‘direct threat to our homela
+  ♻️ 8/10 [markets] (déjà analysé, cache) : The Federal Reserve is the 'most dangerous enemy' 
+  ♻️ 9/10 [crypto] (déjà analysé, cache) : Defunct exchange Mt. Gox moves $1.6 billion in bit
+  ♻️ 10/10 [breaking] (déjà analysé, cache) : U.S. launches military strike on Cuba. Bitcoin and
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Strategy pauses Bitcoin purchases, buys back $243M
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Vietnam grants first crypto exchange license to SC
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Strategy skips bitcoin purchases, spends $243 mill
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : The Year in Quantum Computing 2026: Forcing Crypto
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Venezuela’s sanctions are stablecoins’ proof of co
+  ♻️ 8/10 [ai] (déjà analysé, cache) : Trump refuses to sign tougher AI export control bi
+  🧠 Batch analyse de 14 articles...
+  ❌ Batch analyse: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiURmd5KSBfuhfVefmr26'}
+  🏁 Classement final (score · médias · âge) :
+     10/10 · 2 média(s) · 0.3h — Missile russe abattu: Vladimir Poutine recon
+     10/10 · 7 média(s) · 0.3h — Frappes américaines sur Cuba: le chef de la 
+     10/10 · 10 média(s) · 0.2h — EN DIRECT Frappes américaines à Cuba : prise
+     10/10 · 11 média(s) · 0.4h — Trump says Cuba posed ‘direct threat to our 
+     10/10 · 11 média(s) · 0.5h — Attaque américaine à Cuba : Donald Trump aff
+  ⚠️ Histoire échouée : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiURmxVsMjwtaTi8H97QT'}
+  → 1 sélectionné(s) [breaking]
+  ❌ Envoi 'Missile russe abattu: Vladimir Poutine r': Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiURnCefWMmL1fAKofAm8'}
+
+  ── Bilan du cycle (567 s) ──
+     écartés : 3 sujet banal
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         3. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         4. clé 1 × gemini-3.6-flash             🚫 quota
+         5. clé 1 × gemini-3-flash               ⛔ inexistant
+         6. clé 2 × gemini-3.5-flash-lite        ✅
+         7. clé 2 × gemini-3.5-flash-lite        ✅
+         8. clé 2 × gemini-3.5-flash-lite        ✅
+         9. clé 1 × gemini-embedding-001         🚫 quota
+        10. clé 2 × gemini-embedding-001         🚫 quota
+        11. clé 3 × gemini-embedding-001         ✅
+        12. clé 2 × gemini-3.5-flash-lite        ✅
+        13. clé 2 × gemini-3.5-flash-lite        🚫 quota
+        14. clé 2 × gemini-3.1-flash-lite        ✅
+        15. clé 2 × gemini-3.1-flash-lite        ✅
+        16. clé 2 × gemini-3.1-flash-lite        ✅
+        17. clé 2 × gemini-3.1-flash-lite        ✅
+        18. clé 2 × gemini-3.1-flash-lite        🚫 quota
+        19. clé 2 × gemini-3.6-flash             🚫 quota
+        20. clé 3 × gemini-3.5-flash-lite        ✅
+        21. clé 3 × gemini-3.5-flash-lite        ✅
+        22. clé 3 × gemini-3.5-flash-lite        ✅
+        23. clé 3 × gemini-3.5-flash-lite        ✅
+        24. clé 3 × gemini-3.5-flash-lite        ✅
+        25. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        26. clé 3 × gemini-3.1-flash-lite        🚫 quota
+        27. clé 3 × gemini-3.6-flash             ⚠️ Expecting property nam
+        28. clé 4 × gemini-3.5-flash-lite        🚫 quota
+        29. clé 4 × gemini-3.1-flash-lite        ✅
+        30. clé 3 × gemini-3.6-flash             ⚠️ Unterminated string st
+        31. clé 4 × gemini-3.1-flash-lite        ✅
+        32. clé 3 × gemini-3.6-flash             🚫 quota
+        33. clé 4 × gemini-3.1-flash-lite        ✅
+        34. clé 4 × gemini-3.1-flash-lite        ✅
+        35. clé 4 × gemini-3.1-flash-lite        ✅
+        36. clé 4 × gemini-3.1-flash-lite        ✅
+        37. clé 4 × gemini-3.1-flash-lite        🚫 quota
+        38. clé 4 × gemini-3.6-flash             ⚠️ Unterminated string st
+        39. clé 5 × gemini-3.5-flash-lite        🚫 quota
+        40. clé 5 × gemini-3.1-flash-lite        ✅
+        … et 9 autres
+     jamais essayé ce cycle : clé 2 × gemini-2.5-flash-lite · clé 2 × gemini-3-flash · clé 3 × gemini-2.5-flash-lite · clé 3 × gemini-3-flash · clé 4 × gemini-embedding-001 · clé 4 × gemini-2.5-flash-lite · clé 4 × gemini-3-flash · clé 5 × gemini-embedding-001 (+2)
+     clés Gemini : 5/5 disponible(s)
+     texte : 0/15 couple(s) clé+modèle disponible(s)
+     vecteurs : 3/5 couple(s) clé+modèle disponible(s)
+        prochain : clé 3 × gemini-embedding-001
+     vecteurs restants : gemini 001 0
+     modèles écartés (inexistants) : embedding-001, gemini-2.5-flash-lite, gemini-3-flash, text-embedding-004
+     jetons Gemini : 95,985 entrée · 6,811 sortie
+     ⚠️ 4 appel(s) payés chez Claude (le gratuit n'a pas suffi)
