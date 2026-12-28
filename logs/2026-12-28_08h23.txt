@@ -1,0 +1,164 @@
+
+[08:21] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : #ããºãã©å¹´æ«å¹´å§ã­ã£ã³ãã¼ã³, #My2026onX, Sheikh Hasina, à¤¶à¥à¤ à¤¹à¤¸à¥à¤¨à¤¾, #BawankuleLandScam
+  🔎 « Sheikh Hasina » : 1 article(s) frais, le plus récent il y a 3.4 h (Le Temps)
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 3 → couple suivant
+  ⚠️ gemini-3.6-flash (clé 3) : Expecting property name enclosed in double quotes: line 1 co → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 5 → couple suivant
+  ⏭️  « Sheikh Hasina » écarté : trop secondaire (5/10)
+  🌍 « à¤¶à¥à¤ à¤¹à¤¸à¥à¤¨à¤¾ » : aucune reprise en français, source internationale retenue
+  🔎 « Cowboys » : 1 article(s) frais, le plus récent il y a 0.8 h (Eurosport)
+  🚫 gemini-3.6-flash épuisé sur la clé 3 → couple suivant
+  ⏭️  « Cowboys » écarté : Match de NFL sans enjeu majeur en France.
+  ⚠️ Embedding indisponible (quota texte épuisé) → comparaison par mots-clés
+  ⛔ text-embedding-004 n'existe pas sur ce compte — écarté pour la suite du run
+  ⚠️ Embedding indisponible (modèle introuvable (models/text-embedding-004 is not found for API ver) → comparaison par mots-clés
+  💰 2 sujets chauds analysés en UN seul appel (au lieu de 2)
+  🕐 8h (Paris) — rythme journée (39-81 min · 0 publié(s), 16 restant(s) sur 16.0 h) : 39-81 min
+  📖 4/4 articles lus en 1.8s (43 déjà en cache)
+  📄 9/49 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Libération · Jeuxvideo.com · CoinDesk · Ouest-France · Journal du Geek · Blockworks
+  ⛔ embedding-001 n'existe pas sur ce compte — écarté pour la suite du run
+  🛑 Aucun couple clé+modèle disponible pour les vecteurs (0 restant(s))
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 5 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 5 → couple suivant
+  🧩 49 articles → 49 événement(s)
+  🚨 Sujet chaud (breaking, 1 médias) : Trump says he will not sign bill that puts tight l
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 70.0/100 = gravité 8/10 → 36 + frais 0.3h +16 + primeur absolue +8 + portée internationale +10
+  🕒 Âge de l'article : 0.3h (frais ✅)
+  ❌ Publication sujet chaud échouée : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiTispBSthdNo3YfSpLQJ'}
+  🚨 Sujet chaud (breaking, 1 médias) : Singapore becomes first country to charge Megaspee
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 50.0/100 = gravité 8/10 → 36 + frais 3.8h +4 + portée internationale +10
+  🕒 Âge de l'article : 3.8h (frais ✅)
+  ❌ Publication sujet chaud échouée : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiTit4K1WkMmXou84hSEg'}
+  🚨 Sujet chaud (breaking, 1 médias) : Donald Trump annonce que les États-Unis ont mené u
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 87.0/100 = gravité 10/10 → 45 + frais 0.1h +16 + primeur absolue +8 + portée mondiale +18
+  🕒 Âge de l'article : 0.1h (frais ✅)
+  ❌ Breaking échoué : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiTitJVnTGpKTEVsUUJZ1'}
+  🚨 Sujet chaud (breaking, 1 médias) : Six personnes hospitalisées après une fusillade da
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 70.0/100 = gravité 8/10 → 36 + frais 0.1h +16 + thème porteur +10 + primeur absolue +8
+  🕒 Âge de l'article : 0.1h (frais ✅)
+  ❌ Breaking échoué : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiTitYWu76EYkDy8zMUpc'}
+  🚨 Sujet chaud (breaking, 1 médias) : "Une ligne peu éloignée de celle de Benyamin Nétan
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 60.0/100 = gravité 8/10 → 36 + frais 2.5h +4 + thème porteur +10 + portée internationale +10
+  🕒 Âge de l'article : 2.5h (frais ✅)
+  ❌ Publication sujet chaud échouée : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiTitqUs2h4xuhJZNuU45'}
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : 2026 was the year of protest; 2027 can be the year o
+  🚨 Sujet chaud (breaking, 1 médias) : Cyberattaque contre Mistral AI : enquête en cours 
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 88.0/100 = gravité 8/10 → 36 + frais 0.3h +16 + thème porteur +10 + primeur absolue +8 + portée mondiale +18
+  🕒 Âge de l'article : 0.3h (frais ✅)
+  ❌ Breaking échoué : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiTiu5cRHKrvPgrXpDK2L'}
+  🕒 Sujet chaud mais article ancien (8h) → pas de breaking sur du réchauffé → suivant
+  ⚽ API football-data : 3 match(s) sur 48h, dont France : 0
+  → 49 articles à analyser...
+  ♻️ 6/10 [world] (déjà analysé, cache) : En Israël, les citoyens arabes confrontés à un déf
+  ♻️ 8/10 [ai] (déjà analysé, cache) : Cyberattaque contre Mistral AI : enquête en cours 
+  ♻️ 10/10 [world] (déjà analysé, cache) : Donald Trump annonce que les États-Unis ont mené u
+  ♻️ 8/10 [world] (déjà analysé, cache) : Six personnes hospitalisées après une fusillade da
+  ♻️ 8/10 [world] (déjà analysé, cache) : "Une ligne peu éloignée de celle de Benyamin Nétan
+  ♻️ 7/10 [world] (déjà analysé, cache) : Après de nouvelles menaces de Donald Trump, Cuba a
+  ♻️ 8/10 [world] (déjà analysé, cache) : Liban : de puissantes explosions secouent la banli
+  ♻️ 7/10 [world] (déjà analysé, cache) : Menaces de guerre contre Cuba : La Havane revendiq
+  ♻️ 9/10 [world] (déjà analysé, cache) : Le Liban dénonce une « dangereuse escalade » après
+  ♻️ 10/10 [breaking] (déjà analysé, cache) : Mort de Brigitte Bardot
+  ♻️ 7/10 [world] (déjà analysé, cache) : Bernard d'Ormale, veuf de Brigitte Bardot, présent
+  ♻️ 8/10 [ai] (déjà analysé, cache) : Trump says he will not sign bill that puts tight l
+  ♻️ 8/10 [tech] (déjà analysé, cache) : Singapore becomes first country to charge Megaspee
+  ♻️ 9/10 [world] (déjà analysé, cache) : Zelensky hails strike on Russia using only Ukraini
+  ♻️ 8/10 [ai] (déjà analysé, cache) : Trump says he will not sign bill that puts tight l
+  ♻️ 8/10 [tech] (déjà analysé, cache) : Singapore becomes first country to charge Megaspee
+  ♻️ 9/10 [breaking] (déjà analysé, cache) : At least 21 die in Cameroon stadium crush before s
+  ♻️ 8/10 [markets] (déjà analysé, cache) : The Federal Reserve is the 'most dangerous enemy' 
+  ♻️ 6/10 [business] (déjà analysé, cache) : Singapore charges former Nvidia customer Megaspeed
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Bitcoin mining difficulty heads for its first annu
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : No ‘Merry Christmas’ for crypto as holiday hacks h
+  ♻️ 7/10 [world] (déjà analysé, cache) : Israeli officer indicted for Iran strike Polymarke
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Bitcoin mining difficulty drops 5.9%, making 2026 
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : The Year in XRP 2026: Ripple Becomes a Bank as XRP
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Venezuela’s sanctions are stablecoins’ proof of co
+  ♻️ 8/10 [world] (déjà analysé, cache) : Trump warns Republicans that chip export bill woul
+  ♻️ 6/10 [world] (déjà analysé, cache) : One company says Congress just gave it a green lig
+  🎯 Pré-classement : 2 articles écartés, les 20 plus prometteurs partent en analyse
+  🧠 Batch analyse de 20 articles...
+  ❌ Batch analyse: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiTiuN5sBNxaSL5B6ERpJ'}
+  🏁 Classement final (score · médias · âge) :
+     10/10 · 2 média(s) · 0.3h — Cyberattaque contre Mistral AI : enquête en 
+     10/10 · 6 média(s) · 0.1h — Donald Trump annonce que les États-Unis ont 
+     10/10 · 2 média(s) · 0.1h — Six personnes hospitalisées après une fusill
+     10/10 · 4 média(s) · 0.3h — Trump says he will not sign bill that puts t
+     10/10 · 4 média(s) · 0.3h — Trump says he will not sign bill that puts t
+  ⚠️ Histoire échouée : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiTiukFNKDyVGEg6MqT1u'}
+  → 1 sélectionné(s) [ai]
+  ❌ Envoi 'Cyberattaque contre Mistral AI : enquête': Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiTiuzHiX4wM4oanokPnx'}
+
+  ── Bilan du cycle (172 s) ──
+     écartés : 1 sujet banal
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         3. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         4. clé 1 × gemini-3.6-flash             🚫 quota
+         5. clé 1 × gemini-3-flash               ⛔ inexistant
+         6. clé 2 × gemini-3.5-flash-lite        🚫 quota
+         7. clé 2 × gemini-3.1-flash-lite        🚫 quota
+         8. clé 2 × gemini-2.5-flash-lite        ⛔ inexistant
+         9. clé 2 × gemini-3.6-flash             🚫 quota
+        10. clé 2 × gemini-3-flash               ⛔ inexistant
+        11. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        12. clé 3 × gemini-3.1-flash-lite        🚫 quota
+        13. clé 3 × gemini-2.5-flash-lite        ⛔ inexistant
+        14. clé 3 × gemini-3.6-flash             ⚠️ Expecting property nam
+        15. clé 3 × gemini-3-flash               ⛔ inexistant
+        16. clé 4 × gemini-3.5-flash-lite        🚫 quota
+        17. clé 4 × gemini-3.1-flash-lite        🚫 quota
+        18. clé 4 × gemini-2.5-flash-lite        ⛔ inexistant
+        19. clé 4 × gemini-3.6-flash             🚫 quota
+        20. clé 4 × gemini-3-flash               ⛔ inexistant
+        21. clé 5 × gemini-3.5-flash-lite        🚫 quota
+        22. clé 5 × gemini-3.1-flash-lite        ✅
+        23. clé 3 × gemini-3.6-flash             🚫 quota
+        24. clé 5 × gemini-3.1-flash-lite        ✅
+        25. clé 5 × gemini-3.1-flash-lite        ✅
+        26. clé 1 × embedding-001                ⛔ inexistant
+        27. clé 2 × gemini-embedding-001         🚫 quota
+        28. clé 2 × embedding-001                ⛔ inexistant
+        29. clé 3 × gemini-embedding-001         🚫 quota
+        30. clé 3 × embedding-001                ⛔ inexistant
+        31. clé 4 × gemini-embedding-001         🚫 quota
+        32. clé 4 × embedding-001                ⛔ inexistant
+        33. clé 5 × gemini-embedding-001         🚫 quota
+        34. clé 5 × embedding-001                ⛔ inexistant
+        35. clé 5 × gemini-3.1-flash-lite        ✅
+        36. clé 5 × gemini-3.1-flash-lite        ✅
+        37. clé 5 × gemini-3.1-flash-lite        ✅
+        38. clé 5 × gemini-3.1-flash-lite        ✅
+        39. clé 5 × gemini-3.1-flash-lite        🚫 quota
+        40. clé 5 × gemini-3.6-flash             🚫 quota
+     jamais essayé ce cycle : clé 1 × gemini-embedding-001 · clé 5 × gemini-2.5-flash-lite · clé 5 × gemini-3-flash
+     clés Gemini : 5/5 disponible(s)
+     texte : 0/15 couple(s) clé+modèle disponible(s)
+     vecteurs : 0/5 couple(s) clé+modèle disponible(s)
+     vecteurs restants : gemini 001 789
+     modèles écartés (inexistants) : embedding-001, gemini-2.5-flash-lite, gemini-3-flash, text-embedding-004
+     jetons Gemini : 5,665 entrée · 213 sortie
+     ⚠️ 14 appel(s) payés chez Claude (le gratuit n'a pas suffi)
