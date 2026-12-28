@@ -1,0 +1,439 @@
+
+[12:15] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  🧠 2 article(s) sur un autre sujet, écartés du dossier : Le Monde, Sud Ouest
+  🖼️ 8 image(s) trouvée(s) mais aucune n'a pu être téléchargée
+  🖼️ pas de miniature RSS fournie par le flux
+  🖼️ Aucune vraie photo exploitable pour cet article
+  🖼️ Décryptage illustré par 1 image(s) différente(s) sur 6 plans
+  ⛔ gemini-3.1-flash-tts n'existe pas sur ce compte — écarté pour la suite du run
+  ⚠️ Voix de synthèse indisponible (modèle introuvable (models/gemini-3.1-flash-tts is not found for API v) → vidéo sans voix
+  ⚠️ Voix de synthèse indisponible (modèle introuvable (gemini-3.1-flash-tts, déjà constaté)) → vidéo sans voix
+  ⚠️ Voix de synthèse indisponible (modèle introuvable (gemini-3.1-flash-tts, déjà constaté)) → vidéo sans voix
+  ⚠️ Voix de synthèse indisponible (modèle introuvable (gemini-3.1-flash-tts, déjà constaté)) → vidéo sans voix
+  ⚠️ Voix de synthèse indisponible (modèle introuvable (gemini-3.1-flash-tts, déjà constaté)) → vidéo sans voix
+  🎞️ Montage : 6 plans, 32.0s
+  🎬 Carrousel vidéo (54s, 6 slides, sans son)
+  🚦 Vidéo TikTok NON VALIDÉE — 4 défaut(s) :
+     • RÉPÉTITION entre les plans 1 et 4
+     • RÉPÉTITION entre les plans 1 et 5
+     • PHRASE TROP LONGUE au plan 4 (242 car.)
+     • PHRASE TROP LONGUE au plan 5 (241 car.)
+  🚫 Défauts éditoriaux → version TikTok abandonnée ce jour
+  📤 Upload vidéo sur X...
+  ✅ Vidéo uploadée
+  ❌ Post X échoué : 402 Payment Required
+credits depleted
+  ❌ Post Facebook échoué : HTTP Error 400: Bad Request | détail : {"error":{"message":"Error validating access token: Session has expired on Tuesday, 21-Jul-26 10:00:00 PDT. The current time is Monday, 28-Dec-26 03:18:28 PST.","type":"OAuthException","code":190,"error_subcode":463,"fbtrace_id":"AsHejV1bhTtfaT_ZN8x-vHO"}}
+  🛑 X n'a pas publié → le décryptage retentera au prochain run (contenu en cache)
+  ⚠️ gemini-2.5-flash-image indisponible (quota image épuisé)
+  ⚠️ gemini-3.1-flash-image indisponible (quota image épuisé)
+  🗓️ Aucun modèle d'image disponible → génération suspendue jusqu'à demain
+  ❌ Post X échoué : 402 Payment Required
+credits depleted
+  ❌ Sondage X échoué : 402 Payment Required
+credits depleted
+  ❌ Post Facebook échoué : HTTP Error 400: Bad Request | détail : {"error":{"message":"Error validating access token: Session has expired on Tuesday, 21-Jul-26 10:00:00 PDT. The current time is Monday, 28-Dec-26 03:18:53 PST.","type":"OAuthException","code":190,"error_subcode":463,"fbtrace_id":"A1cp-D-F1bO97Q4vV5FwWTn"}}
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : #ä»å¹´ã¤ããã³è´ããæ­, Cuba, ã­ã¥ã¼ã, ä»äºç´ã, #timeleszã¨ã©ã©ã©ã©
+  📈 3 sujet(s) en tendance trouvé(s) dans l'actualité du jour : #Cuba, #Trump, #LaHavane
+  ⛔ text-embedding-004 n'existe pas sur ce compte — écarté pour la suite du run
+  ⚠️ Embedding indisponible (modèle introuvable (models/text-embedding-004 is not found for API ver) → comparaison par mots-clés
+  ⛔ embedding-001 n'existe pas sur ce compte — écarté pour la suite du run
+  ⚠️ Embedding indisponible (modèle introuvable (models/embedding-001 is not found for API version ) → comparaison par mots-clés
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  💰 3 sujets chauds analysés en UN seul appel (au lieu de 3)
+  🕐 12h (Paris) — rythme journée (29-60 min · 0 publié(s), 16 restant(s) sur 12.0 h) : 29-60 min
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  📖 5/7 articles lus en 0.6s (32 déjà en cache)
+  📄 4/41 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Ouest-France · Libération · Blockworks
+  🧠 39 vecteurs calculés en 1 appel(s)
+  🧠 Même événement (jugé) : « A Miami, la communauté cubaine célèbre… »
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🧠 Même événement (jugé) : « APPEL A TÉMOIGNAGES Frappes américaine… »
+  🧩 41 articles → 12 événement(s), dont 3 suivi(s) par 3 médias ou plus
+  🚨 Sujet chaud (breaking, 20 médias) : Cuba : les Etats-Unis ont utilisé 32 bombes contre
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧠 24 article(s) sur un autre sujet, écartés du dossier : 20 Minutes, BBC, BBC Business, BFM People, BFMTV
+  🧮 Score 74.5/100 = gravité 9/10 → 40 + 20 médias +20 + frais 2.1h +4 + portée internationale +10
+  🧩 5 affirmation(s) : 0 partagée(s) · 0 divergente(s) · 5 exclusive(s)
+      [1m] ⚡exclusif Mistral AI a subi une intrusion dans ses environnements de travail temporaires
+      [1m] ⚡exclusif L'application Claude Desktop contenait un module nommé Umber Finch capable d'i
+      [1m] ⚡exclusif Anthropic a utilisé le module Umber Finch pour détecter les fermes de comptes 
+      [1m] ⚡exclusif Le module Umber Finch collectait des données techniques détaillées sur les mac
+      [1m] ⚡exclusif Les utilisateurs concernés par l'intrusion chez Mistral AI doivent remplacer l
+  🕒 Âge de l'article : 0.5h (frais ✅)
+  📈 Hashtag(s) en tendance : #Cuba, #Trump
+  ⚠️ Fetch image: HTTP Error 400: Bad Request
+  🖼️ 1 image(s) trouvée(s) mais aucune n'a pu être téléchargée
+  🖼️ miniature RSS trop petite, écartée
+  👤 Photo de Donald Trump (Wikipedia)
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : sobre:1
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 20 médias) : A Miami, la communauté cubaine célèbre les frappes
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 70.0/100 = gravité 8/10 → 36 + 20 médias +20 + frais 2.1h +4 + portée internationale +10
+  🧩 5 affirmation(s) : 0 partagée(s) · 0 divergente(s) · 5 exclusive(s)
+      [1m] ⚡exclusif Mistral AI a subi une intrusion dans ses environnements temporaires de travail
+      [1m] ⚡exclusif L'application Claude Desktop contenait un module nommé Umber Finch capable d'i
+      [1m] ⚡exclusif Anthropic a justifié l'utilisation du module Umber Finch par la nécessité de d
+      [1m] ⚡exclusif Des données techniques et des identifiants ont potentiellement été exposés lor
+      [1m] ⚡exclusif Le module Umber Finch d'Anthropic a été identifié grâce à l'outil tiers LiteLo
+  🕒 Âge de l'article : 0.1h (frais ✅)
+  📈 Hashtag(s) en tendance : #Cuba, #Trump
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  📈 Hashtag(s) en tendance : #Cuba, #Trump
+  ⚠️ Fetch image: HTTP Error 400: Bad Request
+  🖼️ 1 image(s) trouvée(s) mais aucune n'a pu être téléchargée
+  🖼️ miniature RSS trop petite, écartée
+  🖼️ Aucune vraie photo exploitable pour cet article
+  🖼️🤝 Image récupérée chez un média jumeau (France Info) — même sujet
+  👁️ Image écartée : Lieu et contexte erronés
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 20 médias) : Frappes américaines : Cuba «ne représente aucune m
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 79.0/100 = gravité 10/10 → 45 + 20 médias +20 + frais 2.1h +4 + portée internationale +10
+  🧩 4 affirmation(s) : 0 partagée(s) · 0 divergente(s) · 4 exclusive(s)
+      [1m] ⚡exclusif L'entreprise Mistral AI a subi une intrusion informatique dans ses environneme
+      [1m] ⚡exclusif L'application Claude Desktop d'Anthropic intègre un module nommé Umber Finch p
+      [1m] ⚡exclusif Le module Umber Finch collecte des données techniques détaillées sur les ordin
+      [1m] ⚡exclusif Les utilisateurs n'ont pas été informés de la présence du module d'inspection 
+  🕒 Âge de l'article : 0.2h (frais ✅)
+  📈 Hashtag(s) en tendance : #Cuba, #Trump
+  🔎 2 défaut(s) détecté(s) → une seule régénération
+     • ERREUR FACTUELLE
+     • LIGNE TROP LONGUE
+  📈 Hashtag(s) en tendance : #Cuba, #Trump
+  ⚖️ Correction factuelle forcée appliquée
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ pas de miniature RSS fournie par le flux
+  👤 Photo de Donald Trump (Wikipedia)
+  ⚠️ Page article illisible pour vidéo (HTTP Error 403: Forbidden)
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : tension:0
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 3 médias) : Cuba : les États-Unis attaquent une île où l’écono
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧠 1 article(s) sur un autre sujet, écartés du dossier : Ouest-France
+  🧮 Score 87.0/100 = gravité 8/10 → 36 + 3 médias +7 + frais 0.5h +16 + thème porteur +10 + portée mondiale +18
+  🧩 6 affirmation(s) : 1 partagée(s) · 0 divergente(s) · 5 exclusive(s)
+      [2m] Les États-Unis ont mené des frappes militaires contre des installations à La H
+      [1m] ⚡exclusif Le président américain Donald Trump a justifié ces frappes par la nécessité de
+      [1m] ⚡exclusif Le gouvernement cubain a officiellement dénoncé une violation de sa souveraine
+      [1m] ⚡exclusif Il s'agit de la première intervention militaire américaine de cette nature con
+      [1m] ⚡exclusif Donald Trump a menacé le régime cubain d'une offensive plus importante en cas 
+      [1m] ⚡exclusif La rédaction de Midi Libre sollicite des témoignages de ressortissants françai
+  🕒 Âge de l'article : 0.1h (frais ✅)
+  📈 Hashtag(s) en tendance : #Cuba
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  📈 Hashtag(s) en tendance : #Cuba
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ miniature RSS trop petite, écartée
+  🖼️ Aucune vraie photo exploitable pour cet article
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ miniature RSS trop petite, écartée
+  🖼️ Aucune vraie photo exploitable pour cet article
+  🖼️ 8 image(s) trouvée(s) mais aucune n'a pu être téléchargée
+  🖼️ miniature RSS trop petite, écartée
+  🖼️ Aucune vraie photo exploitable pour cet article
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ pas de miniature RSS fournie par le flux
+  🖼️ Aucune vraie photo exploitable pour cet article
+  ⚠️ Fetch image: HTTP Error 400: Bad Request
+  🖼️ 1 image(s) trouvée(s) mais aucune n'a pu être téléchargée
+  🖼️ miniature RSS trop petite, écartée
+  🖼️ Aucune vraie photo exploitable pour cet article
+  🖼️🤝 Image récupérée chez un média jumeau (20 Minutes) — même sujet
+  ⚠️ Page article illisible pour vidéo (HTTP Error 403: Forbidden)
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 20 médias) : Trump says he will not sign bill that puts tight l
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 70.0/100 = gravité 8/10 → 36 + 20 médias +20 + frais 2.1h +4 + portée internationale +10
+  🧩 4 affirmation(s) : 0 partagée(s) · 0 divergente(s) · 4 exclusive(s)
+      [1m] ⚡exclusif Mistral AI a subi une intrusion informatique dans ses environnements temporair
+      [1m] ⚡exclusif L'application Claude Desktop d'Anthropic contenait un module nommé Umber Finch
+      [1m] ⚡exclusif Anthropic justifie l'utilisation du module Umber Finch par la nécessité de dét
+      [1m] ⚡exclusif Le module Umber Finch a été découvert par un utilisateur via l'outil LiteLoade
+  🕒 Âge de l'article : 2.9h (frais ✅)
+  📈 Hashtag(s) en tendance : #Trump
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  📈 Hashtag(s) en tendance : #Trump
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 20 médias) : Cuba : les Etats-Unis bombardent le port de La Hav
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 79.0/100 = gravité 10/10 → 45 + 20 médias +20 + frais 2.1h +4 + portée internationale +10
+  🧩 5 affirmation(s) : 0 partagée(s) · 0 divergente(s) · 5 exclusive(s)
+      [1m] ⚡exclusif Mistral AI a subi une intrusion informatique dans ses environnements de travai
+      [1m] ⚡exclusif L'application Claude Desktop contenait un module nommé Umber Finch capable d'a
+      [1m] ⚡exclusif Anthropic a intégré le module Umber Finch pour lutter contre les fermes de com
+      [1m] ⚡exclusif Des données, du code et des identifiants ont potentiellement été exposés lors 
+      [1m] ⚡exclusif Le module Umber Finch a été découvert par un utilisateur de X via l'outil Lite
+  🕒 Âge de l'article : 2.1h (frais ✅)
+  📈 Hashtag(s) en tendance : #Cuba, #Trump
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  📈 Hashtag(s) en tendance : #Cuba
+  🖼️ 8 image(s) trouvée(s) mais aucune n'a pu être téléchargée
+  🖼️ miniature RSS trop petite, écartée
+  👤 Photo de Donald Trump (Wikipedia)
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : tension:1
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 3 médias) : Toute l’info en 2 minutes : Les Etats-Unis frappen
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 54.5/100 = gravité 3/10 → 14 + 3 médias +7 + frais 0.5h +16 + portée mondiale +18
+  🧩 7 affirmation(s) : 1 partagée(s) · 0 divergente(s) · 6 exclusive(s)
+      [2m] Les États-Unis ont mené des frappes militaires contre Cuba le lundi 28 décembr
+      [1m] ⚡exclusif Une fillette de 6 ans est décédée après un accident dans un manège à La Grande
+      [1m] ⚡exclusif Le gouvernement prévoit que 80 % du paracétamol vendu en France sera produit l
+      [1m] ⚡exclusif Donald Trump menace le régime cubain d'une offensive plus importante en cas de
+      [1m] ⚡exclusif La Havane dénonce une violation de sa souveraineté suite aux frappes américain
+      [1m] ⚡exclusif Il s'agit de la première intervention militaire américaine de cette nature con
+      [1m] ⚡exclusif Une enquête pour homicide involontaire a été ouverte concernant l'accident de 
+  🕒 Âge de l'article : 0.5h (frais ✅)
+  📈 Hashtag(s) en tendance : #Cuba
+  👁️ Image écartée : Détournement politique inapproprié
+  🖼️ 8 image(s) trouvée(s) mais aucune n'a pu être téléchargée
+  🖼️ miniature RSS trop petite, écartée
+  🖼️ Aucune vraie photo exploitable pour cet article
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ pas de miniature RSS fournie par le flux
+  🖼️ Aucune vraie photo exploitable pour cet article
+  ⚠️ Fetch image: HTTP Error 400: Bad Request
+  🖼️ 1 image(s) trouvée(s) mais aucune n'a pu être téléchargée
+  🖼️ miniature RSS trop petite, écartée
+  🖼️ Aucune vraie photo exploitable pour cet article
+  🖼️🤝 Image récupérée chez un média jumeau (20 Minutes) — même sujet
+  👁️ Image écartée : Aucun lien avec l'info
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : sobre:1
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 20 médias) : EN DIRECT Attaque contre Cuba : Les Etats-Unis ont
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 74.5/100 = gravité 9/10 → 40 + 20 médias +20 + frais 2.2h +4 + portée internationale +10
+  🧩 8 affirmation(s) : 0 partagée(s) · 0 divergente(s) · 8 exclusive(s)
+      [1m] ⚡exclusif Mistral AI a subi une intrusion informatique dans ses environnements de travai
+      [1m] ⚡exclusif L'application Claude Desktop contenait un module nommé Umber Finch capable d'i
+      [1m] ⚡exclusif Le module Umber Finch a été conçu par Anthropic pour détecter les fermes de co
+      [1m] ⚡exclusif Des utilisateurs de Claude Desktop ont été soumis à une inspection de leur mac
+      [1m] ⚡exclusif L'intrusion chez Mistral AI a potentiellement exposé du code, des documents et
+      [1m] ⚡exclusif Le module Umber Finch effectue des requêtes système et génère un rapport détai
+      [1m] ⚡exclusif Mistral AI a officiellement notifié les utilisateurs concernés par l'incident 
+      [1m] ⚡exclusif La présence du module Umber Finch a été révélée par une analyse technique réal
+  🕒 Âge de l'article : 2.2h (frais ✅)
+  📈 Hashtag(s) en tendance : #Cuba
+  👁️ Image écartée : Image de kayaks, pas bombes
+  🖼️ 8 image(s) trouvée(s) mais aucune n'a pu être téléchargée
+  🖼️ miniature RSS trop petite, écartée
+  🖼️ Aucune vraie photo exploitable pour cet article
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ pas de miniature RSS fournie par le flux
+  🖼️ Aucune vraie photo exploitable pour cet article
+  ⚠️ Fetch image: HTTP Error 400: Bad Request
+  🖼️ 1 image(s) trouvée(s) mais aucune n'a pu être téléchargée
+  🖼️ miniature RSS trop petite, écartée
+  🖼️ Aucune vraie photo exploitable pour cet article
+  🖼️🤝 Image récupérée chez un média jumeau (20 Minutes) — même sujet
+  👁️ Image écartée : Image trompeuse et manipulée
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : sobre:0
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  ⚪ Écarté (1, pénalisé par « \b(?:fait divers ») : Cuba: le président annonce que les frappes américain
+  🕒 Sujet chaud mais article ancien (6h) → pas de breaking sur du réchauffé → suivant
+  🚨 Sujet chaud (breaking, 20 médias) : Cinquante jours plus tard : Mistral AI prévient de
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 65.5/100 = gravité 7/10 → 32 + 20 médias +20 + frais 2.2h +4 + portée internationale +10
+  🧩 8 affirmation(s) : 0 partagée(s) · 0 divergente(s) · 8 exclusive(s)
+      [1m] ⚡exclusif Mistral AI a subi une intrusion dans ses environnements temporaires Vibe début
+      [1m] ⚡exclusif Mistral AI ne peut pas déterminer précisément quelles données ont été copiées 
+      [1m] ⚡exclusif L'application Claude Desktop contenait un module nommé Umber Finch effectuant 
+      [1m] ⚡exclusif Anthropic a utilisé le module Umber Finch pour identifier les fermes de compte
+      [1m] ⚡exclusif Les utilisateurs n'ont pas été informés de l'inspection de leur ordinateur par
+      [1m] ⚡exclusif Mistral AI a informé les utilisateurs concernés de l'incident le 24 décembre.
+      [1m] ⚡exclusif Le module Umber Finch collecte des données permettant d'identifier de manière 
+      [1m] ⚡exclusif Mistral AI recommande aux utilisateurs de remplacer leurs identifiants et de v
+  🕒 Âge de l'article : 1.1h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  👁️ Image écartée : Image détournée et humoristique
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : tech:1
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 20 médias) : Claude Desktop inspectait en douce certains PC : A
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 61.0/100 = gravité 6/10 → 27 + 20 médias +20 + frais 2.2h +4 + portée internationale +10
+  🧩 6 affirmation(s) : 0 partagée(s) · 0 divergente(s) · 6 exclusive(s)
+      [1m] ⚡exclusif L'application Claude Desktop intégrait un module nommé Umber Finch capable d'i
+      [1m] ⚡exclusif Anthropic a confirmé que le module Umber Finch servait à identifier les fermes
+      [1m] ⚡exclusif Un tiers non autorisé a accédé aux environnements temporaires de la plateforme
+      [1m] ⚡exclusif L'intrusion chez Mistral AI a potentiellement exposé du code, des documents et
+      [1m] ⚡exclusif L'existence du module d'inspection a été révélée par un utilisateur de X ayant
+      [1m] ⚡exclusif Mistral AI a informé les utilisateurs concernés de l'incident de sécurité le 2
+  🕒 Âge de l'article : 0.5h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ⚠️ Fetch image: HTTP Error 404: Not Found
+  ⚠️ Fetch image: HTTP Error 404: Not Found
+  ⚠️ Fetch image: HTTP Error 404: Not Found
+  👁️ Image écartée : Image abstraite sans rapport
+  ⚠️ Fetch image: HTTP Error 404: Not Found
+  ⚠️ Fetch image: HTTP Error 404: Not Found
+  ⚠️ Fetch image: HTTP Error 404: Not Found
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : tech:0
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🕒 Sujet chaud mais article ancien (12h) → pas de breaking sur du réchauffé → suivant
+  🕒 Sujet chaud mais article ancien (7h) → pas de breaking sur du réchauffé → suivant
+  🚨 Sujet chaud (breaking, 1 médias) : Cuba strike clouds $50K BTC price outlook: Three t
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 79.5/100 = gravité 9/10 → 40 + frais 0.8h +13 + primeur absolue +8 + portée mondiale +18
+  🕒 Âge de l'article : 0.8h (frais ✅)
+  📈 Hashtag(s) en tendance : #Cuba
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  📈 Hashtag(s) en tendance : #Cuba
+  ✂️ Tweet resserré localement (292 → 90 car.)
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : tension:1
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  ⚽ API football-data : 3 match(s) sur 48h, dont France : 0
+  → 41 articles à analyser...
+  ♻️ 10/10 [breaking] (déjà analysé, cache) : Cuba : les Etats-Unis bombardent le port de La Hav
+  ♻️ 6/10 [world] (déjà analysé, cache) : En Israël, les citoyens arabes confrontés à un déf
+  ♻️ 10/10 [world] (déjà analysé, cache) : Frappes américaines : Cuba «ne représente aucune m
+  ♻️ 9/10 [world] (déjà analysé, cache) : Cuba : les Etats-Unis ont utilisé 32 bombes contre
+  ♻️ 8/10 [world] (déjà analysé, cache) : A Miami, la communauté cubaine célèbre les frappes
+  ♻️ 9/10 [world] (déjà analysé, cache) : Cuba: le président annonce que les frappes américa
+  ♻️ 9/10 [world] (déjà analysé, cache) : Une installation militaire et un chantier naval vi
+  ♻️ 8/10 [world] (déjà analysé, cache) : "Une ligne peu éloignée de celle de Benyamin Nétan
+  ♻️ 9/10 [world] (déjà analysé, cache) : EN DIRECT Attaque contre Cuba : Les Etats-Unis ont
+  ♻️ 8/10 [world] (déjà analysé, cache) : Cuba : les États-Unis attaquent une île où l’écono
+  ♻️ 9/10 [breaking] (déjà analysé, cache) : APPEL A TÉMOIGNAGES Frappes américaines à Cuba : v
+  ♻️ 10/10 [breaking] (déjà analysé, cache) : EN DIRECT Frappes américaines à Cuba : 32 bombes l
+  ♻️ 10/10 [world] (déjà analysé, cache) : Les États-Unis lancent une frappe « de précision »
+  ♻️ 9/10 [world] (déjà analysé, cache) : Le Liban dénonce une « dangereuse escalade » après
+  ♻️ 7/10 [ai] (déjà analysé, cache) : Cinquante jours plus tard : Mistral AI prévient de
+  ♻️ 6/10 [ai] (déjà analysé, cache) : Claude Desktop inspectait en douce certains PC : A
+  ♻️ 7/10 [world] (déjà analysé, cache) : Bernard d'Ormale, veuf de Brigitte Bardot, présent
+  ♻️ 10/10 [breaking] (déjà analysé, cache) : Mort de Brigitte Bardot
+  ♻️ 8/10 [ai] (déjà analysé, cache) : Trump says he will not sign bill that puts tight l
+  ♻️ 8/10 [tech] (déjà analysé, cache) : Singapore becomes first country to charge Megaspee
+  ♻️ 9/10 [world] (déjà analysé, cache) : Zelensky hails strike on Russia using only Ukraini
+  ♻️ 8/10 [ai] (déjà analysé, cache) : Trump says he will not sign bill that puts tight l
+  ♻️ 8/10 [tech] (déjà analysé, cache) : Singapore becomes first country to charge Megaspee
+  ♻️ 9/10 [breaking] (déjà analysé, cache) : At least 21 die in Cameroon stadium crush before s
+  ♻️ 9/10 [breaking] (déjà analysé, cache) : Trump says U.S. launched a ‘precision strike’ agai
+  ♻️ 6/10 [business] (déjà analysé, cache) : Singapore charges former Nvidia customer Megaspeed
+  ♻️ 8/10 [markets] (déjà analysé, cache) : The Federal Reserve is the 'most dangerous enemy' 
+  ♻️ 9/10 [world] (déjà analysé, cache) : US strikes Cuba, Trump says, targeting military fa
+  ♻️ 9/10 [crypto] (déjà analysé, cache) : Cuba strike clouds $50K BTC price outlook: Three t
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : China warns of crypto mining malware targeting AI 
+  ♻️ 8/10 [crypto] (déjà analysé, cache) : Mt. Gox moves $1.66 billion worth of bitcoin to fr
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : The Year in XRP 2026: Ripple Becomes a Bank as XRP
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Venezuela’s sanctions are stablecoins’ proof of co
+  ♻️ 8/10 [world] (déjà analysé, cache) : Trump warns Republicans that chip export bill woul
+  ♻️ 6/10 [world] (déjà analysé, cache) : One company says Congress just gave it a green lig
+  🧠 Batch analyse de 5 articles...
+  📉 3/10: Du changement dans le staff du Losc: Rio Mavuba nommé e
+  📉 2/10: « Un format redoutable » : Olivier Minne et M6 font ren
+  📉 5/10: Oubliez la trêve des fêtes de fin d’année : les astrona
+  📉 3/10: Galaxy Buds Active : la réponse de Samsung aux Powerbea
+  🌍 7/10 sans portée internationale : Frank Ocean sort un son 6 ans plus tard : le grand
+  ⬇️ 'breaking' déclassé (contenu non urgent) : APPEL A TÉMOIGNAGES Frappes américaines à Cuba : v
+  🏁 Classement final (score · médias · âge) :
+     10/10 · 9 média(s) · 0.3h — Frappes américaines : Cuba «ne représente au
+     10/10 · 4 média(s) · 0.2h — A Miami, la communauté cubaine célèbre les f
+     10/10 · 6 média(s) · 0.2h — Cuba : les États-Unis attaquent une île où l
+     10/10 · 6 média(s) · 0.3h — EN DIRECT Frappes américaines à Cuba : 32 bo
+     10/10 · 10 média(s) · 0.6h — Cuba : les Etats-Unis ont utilisé 32 bombes 
+  ✂️ Éphéméride resserré (196 → 116 car.)
+  ⚠️ Histoire échouée : 'histoire'
+  → 1 sélectionné(s) [world]
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  📈 Hashtag(s) en tendance : #Cuba, #Trump
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ pas de miniature RSS fournie par le flux
+  👤 Photo de Donald Trump (Wikipedia)
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : sobre:1
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  🕒 Âge de l'article à la publication : 0.4h (frais ✅)
+  📤 Upload vidéo sur X...
+  ✅ Vidéo uploadée
+  ❌ Post X échoué : 402 Payment Required
+credits depleted
+  ⚠️ Vidéo FB échouée : HTTP Error 400: Bad Request → fallback photo
+  ❌ Post Facebook échoué : HTTP Error 400: Bad Request | détail : {"error":{"message":"Error validating access token: Session has expired on Tuesday, 21-Jul-26 10:00:00 PDT. The current time is Monday, 28-Dec-26 03:29:55 PST.","type":"OAuthException","code":190,"error_subcode":463,"fbtrace_id":"Am710l0P0IuDrRUamftaHCK"}}
+  ⏸️ Instagram en pause (anti-blocage : min 90 min entre posts)
+  ⚠️ Aucune plateforme n'a publié — sujet NON consommé, réessai au prochain run : Frappes américaines : Cuba «ne représente aucune menace
+
+  ── Bilan du cycle (839 s) ──
+     écartés : 1 sujet banal · 1 sans portée internationale
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        ✅
+         2. clé 1 × gemini-3.5-flash-lite        ✅
+         3. clé 1 × gemini-3.5-flash-lite        ✅
+         4. clé 1 × gemini-3.5-flash-lite        ✅
+         5. clé 1 × gemini-3.5-flash-lite        ✅
+         6. clé 1 × gemini-3.5-flash-lite        ✅
+         7. clé 1 × gemini-embedding-001         🚫 quota
+         8. clé 2 × gemini-embedding-001         ✅
+         9. clé 1 × gemini-3.5-flash-lite        ✅
+        10. clé 1 × gemini-3.5-flash-lite        🚫 quota
+        11. clé 1 × gemini-3.1-flash-lite        ✅
+        12. clé 1 × gemini-3.1-flash-lite        ✅
+        13. clé 1 × gemini-3.1-flash-lite        ✅
+        14. clé 1 × gemini-3.1-flash-lite        ✅
+        15. clé 1 × gemini-3.1-flash-lite        ✅
+        16. clé 1 × gemini-3.1-flash-lite        ✅
+        17. clé 1 × gemini-3.1-flash-lite        ✅
+        18. clé 1 × gemini-3.1-flash-lite        ✅
+        19. clé 1 × gemini-3.1-flash-lite        ✅
+        20. clé 1 × gemini-3.1-flash-lite        ✅
+        21. clé 1 × gemini-3.1-flash-lite        ✅
+        22. clé 1 × gemini-3.1-flash-lite        ✅
+        23. clé 1 × gemini-3.1-flash-lite        ✅
+        24. clé 1 × gemini-3.1-flash-lite        ✅
+        25. clé 1 × gemini-3.1-flash-lite        ✅
+        26. clé 1 × gemini-3.1-flash-lite        ✅
+        27. clé 1 × gemini-3.1-flash-lite        ✅
+        28. clé 1 × gemini-3.1-flash-lite        ✅
+        29. clé 1 × gemini-3.1-flash-lite        ✅
+        30. clé 1 × gemini-3.1-flash-lite        ✅
+        31. clé 1 × gemini-3.1-flash-lite        ✅
+        32. clé 1 × gemini-3.1-flash-lite        ✅
+        33. clé 1 × gemini-3.1-flash-lite        ✅
+        34. clé 1 × gemini-3.1-flash-lite        ✅
+        35. clé 1 × gemini-3.1-flash-lite        ✅
+        36. clé 1 × gemini-3.1-flash-lite        ✅
+        37. clé 1 × gemini-3.1-flash-lite        ✅
+        38. clé 1 × gemini-3.1-flash-lite        ✅
+        39. clé 1 × gemini-3.1-flash-lite        ✅
+        40. clé 1 × gemini-3.1-flash-lite        ✅
+        … et 11 autres
+     jamais essayé ce cycle : clé 1 × gemini-3-flash · clé 1 × gemini-2.5-flash-lite · clé 1 × gemini-3.6-flash · clé 2 × gemini-3.1-flash-lite · clé 2 × gemini-3-flash · clé 2 × gemini-3.5-flash-lite · clé 2 × gemini-2.5-flash-lite · clé 2 × gemini-3.6-flash (+18)
+     clés Gemini : 5/5 disponible(s)
+     texte : 24/25 couple(s) clé+modèle disponible(s)
+        prochain : clé 1 × gemini-3.1-flash-lite
+     vecteurs : 4/5 couple(s) clé+modèle disponible(s)
+        prochain : clé 2 × gemini-embedding-001
+     vecteurs restants : gemini 001 0
+     modèles écartés (inexistants) : embedding-001, gemini-3.1-flash-tts, text-embedding-004
+     jetons Gemini : 175,575 entrée · 9,419 sortie
+     ✅ aucun appel payant
