@@ -1,0 +1,158 @@
+
+[08:21] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  → Scan RSS...
+  ❌ RSS Est Républicain: Remote end closed connection without response
+  📈 50 tendances lues sur trends24.in : #SEEDFREEDOM, æ±äº¬å¤§è³å ¸, ãã©ã¼ã¨ãã¼ã¤ã³ã°, ã¢ã¹ã©ã³, #åèº«ã¯ãããããã ããã£
+  🌍 « SEEDFREEDOM » : aucune reprise en français, source internationale retenue
+  🔎 « Giants » : 1 article(s) frais, le plus récent il y a 0.6 h (L'Équipe)
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 4 → couple suivant
+  ⏭️  « Giants » écarté : trop secondaire (3/10)
+  ⚠️ Embedding indisponible (quota texte épuisé) → comparaison par mots-clés
+  🕐 8h (Paris) — rythme journée (39-81 min · 0 publié(s), 16 restant(s) sur 16.0 h) : 39-81 min
+  📖 5/5 articles lus en 0.7s (56 déjà en cache)
+  📄 10/61 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Libération · Journal du Geek · CoinDesk · Jeuxvideo.com · Blockworks
+  ⛔ text-embedding-004 n'existe pas sur ce compte — écarté pour la suite du run
+  ⛔ embedding-001 n'existe pas sur ce compte — écarté pour la suite du run
+  🛑 Aucun couple clé+modèle disponible pour les vecteurs (0 restant(s))
+  🧠 Même événement (jugé) : « Frappes américaines sur Cuba : le cons… »
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 5 → couple suivant
+  🧩 61 articles → 60 événement(s)
+  🚨 Sujet chaud (breaking, 1 médias) : Trump menace encore Cuba, les livraisons de GNL ru
+  🧮 Score 37.0/100 = gravité 4/10 → 18 + frais 0.1h +16 + programmé 3/10 -15 + primeur absolue +8 + portée internationale +10
+  → Sujet chaud pas assez fort (score 37) → suivant
+  🚨 Sujet chaud (breaking, 2 médias) : Frappes américaines sur Cuba : le conseil de sécur
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  ✂️ 1 élément(s) écartés — 1 source(s) hors sujet : Libération
+  🧮 Score 85.5/100 = gravité 9/10 → 40 + 2 médias +4 + frais 1.7h +8 + thème porteur +10 + primeur +5 + portée mondiale +18
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 5 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 5 → couple suivant
+  ⚠️ Affirmations non analysables (Error code: 400 - {'type': 'error', 'error':)
+  🕒 Âge de l'article : 0.1h (frais ✅)
+  ❌ Breaking échoué : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiVcfzjgJpHmvFuoxZK2P'}
+  ⚪ Écarté (-1, pénalisé par « \b(?:fait divers ») : EN DIRECT Attaque contre Cuba : Réunion du Conseil d
+  🕒 Sujet chaud mais article ancien (22h) → pas de breaking sur du réchauffé → suivant
+  🚨 Sujet chaud (breaking, 2 médias) : Selon les experts, l’armée cubaine ne représente p
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 81.0/100 = gravité 8/10 → 36 + 2 médias +4 + frais 1.8h +8 + thème porteur +10 + primeur +5 + portée mondiale +18
+  ⚠️ Affirmations non analysables (Error code: 400 - {'type': 'error', 'error':)
+  🕒 Âge de l'article : 3.4h (frais ✅)
+  ❌ Breaking échoué : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiVcgUTJ4HLMQhYqoX3EF'}
+  🚨 Sujet chaud (breaking, 1 médias) : EN DIRECT, guerre en Ukraine : Kiev et la Russie a
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 62.5/100 = gravité 9/10 → 40 + frais 2.0h +4 + portée mondiale +18
+  🕒 Âge de l'article : 2.0h (frais ✅)
+  ❌ Publication sujet chaud échouée : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiVcgiKydn2WuTeQ2J2Zy'}
+  🕒 Sujet chaud mais article ancien (22h) → pas de breaking sur du réchauffé → suivant
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : Ici tout commence en avance : résumé de l’épisode du
+  ⚽ API football-data : 17 match(s) sur 48h, dont France : 0
+  → 61 articles à analyser...
+  ♻️ 8/10 [world] (déjà analysé, cache) : Selon les experts, l’armée cubaine ne représente p
+  ♻️ 9/10 [world] (déjà analysé, cache) : EN DIRECT, guerre en Ukraine : Kiev et la Russie a
+  ♻️ 9/10 [world] (déjà analysé, cache) : Frappes américaines sur Cuba : le conseil de sécur
+  ♻️ 9/10 [world] (déjà analysé, cache) : Donald Trump accuse Cuba de servir de base à des "
+  ♻️ 10/10 [breaking] (déjà analysé, cache) : Frappes américaines sur Cuba: le président Miguel 
+  ♻️ 10/10 [breaking] (déjà analysé, cache) : EN DIRECT Attaque contre Cuba : Réunion du Conseil
+  ♻️ 8/10 [world] (déjà analysé, cache) : Frappes américaines à Cuba : Malgré ses promesses 
+  ♻️ 8/10 [world] (déjà analysé, cache) : Frappes américaines à Cuba : quels sont les ressor
+  ♻️ 10/10 [world] (déjà analysé, cache) : Les États-Unis lancent une frappe « de précision »
+  ♻️ 7/10 [tech] (déjà analysé, cache) : « Aucune raison d’attendre » : la Suède valide le 
+  ♻️ 7/10 [world] (déjà analysé, cache) : Bousculade mortelle au concert de Tiakola au Camer
+  ♻️ 10/10 [breaking] (déjà analysé, cache) : Mort de Brigitte Bardot
+  ♻️ 7/10 [world] (déjà analysé, cache) : Bernard d'Ormale, veuf de Brigitte Bardot, présent
+  ♻️ 7/10 [world] (déjà analysé, cache) : Democrats push war powers measure after Trump's st
+  ♻️ 8/10 [ai] (déjà analysé, cache) : Trump says he will not sign bill that puts tight l
+  ♻️ 8/10 [tech] (déjà analysé, cache) : Singapore becomes first country to charge Megaspee
+  ♻️ 9/10 [breaking] (déjà analysé, cache) : At least 21 die in Cameroon stadium crush before s
+  ♻️ 9/10 [world] (déjà analysé, cache) : Trump says Cuba posed ‘direct threat to our homela
+  ♻️ 8/10 [world] (déjà analysé, cache) : Trump says U.S. has 'total control' of Hormuz as I
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Coinbase hacker began prepping 19 months before at
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Aave proposal seeks to accelerate $477M leveraged 
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Putin signs law imposing up to five years in priso
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Vietnam grants SCEX its first crypto exchange lice
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Strategy skips bitcoin purchases, spends $243 mill
+  ♻️ 7/10 [ai] (déjà analysé, cache) : Users Find 'Spyware' in Claude Desktop. Anthropic 
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Venezuela’s sanctions are stablecoins’ proof of co
+  ♻️ 7/10 [business] (déjà analysé, cache) : Megaspeed now faces criminal charges in Singapore
+  ♻️ 8/10 [ai] (déjà analysé, cache) : Trump refuses to sign tougher AI export control bi
+  ♻️ 9/10 [breaking] (déjà analysé, cache) : Everything We Know About the US Attack on Cuba
+  🎯 Pré-classement : 11 articles écartés, les 20 plus prometteurs partent en analyse
+  🧠 Batch analyse de 20 articles...
+  ❌ Batch analyse: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiVcgz4X6uAGM3mC2nzLz'}
+  🏁 Classement final (score · médias · âge) :
+     10/10 · 5 média(s) · 0.1h — Frappes américaines sur Cuba : le conseil de
+     10/10 · 9 média(s) · 0.7h — Frappes américaines à Cuba : quels sont les 
+     10/10 · 1 média(s) · 2.0h — EN DIRECT, guerre en Ukraine : Kiev et la Ru
+     10/10 · 5 média(s) · 2.2h — Frappes américaines sur Cuba: le président M
+     10/10 · 4 média(s) · 1.2h — EN DIRECT Attaque contre Cuba : Réunion du C
+  ⚠️ Histoire échouée : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiVchJs7qS8MoshBUQG55'}
+  → 1 sélectionné(s) [world]
+  ❌ Envoi 'Frappes américaines sur Cuba : le consei': Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiVchZCaR1Y1woSYEHP98'}
+
+  ── Bilan du cycle (132 s) ──
+     écartés : 2 sujet banal
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         3. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         4. clé 1 × gemini-3.6-flash             🚫 quota
+         5. clé 1 × gemini-3-flash               ⛔ inexistant
+         6. clé 2 × gemini-3.5-flash-lite        🚫 quota
+         7. clé 2 × gemini-3.1-flash-lite        🚫 quota
+         8. clé 2 × gemini-2.5-flash-lite        ⛔ inexistant
+         9. clé 2 × gemini-3.6-flash             🚫 quota
+        10. clé 2 × gemini-3-flash               ⛔ inexistant
+        11. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        12. clé 3 × gemini-3.1-flash-lite        🚫 quota
+        13. clé 3 × gemini-2.5-flash-lite        ⛔ inexistant
+        14. clé 3 × gemini-3.6-flash             🚫 quota
+        15. clé 3 × gemini-3-flash               ⛔ inexistant
+        16. clé 4 × gemini-3.5-flash-lite        🚫 quota
+        17. clé 4 × gemini-3.1-flash-lite        🚫 quota
+        18. clé 4 × gemini-2.5-flash-lite        ⛔ inexistant
+        19. clé 4 × gemini-3.6-flash             🚫 quota
+        20. clé 4 × gemini-3-flash               ⛔ inexistant
+        21. clé 5 × gemini-3.5-flash-lite        ✅
+        22. clé 1 × text-embedding-004           ⛔ inexistant
+        23. clé 1 × embedding-001                ⛔ inexistant
+        24. clé 2 × gemini-embedding-001         🚫 quota
+        25. clé 2 × text-embedding-004           ⛔ inexistant
+        26. clé 2 × embedding-001                ⛔ inexistant
+        27. clé 3 × gemini-embedding-001         🚫 quota
+        28. clé 3 × text-embedding-004           ⛔ inexistant
+        29. clé 3 × embedding-001                ⛔ inexistant
+        30. clé 4 × gemini-embedding-001         🚫 quota
+        31. clé 4 × text-embedding-004           ⛔ inexistant
+        32. clé 4 × embedding-001                ⛔ inexistant
+        33. clé 5 × gemini-embedding-001         🚫 quota
+        34. clé 5 × text-embedding-004           ⛔ inexistant
+        35. clé 5 × embedding-001                ⛔ inexistant
+        36. clé 5 × gemini-3.5-flash-lite        ✅
+        37. clé 5 × gemini-3.5-flash-lite        ✅
+        38. clé 5 × gemini-3.5-flash-lite        ✅
+        39. clé 5 × gemini-3.5-flash-lite        🚫 quota
+        40. clé 5 × gemini-3.1-flash-lite        ✅
+        … et 8 autres
+     jamais essayé ce cycle : clé 1 × gemini-embedding-001 · clé 5 × gemini-2.5-flash-lite · clé 5 × gemini-3-flash
+     clés Gemini : 5/5 disponible(s)
+     texte : 0/15 couple(s) clé+modèle disponible(s)
+     vecteurs : 0/5 couple(s) clé+modèle disponible(s)
+     vecteurs restants : gemini 001 788
+     modèles écartés (inexistants) : embedding-001, gemini-2.5-flash-lite, gemini-3-flash, text-embedding-004
+     jetons Gemini : 5,806 entrée · 238 sortie
+     ⚠️ 8 appel(s) payés chez Claude (le gratuit n'a pas suffi)
