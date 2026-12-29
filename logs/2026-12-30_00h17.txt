@@ -1,0 +1,156 @@
+
+[00:16] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : Draymond, Everton, Rulli, Warriors, Semenyo
+  🔎 « Draymond » : 1 article(s) frais, le plus récent il y a 1.2 h (L'Équipe)
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  ⏭️  « Draymond » écarté : trop secondaire (5/10)
+  🔎 « Everton » : 1 article(s) frais, le plus récent il y a 6.0 h (Le Parisien)
+  ⏭️  « Everton » écarté : trop secondaire (5/10)
+  🔎 « Rulli » : 1 article(s) frais, le plus récent il y a 0.8 h (Eurosport)
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 3 → couple suivant
+  ⏭️  « Rulli » écarté : trop secondaire (5/10)
+  🔎 « Warriors » : 1 article(s) frais, le plus récent il y a 4.6 h (TrashTalk)
+  ⏭️  « Warriors » écarté : Rumeur de transfert NBA sans source officielle.
+  🔎 « Semenyo » : 1 article(s) frais, le plus récent il y a 14.0 h (Tribuna.com)
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 4 → couple suivant
+  ⏭️  « Semenyo » écarté : Déclaration sportive sans impact factuel majeur.
+  🔎 « Leeds » : 1 article(s) frais, le plus récent il y a 1.7 h (L'Équipe)
+  ⏭️  « Leeds » écarté : trop secondaire (2/10)
+  🔎 « Wizards » : 1 article(s) frais, le plus récent il y a 2.2 h (TrashTalk)
+  ⏭️  « Wizards » écarté : Rumeur de transfert sans annonce officielle confirmée.
+  ⛔ text-embedding-004 n'existe pas sur ce compte — écarté pour la suite du run
+  ⚠️ Embedding indisponible (modèle introuvable (models/text-embedding-004 is not found for API ver) → comparaison par mots-clés
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  📖 2/3 articles lus en 0.2s (43 déjà en cache)
+  📄 7/46 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Libération · CoinDesk · Ouest-France · Blockworks
+  ⛔ embedding-001 n'existe pas sur ce compte — écarté pour la suite du run
+  🛑 Aucun couple clé+modèle disponible pour les vecteurs (0 restant(s))
+  🧠 Même événement (jugé) : « Frappes américaines sur La Havane : Tr… »
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 4 → couple suivant
+  🧠 Même événement (jugé) : « Frappes américaines à Cuba: le jour d’… »
+  🧠 Même événement (jugé) : « Frappes américaines sur Cuba: Washingt… »
+  🧩 46 articles → 43 événement(s), dont 1 suivi(s) par 3 médias ou plus
+  🚨 Sujet chaud (breaking, 3 médias) : Frappes américaines sur La Havane : Trump a «fait 
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  ⏱️ gemini-3.5-flash-lite : 15 requêtes/min atteintes → pause 32 s
+  🧮 Score 69.5/100 = gravité 9/10 → 40 + 3 médias +7 + frais 3.4h +4 + portée mondiale +18
+  🧩 5 affirmation(s) : 3 partagée(s) · 0 divergente(s) · 2 exclusive(s)
+      [3m] Des frappes militaires américaines ont ciblé Cuba, notamment une base navale e
+      [2m] Le Conseil de sécurité des Nations unies s'est réuni à la suite des frappes am
+      [2m] La communauté cubaine de Floride et les exilés ont manifesté leur joie après l
+      [1m] ⚡exclusif Le président cubain Miguel Díaz-Canel a affirmé qu'il n'y avait pas de dialogu
+      [1m] ⚡exclusif Des rassemblements de soutien au peuple cubain et des manifestations de protes
+  🌙 Sujet fort (score 70) mais nuit → il attendra le matin
+  🚨 Sujet chaud (breaking, 1 médias) : What Trump’s Cuba strike could mean for China’s Ta
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 63.5/100 = gravité 9/10 → 40 + frais 1.8h +8 + primeur +5 + portée internationale +10
+  🌙 Sujet fort (score 64) mais nuit → il attendra le matin
+  🕒 Sujet chaud mais article ancien (7h) → pas de breaking sur du réchauffé → suivant
+  🚨 Sujet chaud (breaking, 3 médias) : Frappes américaines à Cuba: le jour d’après
+  🧮 Score 87.5/100 = gravité 9/10 → 40 + 3 médias +7 + frais 3.4h +4 + imprévu 10/10 +18 + portée mondiale +18
+  🧩 4 affirmation(s) : 1 partagée(s) · 2 divergente(s) · 1 exclusive(s)
+      [2m] Le Conseil de sécurité des Nations unies s'est réuni à la suite des frappes am
+      [1m] Le président cubain Miguel Díaz-Canel a affirmé qu'aucun dialogue n'a repris e
+         ↳ BFMTV : L'administration Trump a affirmé que le dialogue avait repris.
+         motif : Sources officielles aux positions contradictoires.
+      [1m] Les frappes américaines ont provoqué des manifestations de joie parmi la commu
+         ↳ BFMTV : Des milliers de personnes ont manifesté en Europe pour soutenir 
+         motif : Périmètre géographique différent des manifestations.
+      [1m] ⚡exclusif L'intervention militaire américaine a suscité des réactions politiques en Fran
+  🌙 Sujet fort (score 88) mais nuit → il attendra le matin
+  🚨 Sujet chaud (breaking, 1 médias) : EN DIRECT Frappes américaines à Cuba : les États-U
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 77.0/100 = gravité 10/10 → 45 + frais 2.5h +4 + thème porteur +10 + portée mondiale +18
+  🌙 Sujet fort (score 77) mais nuit → il attendra le matin
+  🚨 Sujet chaud (breaking, 1 médias) : Cyberattaque du cadastre : les données de 35 milli
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 55.5/100 = gravité 7/10 → 32 + frais 2.6h +4 + thème porteur +10 + portée internationale +10
+  🌙 Sujet fort (score 56) mais nuit → il attendra le matin
+  🚨 Sujet chaud (breaking, 1 médias) : Guerre en Ukraine: plusieurs explosions à Kiev apr
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 78.0/100 = gravité 8/10 → 36 + frais 0.4h +16 + primeur absolue +8 + portée mondiale +18
+  🌙 Sujet fort (score 78) mais nuit → il attendra le matin
+  🚨 Sujet chaud (breaking, 1 médias) : Espace : sortie réussie pour les deux astronautes 
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 49.0/100 = gravité 6/10 → 27 + frais 2.7h +4 + portée mondiale +18
+  🌙 Sujet fort (score 49) mais nuit → il attendra le matin
+  🚨 Sujet chaud (breaking, 1 médias) : Judge blocks U.S. approval of single-stock bets on
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 43.5/100 = gravité 7/10 → 32 + frais 4.1h +2 + portée internationale +10
+  → Sujet chaud pas assez fort (score 44) → suivant
+  🕒 Sujet chaud mais article ancien (10h) → pas de breaking sur du réchauffé → suivant
+  🚨 Sujet chaud (breaking, 1 médias) : En Allemagne, l’effondrement d’un immeuble fait qu
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 45.5/100 = gravité 7/10 → 32 + frais 2.4h +4 + portée internationale +10
+  🌙 Sujet fort (score 46) mais nuit → il attendra le matin
+  ⚽ API football-data : 17 match(s) sur 48h, dont France : 0
+  🌙 Nuit : actualités normales suspendues (seules les alertes vitales passent)
+  → 46 articles à analyser...
+  → Rien à publier.
+
+  ── Bilan du cycle (95 s) ──
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         3. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         4. clé 1 × gemini-3.6-flash             🚫 quota
+         5. clé 1 × gemini-3-flash               ⛔ inexistant
+         6. clé 2 × gemini-3.5-flash-lite        🚫 quota
+         7. clé 2 × gemini-3.1-flash-lite        🚫 quota
+         8. clé 2 × gemini-2.5-flash-lite        ⛔ inexistant
+         9. clé 2 × gemini-3.6-flash             🚫 quota
+        10. clé 2 × gemini-3-flash               ⛔ inexistant
+        11. clé 3 × gemini-3.5-flash-lite        ✅
+        12. clé 3 × gemini-3.5-flash-lite        ✅
+        13. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        14. clé 3 × gemini-3.1-flash-lite        🚫 quota
+        15. clé 3 × gemini-3.6-flash             🚫 quota
+        16. clé 4 × gemini-3.5-flash-lite        ✅
+        17. clé 4 × gemini-3.5-flash-lite        ✅
+        18. clé 4 × gemini-3.5-flash-lite        🚫 quota
+        19. clé 4 × gemini-3.1-flash-lite        ✅
+        20. clé 4 × gemini-3.1-flash-lite        ✅
+        21. clé 4 × gemini-3.1-flash-lite        ✅
+        22. clé 1 × gemini-embedding-001         🚫 quota
+        23. clé 1 × embedding-001                ⛔ inexistant
+        24. clé 2 × gemini-embedding-001         🚫 quota
+        25. clé 2 × embedding-001                ⛔ inexistant
+        26. clé 3 × gemini-embedding-001         🚫 quota
+        27. clé 3 × embedding-001                ⛔ inexistant
+        28. clé 4 × gemini-embedding-001         🚫 quota
+        29. clé 4 × embedding-001                ⛔ inexistant
+        30. clé 5 × gemini-embedding-001         🚫 quota
+        31. clé 5 × embedding-001                ⛔ inexistant
+        32. clé 4 × gemini-3.1-flash-lite        ✅
+        33. clé 4 × gemini-3.1-flash-lite        🚫 quota
+        34. clé 4 × gemini-3.6-flash             🚫 quota
+        35. clé 5 × gemini-3.5-flash-lite        ✅
+        36. clé 5 × gemini-3.5-flash-lite        ✅
+        37. clé 5 × gemini-3.5-flash-lite        ✅
+        38. clé 5 × gemini-3.5-flash-lite        ✅
+        39. clé 5 × gemini-3.5-flash-lite        ✅
+        40. clé 5 × gemini-3.5-flash-lite        ✅
+        … et 4 autres
+     jamais essayé ce cycle : clé 3 × gemini-3-flash · clé 3 × gemini-2.5-flash-lite · clé 4 × gemini-3-flash · clé 4 × gemini-2.5-flash-lite · clé 5 × gemini-3.1-flash-lite · clé 5 × gemini-3-flash · clé 5 × gemini-2.5-flash-lite · clé 5 × gemini-3.6-flash
+     clés Gemini : 5/5 disponible(s)
+     texte : 3/15 couple(s) clé+modèle disponible(s)
+        prochain : clé 5 × gemini-3.5-flash-lite
+     vecteurs : 0/5 couple(s) clé+modèle disponible(s)
+     vecteurs restants : gemini 001 0
+     modèles écartés (inexistants) : embedding-001, gemini-2.5-flash-lite, gemini-3-flash, text-embedding-004
+     jetons Gemini : 11,140 entrée · 1,256 sortie
+     ✅ aucun appel payant
