@@ -1,0 +1,138 @@
+
+[00:46] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : Liverpool, Wirtz, Mings, Isak, Rashford
+  🔎 « Wirtz » : 1 article(s) frais, le plus récent il y a 1.2 h (Goal.com)
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  ⏭️  « Wirtz » écarté : Erreur factuelle, Wirtz ne joue pas à Liverpool.
+  🔎 « Mings » : 1 article(s) frais, le plus récent il y a 0.8 h (BeSoccer Livescore)
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 3 → couple suivant
+  ⏭️  « Mings » écarté : Match de football ancien et anecdotique.
+  🔎 « Isak » : 1 article(s) frais, le plus récent il y a 15.3 h (Goal.com)
+  ⏭️  « Isak » écarté : Rumeur de transfert et déclarations sportives.
+  🔎 « Rashford » : 1 article(s) frais, le plus récent il y a 2.4 h (SO FOOT.com)
+  ⏭️  « Rashford » écarté : trop secondaire (3/10)
+  🔎 « Caicedo » : 1 article(s) frais, le plus récent il y a 1.3 h (Goal.com)
+  ⏭️  « Caicedo » écarté : trop secondaire (3/10)
+  🔎 « Villa » : 1 article(s) frais, le plus récent il y a 6.5 h (Le Parisien)
+  ⏭️  « Villa » écarté : trop secondaire (4/10)
+  🔎 « Chiesa » : 1 article(s) frais, le plus récent il y a 1.3 h (Goal.com)
+  ⏭️  « Chiesa » écarté : trop secondaire (4/10)
+  📈 1 sujet(s) en tendance trouvé(s) dans l'actualité du jour : #Liverpool
+  📖 41 articles, tous en cache
+  📄 7/41 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Libération · Ouest-France · CoinDesk · Blockworks
+  ⛔ text-embedding-004 n'existe pas sur ce compte — écarté pour la suite du run
+  ⛔ embedding-001 n'existe pas sur ce compte — écarté pour la suite du run
+  🛑 Aucun couple clé+modèle disponible pour les vecteurs (0 restant(s))
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 4 → couple suivant
+  🧠 Même événement (jugé) : « Iran : réunion d'urgence entre Donald … »
+  🧩 41 articles → 40 événement(s)
+  ⏱️ gemini-3.5-flash-lite : 15 requêtes/min atteintes → pause 30 s
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 5 → couple suivant
+  🚨 Sujet chaud (breaking, 1 médias) : Budget 2027 : avec le feu vert du Conseil constitu
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 18.0/100 = gravité 8/10 → 36 + frais 4.1h +2 + fait local -20 + sous la barre des faits locaux (66)
+  → Sujet chaud pas assez fort (score 18) → suivant
+  🚨 Sujet chaud (breaking, 1 médias) : Iran : réunion d'urgence entre Donald Trump et son
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 85.0/100 = gravité 8/10 → 36 + frais 0.5h +13 + thème porteur +10 + primeur absolue +8 + portée mondiale +18
+  🧩 3 affirmation(s) : 0 partagée(s) · 0 divergente(s) · 3 exclusive(s)
+      [1m] ⚡exclusif Donald Trump tient une réunion d'urgence avec son équipe de sécurité nationale
+      [1m] ⚡exclusif Donald Trump déclare ne pas chercher à agir militairement contre l'Iran dans l
+      [1m] ⚡exclusif Des frappes israéliennes en Iran auraient causé la mort d'au moins 400 civils 
+  🌙 Sujet fort (score 85) mais nuit → il attendra le matin
+  🕒 Sujet chaud mais article ancien (13h) → pas de breaking sur du réchauffé → suivant
+  🚨 Sujet chaud (breaking, 1 médias) : "Je retourne aujourd’hui à la vie civile" : marqué
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 89.0/100 = gravité 9/10 → 40 + frais 0.7h +13 + thème porteur +10 + primeur absolue +8 + ⚡ démission politique → plancher 89
+  🌙 Sujet fort (score 89) mais nuit → il attendra le matin
+  🚨 Sujet chaud (breaking, 1 médias) : FOMC minutes show Fed going full hawk; Nasdaq sink
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 56.0/100 = gravité 8/10 → 36 + frais 4.3h +2 + portée mondiale +18
+  🌙 Sujet fort (score 56) mais nuit → il attendra le matin
+  🚨 Sujet chaud (breaking, 1 médias) : Trump signs law banning war, death bets on US pred
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 54.5/100 = gravité 7/10 → 32 + frais 1.6h +8 + primeur +5 + portée internationale +10
+  🌙 Sujet fort (score 54) mais nuit → il attendra le matin
+  🚨 Sujet chaud (breaking, 1 médias) : «Mort aux Arabes» : en Israël, les partis arabes d
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 45.5/100 = gravité 7/10 → 32 + frais 3.4h +4 + portée internationale +10
+  🌙 Sujet fort (score 46) mais nuit → il attendra le matin
+  🕒 Sujet chaud mais article ancien (8h) → pas de breaking sur du réchauffé → suivant
+  🕒 Sujet chaud mais article ancien (14h) → pas de breaking sur du réchauffé → suivant
+  🚨 Sujet chaud (breaking, 1 médias) : Liverpool come back to rout 10-man Aston Villa 5-2
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 26.5/100 = gravité 3/10 → 14 + frais 1.0h +8 + primeur +5
+  → Sujet chaud pas assez fort (score 26) → suivant
+  ⚽ API football-data : 8 match(s) sur 48h, dont France : 0
+  🌙 Nuit : actualités normales suspendues (seules les alertes vitales passent)
+  → 41 articles à analyser...
+  → Rien à publier.
+
+  ── Bilan du cycle (102 s) ──
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         3. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         4. clé 1 × gemini-3.6-flash             🚫 quota
+         5. clé 1 × gemini-3-flash               ⛔ inexistant
+         6. clé 2 × gemini-3.5-flash-lite        🚫 quota
+         7. clé 2 × gemini-3.1-flash-lite        🚫 quota
+         8. clé 2 × gemini-2.5-flash-lite        ⛔ inexistant
+         9. clé 2 × gemini-3.6-flash             🚫 quota
+        10. clé 2 × gemini-3-flash               ⛔ inexistant
+        11. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        12. clé 3 × gemini-3.1-flash-lite        ✅
+        13. clé 3 × gemini-3.1-flash-lite        🚫 quota
+        14. clé 3 × gemini-3.6-flash             🚫 quota
+        15. clé 4 × gemini-3.5-flash-lite        ✅
+        16. clé 4 × gemini-3.5-flash-lite        ✅
+        17. clé 4 × gemini-3.5-flash-lite        ✅
+        18. clé 4 × gemini-3.5-flash-lite        ✅
+        19. clé 4 × gemini-3.5-flash-lite        ✅
+        20. clé 4 × gemini-3.5-flash-lite        ✅
+        21. clé 1 × gemini-embedding-001         🚫 quota
+        22. clé 1 × text-embedding-004           ⛔ inexistant
+        23. clé 1 × embedding-001                ⛔ inexistant
+        24. clé 2 × gemini-embedding-001         🚫 quota
+        25. clé 2 × text-embedding-004           ⛔ inexistant
+        26. clé 2 × embedding-001                ⛔ inexistant
+        27. clé 3 × gemini-embedding-001         🚫 quota
+        28. clé 3 × text-embedding-004           ⛔ inexistant
+        29. clé 3 × embedding-001                ⛔ inexistant
+        30. clé 4 × gemini-embedding-001         🚫 quota
+        31. clé 4 × text-embedding-004           ⛔ inexistant
+        32. clé 4 × embedding-001                ⛔ inexistant
+        33. clé 5 × gemini-embedding-001         🚫 quota
+        34. clé 5 × text-embedding-004           ⛔ inexistant
+        35. clé 5 × embedding-001                ⛔ inexistant
+        36. clé 4 × gemini-3.5-flash-lite        ✅
+        37. clé 4 × gemini-3.5-flash-lite        🚫 quota
+        38. clé 4 × gemini-3.1-flash-lite        ✅
+        39. clé 4 × gemini-3.1-flash-lite        ✅
+        40. clé 4 × gemini-3.1-flash-lite        ✅
+        … et 10 autres
+     jamais essayé ce cycle : clé 3 × gemini-3-flash · clé 3 × gemini-2.5-flash-lite · clé 4 × gemini-3-flash · clé 4 × gemini-2.5-flash-lite · clé 5 × gemini-3-flash · clé 5 × gemini-2.5-flash-lite · clé 5 × gemini-3.6-flash
+     clés Gemini : 5/5 disponible(s)
+     texte : 2/15 couple(s) clé+modèle disponible(s)
+        prochain : clé 5 × gemini-3.1-flash-lite
+     vecteurs : 0/5 couple(s) clé+modèle disponible(s)
+     vecteurs restants : gemini 001 0
+     modèles écartés (inexistants) : embedding-001, gemini-2.5-flash-lite, gemini-3-flash, text-embedding-004
+     jetons Gemini : 6,083 entrée · 657 sortie
+     ✅ aucun appel payant
