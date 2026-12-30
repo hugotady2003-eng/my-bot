@@ -1,0 +1,146 @@
+
+[08:31] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : #ä»å¹´å ¥æãã¦ä¸çªå¬ããã£ãã¢ã³ã¹ã¿ã¼, #MatahariTerbitDariTimur, Pemerintah Bangun Papua, baekhyun, #å®ç§ã§ç©¶æ¥µã®å®ç¤
+  🔎 « baekhyun » : 1 article(s) frais, le plus récent il y a 0.9 h (Agence de presse Yonhap)
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 5 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 5 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 5 → couple suivant
+  ⚠️ Jugement de « baekhyun » impossible (Error code: 400 - {'type': 'error', 'error': {'typ) → écarté
+  ⏭️  « baekhyun » écarté : jugement indisponible
+  🚫 gemini-embedding-001 : quota de vecteurs épuisé → modèle suivant
+  ⛔ text-embedding-004 n'existe pas sur ce compte — écarté pour la suite du run
+  ⚠️ Embedding indisponible (modèle introuvable (models/text-embedding-004 is not found for API ver) → comparaison par mots-clés
+  🕐 8h (Paris) — rythme journée (39-81 min · 0 publié(s), 16 restant(s) sur 16.0 h) : 39-81 min
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  📖 10/11 articles lus en 2.5s (84 déjà en cache)
+  📄 14/96 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Ouest-France · Journal du Geek · CoinDesk · Libération · Jeuxvideo.com · Blockworks
+  ⛔ embedding-001 n'existe pas sur ce compte — écarté pour la suite du run
+  🛑 Aucun couple clé+modèle disponible pour les vecteurs (0 restant(s))
+  🧩 96 articles → 96 événement(s)
+  🚨 Sujet chaud (breaking, 1 médias) : Bombardements américains à Cuba : au Conseil de sé
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 67.0/100 = gravité 10/10 → 45 + frais 2.6h +4 + portée mondiale +18
+  🕒 Âge de l'article : 2.6h (frais ✅)
+  ❌ Publication sujet chaud échouée : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiXXGdiAcVZSA2E6nDXcz'}
+  🚨 Sujet chaud (breaking, 1 médias) : Le site de l’Assemblée nationale visé par une cybe
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 75.5/100 = gravité 7/10 → 32 + frais 0.4h +16 + thème porteur +10 + primeur absolue +8 + portée internationale +10
+  🕒 Âge de l'article : 0.4h (frais ✅)
+  ❌ Publication sujet chaud échouée : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiXXGscLAaaH8zpp48S2x'}
+  🚨 Sujet chaud (breaking, 1 médias) : Cuba: Washington peine à justifier ses frappes
+  ⚠️ Note de gravité hors bornes (77) → ramenée dans 0-10
+  🧮 Score 87.0/100 = gravité 10/10 → 45 + frais 0.2h +16 + primeur absolue +8 + portée mondiale +18
+  🕒 Âge de l'article : 0.2h (frais ✅)
+  ❌ Breaking échoué : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiXXHMmFdu6Ya4F1kQmVy'}
+  ⚪ Écarté (2, aucun signal d'actualité majeure) : Le patron de l’IA de Meta s’excuse après avoir quali
+  ⚪ Écarté (-2, pénalisé par « comment  ») : Voici les séries les plus piratées en 2026 et il y a
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : Près de 190 millions d’entrées au cinéma vendues en 
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : Musique : PLK, Theodora ou « GTA VI », quelles sont 
+  🚨 Sujet chaud (breaking, 1 médias) : Frappes américaines sur Cuba : Donald Trump affirm
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 79.5/100 = gravité 9/10 → 40 + frais 0.6h +13 + primeur absolue +8 + portée mondiale +18
+  🕒 Âge de l'article : 0.6h (frais ✅)
+  ❌ Breaking échoué : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiXXHbmNNnzxPeSMrJAR7'}
+  🚨 Sujet chaud (breaking, 1 médias) : Trump suggests Iran could have supplied weaponry t
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 71.5/100 = gravité 9/10 → 40 + frais 1.2h +8 + primeur +5 + portée mondiale +18
+  🕒 Âge de l'article : 1.2h (frais ✅)
+  ❌ Publication sujet chaud échouée : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiXXHrNwrDobexMjY5gGj'}
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : Google says cutting-edge AI code stolen in Christmas
+  ⚽ API football-data : 8 match(s) sur 48h, dont France : 0
+  → 96 articles à analyser...
+  ♻️ 10/10 [world] (déjà analysé, cache) : Bombardements américains à Cuba : au Conseil de sé
+  ♻️ 7/10 [tech] (déjà analysé, cache) : Le site de l’Assemblée nationale visé par une cybe
+  ♻️ 6/10 [world] (déjà analysé, cache) : Cuba : devant l'ONU, les Etats-Unis affirment qu'i
+  ♻️ 8/10 [world] (déjà analysé, cache) : "Cuba n'occupe plus la place qu'elle occupait autr
+  ♻️ 7/10 [world] (déjà analysé, cache) : Vents jusqu'à 120 km/h, fortes pluies : un risque 
+  ♻️ 9/10 [world] (déjà analysé, cache) : Frappes américaines sur Cuba : Donald Trump affirm
+  ♻️ 7/10 [world] (déjà analysé, cache) : Menace russe : la Finlande va se doter d'un systèm
+  ♻️ 10/10 [world] (déjà analysé, cache) : Les États-Unis lancent une frappe « de précision »
+  ♻️ 6/10 [markets] (déjà analysé, cache) : 1 femme pour 350 millions d’habitants : ce vide ve
+  ♻️ 7/10 [world] (déjà analysé, cache) : Bataille judiciaire, violences en public, vente au
+  ♻️ 10/10 [breaking] (déjà analysé, cache) : Mort de Brigitte Bardot
+  ♻️ 7/10 [world] (déjà analysé, cache) : Bousculade mortelle au concert de Tiakola au Camer
+  ♻️ 9/10 [world] (déjà analysé, cache) : Trump suggests Iran could have supplied weaponry t
+  ♻️ 9/10 [breaking] (déjà analysé, cache) : At least 21 die in Cameroon stadium crush before s
+  ♻️ 9/10 [world] (déjà analysé, cache) : Trump says patience with 'Cuban dictatorship is no
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Initia sunsets blockchain after losing $6.8 millio
+  ♻️ 9/10 [crypto] (déjà analysé, cache) : Coinbase Hacker Prepped for 19 Months, Stole $87 M
+  ♻️ 9/10 [ai] (déjà analysé, cache) : FBI Investigates Hack That Stole Code From Google’
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : CFTC Overstepped in Approving Stock Perps, Judge R
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Venezuela’s sanctions are stablecoins’ proof of co
+  ♻️ 9/10 [world] (déjà analysé, cache) : Trump’s strikes on Cuba put key energy shipping ro
+  ♻️ 6/10 [ai] (déjà analysé, cache) : Meta’s AI chief called humans ‘stupid’ and predict
+  🎯 Pré-classement : 54 articles écartés, les 20 plus prometteurs partent en analyse
+  🧠 Batch analyse de 20 articles...
+  ❌ Batch analyse: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiXXJ9M9yxxLq9R3xXKmU'}
+  🏁 Classement final (score · médias · âge) :
+     10/10 · 7 média(s) · 0.6h — Frappes américaines sur Cuba : Donald Trump 
+     9/10 · 2 média(s) · 0.4h — Le site de l’Assemblée nationale visé par un
+     10/10 · 4 média(s) · 2.6h — Bombardements américains à Cuba : au Conseil
+     10/10 · 5 média(s) · 2.6h — "Cuba n'occupe plus la place qu'elle occupai
+     10/10 · 4 média(s) · 1.2h — Trump suggests Iran could have supplied weap
+  ⚠️ Histoire échouée : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiXXJTW4Jct6xHCAdhDez'}
+  → 1 sélectionné(s) [world]
+  ❌ Envoi 'Frappes américaines sur Cuba : Donald Tr': Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiXXJhRiASasKWYHVK68Z'}
+
+  ── Bilan du cycle (165 s) ──
+     écartés : 5 sujet banal
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         3. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         4. clé 1 × gemini-3.6-flash             🚫 quota
+         5. clé 1 × gemini-3-flash               ⛔ inexistant
+         6. clé 2 × gemini-3.5-flash-lite        🚫 quota
+         7. clé 2 × gemini-3.1-flash-lite        🚫 quota
+         8. clé 2 × gemini-2.5-flash-lite        ⛔ inexistant
+         9. clé 2 × gemini-3.6-flash             🚫 quota
+        10. clé 2 × gemini-3-flash               ⛔ inexistant
+        11. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        12. clé 3 × gemini-3.1-flash-lite        🚫 quota
+        13. clé 3 × gemini-2.5-flash-lite        ⛔ inexistant
+        14. clé 3 × gemini-3.6-flash             🚫 quota
+        15. clé 3 × gemini-3-flash               ⛔ inexistant
+        16. clé 4 × gemini-3.5-flash-lite        🚫 quota
+        17. clé 4 × gemini-3.1-flash-lite        🚫 quota
+        18. clé 4 × gemini-2.5-flash-lite        ⛔ inexistant
+        19. clé 4 × gemini-3.6-flash             🚫 quota
+        20. clé 4 × gemini-3-flash               ⛔ inexistant
+        21. clé 5 × gemini-3.5-flash-lite        🚫 quota
+        22. clé 5 × gemini-3.1-flash-lite        🚫 quota
+        23. clé 5 × gemini-2.5-flash-lite        ⛔ inexistant
+        24. clé 5 × gemini-3.6-flash             🚫 quota
+        25. clé 5 × gemini-3-flash               ⛔ inexistant
+        26. clé 1 × embedding-001                ⛔ inexistant
+        27. clé 2 × gemini-embedding-001         🚫 quota
+        28. clé 2 × embedding-001                ⛔ inexistant
+        29. clé 3 × gemini-embedding-001         🚫 quota
+        30. clé 3 × embedding-001                ⛔ inexistant
+        31. clé 4 × gemini-embedding-001         🚫 quota
+        32. clé 4 × embedding-001                ⛔ inexistant
+        33. clé 5 × embedding-001                ⛔ inexistant
+     jamais essayé ce cycle : clé 1 × gemini-embedding-001 · clé 5 × gemini-embedding-001
+     clés Gemini : 5/5 disponible(s)
+     texte : 0/15 couple(s) clé+modèle disponible(s)
+     vecteurs : 0/5 couple(s) clé+modèle disponible(s)
+     vecteurs restants : gemini 001 774
+     modèles écartés (inexistants) : embedding-001, gemini-2.5-flash-lite, gemini-3-flash, text-embedding-004
+     ⚠️ 19 appel(s) payés chez Claude (le gratuit n'a pas suffi)
