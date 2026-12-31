@@ -1,0 +1,149 @@
+
+[07:16] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : #ããããæ­åæ¦, å¹´è¶ããã°, Utah, Mensah, Miami
+  🌍 « å¹´è¶ããã° » : aucune reprise en français, source internationale retenue
+  🔎 « Utah » : 1 article(s) frais, le plus récent il y a 4.3 h (Eurosport)
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 4 → couple suivant
+  ⏭️  « Utah » écarté : Match de basket sans enjeu majeur particulier.
+  🔎 « Miami » : 1 article(s) frais, le plus récent il y a 11.8 h (DAZN)
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 4 → couple suivant
+  ⏭️  « Miami » écarté : Match de sport universitaire americain sans interet francais
+  🌍 « å¤§æ¦æ¥ » : aucune reprise en français, source internationale retenue
+  🕐 7h (Paris) — rythme journée (41-86 min · 0 publié(s), 16 restant(s) sur 17.0 h) : 41-86 min
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  📖 7/8 articles lus en 1.7s (63 déjà en cache)
+  📄 11/72 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Libération · Ouest-France · CoinDesk · Journal du Geek · Blockworks
+  ⛔ text-embedding-004 n'existe pas sur ce compte — écarté pour la suite du run
+  ⛔ embedding-001 n'existe pas sur ce compte — écarté pour la suite du run
+  🛑 Aucun couple clé+modèle disponible pour les vecteurs (0 restant(s))
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 5 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 5 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 5 → couple suivant
+  🧩 72 articles → 72 événement(s)
+  ⚪ Écarté (-1, pénalisé par « \b(?:météo ») : Tempête Eric : six départements placés en vigilance 
+  🕒 Sujet chaud mais article ancien (10h) → pas de breaking sur du réchauffé → suivant
+  ⚪ Écarté (1, pénalisé par « comment  ») : Vœux du 31 décembre d’Emmanuel Macron : comment ses 
+  🚨 Sujet chaud (breaking, 1 médias) : Trump signs legislation to ban Chinese cars from U
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 79.5/100 = gravité 9/10 → 40 + frais 0.9h +13 + primeur absolue +8 + portée mondiale +18
+  🕒 Âge de l'article : 0.9h (frais ✅)
+  ❌ Breaking échoué : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiZKGF7V5JWtdTtorfaJc'}
+  🕒 Sujet chaud mais article ancien (14h) → pas de breaking sur du réchauffé → suivant
+  🕒 Sujet chaud mais article ancien (10h) → pas de breaking sur du réchauffé → suivant
+  🕒 Sujet chaud mais article ancien (13h) → pas de breaking sur du réchauffé → suivant
+  🚨 Sujet chaud (breaking, 1 médias) : Deux jours après les frappes américaines, le prési
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 84.5/100 = gravité 9/10 → 40 + frais 0.1h +16 + thème porteur +10 + primeur absolue +8 + portée internationale +10
+  🕒 Âge de l'article : 0.1h (frais ✅)
+  ❌ Breaking échoué : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiZKGV8qaVX1mvrNn623j'}
+  🚨 Sujet chaud (breaking, 1 médias) : EN DIRECT Guerre en Ukraine : Kiev bombarde la rég
+  ⚠️ Note de gravité hors bornes (77) → ramenée dans 0-10
+  🧮 Score 87.0/100 = gravité 10/10 → 45 + frais 0.1h +16 + primeur absolue +8 + portée mondiale +18
+  🕒 Âge de l'article : 0.1h (frais ✅)
+  ❌ Breaking échoué : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiZKGyCo3bNiKiQfv7pVD'}
+  🚨 Sujet chaud (breaking, 1 médias) : Gouvernement : la ministre de l’Enseignement profe
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 89.0/100 = gravité 8/10 → 36 + frais 0.4h +16 + thème porteur +10 + primeur absolue +8 + portée internationale +10 + ⚡ démission politique → plancher 89
+  🕒 Âge de l'article : 0.4h (frais ✅)
+  ❌ Breaking échoué : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiZKHDGdjHxLWR9NJ8Nox'}
+  ⚽ API football-data : 0 match(s) sur 48h, dont France : 0
+  → 72 articles à analyser...
+  ♻️ 7/10 [world] (déjà analysé, cache) : "Il est assoiffé de sang" : comment Donald Trump a
+  ♻️ 9/10 [world] (déjà analysé, cache) : Deux jours après les frappes américaines, le prési
+  ♻️ 7/10 [world] (déjà analysé, cache) : Guerre en Ukraine : la trêve du Nouvel an entre Mo
+  ♻️ 8/10 [business] (déjà analysé, cache) : Le Conseil constitutionnel valide l'essentiel du b
+  ♻️ 6/10 [business] (déjà analysé, cache) : Factures de gaz, prix du carburant, soins dentaire
+  ♻️ 7/10 [world] (déjà analysé, cache) : Tempête Éric : « À partir de vendredi 1er janvier 
+  ♻️ 8/10 [world] (déjà analysé, cache) : Gouvernement : la ministre de l’Enseignement profe
+  ♻️ 6/10 [world] (déjà analysé, cache) : Paul Jorion, l’anthropologue qui avait vu venir le
+  ♻️ 7/10 [world] (déjà analysé, cache) : Menace russe : la Finlande va se doter d'un systèm
+  ♻️ 7/10 [tech] (déjà analysé, cache) : Tesla FSD : 23 pays l’ont déjà adopté, la France a
+  ♻️ 9/10 [business] (déjà analysé, cache) : Trump signs legislation to ban Chinese cars from U
+  ♻️ 9/10 [world] (déjà analysé, cache) : Second 48-hour ceasefire between Ukraine and Russi
+  ♻️ 9/10 [business] (déjà analysé, cache) : Trump signs legislation to ban Chinese cars from U
+  ♻️ 9/10 [crypto] (déjà analysé, cache) : Crypto hack losses more than tripled to a record h
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : 'Rough consensus' in sight as Bitcoin developers u
+  ♻️ 8/10 [markets] (déjà analysé, cache) : FOMC minutes show Fed going full hawk; Nasdaq sink
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : ‘All done behind the scenes’: Vitalik Buterin deta
+  ♻️ 8/10 [crypto] (déjà analysé, cache) : Trump signs DEATH BETS Act, banning prediction mar
+  ♻️ 7/10 [ai] (déjà analysé, cache) : Meta’s AI Chief Apologizes After Leaked Audio Reve
+  ♻️ 6/10 [ai] (déjà analysé, cache) : An Anonymous GitHub User May Have Solved One of Ma
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Venezuela’s sanctions are stablecoins’ proof of co
+  ♻️ 8/10 [world] (déjà analysé, cache) : Trump signs ban on prediction market gambling invo
+  🎯 Pré-classement : 30 articles écartés, les 20 plus prometteurs partent en analyse
+  🧠 Batch analyse de 20 articles...
+  ❌ Batch analyse: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiZKHV8d5D6j9mUYu96GB'}
+  🏁 Classement final (score · médias · âge) :
+     10/10 · 2 média(s) · 0.1h — Deux jours après les frappes américaines, le
+     10/10 · 4 média(s) · 0.3h — Tempête Éric : « À partir de vendredi 1er ja
+     10/10 · 4 média(s) · 0.9h — Trump signs legislation to ban Chinese cars 
+     10/10 · 4 média(s) · 0.9h — Trump signs legislation to ban Chinese cars 
+     9/10 · 1 média(s) · 0.4h — Gouvernement : la ministre de l’Enseignement
+  ⚠️ Histoire échouée : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiZKHr7vsayxuHGqWk1Vv'}
+  → 1 sélectionné(s) [world]
+  ❌ Envoi 'Deux jours après les frappes américaines': Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiZKJ664kUXT7kRJ7Xnaz'}
+
+  ── Bilan du cycle (103 s) ──
+     écartés : 2 sujet banal
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         3. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         4. clé 1 × gemini-3.6-flash             🚫 quota
+         5. clé 1 × gemini-3-flash               ⛔ inexistant
+         6. clé 2 × gemini-3.5-flash-lite        🚫 quota
+         7. clé 2 × gemini-3.1-flash-lite        🚫 quota
+         8. clé 2 × gemini-2.5-flash-lite        ⛔ inexistant
+         9. clé 2 × gemini-3.6-flash             🚫 quota
+        10. clé 2 × gemini-3-flash               ⛔ inexistant
+        11. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        12. clé 3 × gemini-3.1-flash-lite        🚫 quota
+        13. clé 3 × gemini-2.5-flash-lite        ⛔ inexistant
+        14. clé 3 × gemini-3.6-flash             🚫 quota
+        15. clé 3 × gemini-3-flash               ⛔ inexistant
+        16. clé 4 × gemini-3.5-flash-lite        🚫 quota
+        17. clé 4 × gemini-3.1-flash-lite        ✅
+        18. clé 4 × gemini-3.1-flash-lite        🚫 quota
+        19. clé 4 × gemini-3.6-flash             🚫 quota
+        20. clé 5 × gemini-3.5-flash-lite        ✅
+        21. clé 1 × gemini-embedding-001         🚫 quota
+        22. clé 1 × text-embedding-004           ⛔ inexistant
+        23. clé 1 × embedding-001                ⛔ inexistant
+        24. clé 2 × gemini-embedding-001         🚫 quota
+        25. clé 2 × text-embedding-004           ⛔ inexistant
+        26. clé 2 × embedding-001                ⛔ inexistant
+        27. clé 3 × gemini-embedding-001         🚫 quota
+        28. clé 3 × text-embedding-004           ⛔ inexistant
+        29. clé 3 × embedding-001                ⛔ inexistant
+        30. clé 4 × gemini-embedding-001         🚫 quota
+        31. clé 4 × text-embedding-004           ⛔ inexistant
+        32. clé 4 × embedding-001                ⛔ inexistant
+        33. clé 5 × gemini-embedding-001         🚫 quota
+        34. clé 5 × text-embedding-004           ⛔ inexistant
+        35. clé 5 × embedding-001                ⛔ inexistant
+        36. clé 5 × gemini-3.5-flash-lite        🚫 quota
+        37. clé 5 × gemini-3.1-flash-lite        🚫 quota
+        38. clé 5 × gemini-3.6-flash             🚫 quota
+     jamais essayé ce cycle : clé 4 × gemini-3-flash · clé 4 × gemini-2.5-flash-lite · clé 5 × gemini-3-flash · clé 5 × gemini-2.5-flash-lite
+     clés Gemini : 5/5 disponible(s)
+     texte : 0/15 couple(s) clé+modèle disponible(s)
+     vecteurs : 0/5 couple(s) clé+modèle disponible(s)
+     vecteurs restants : gemini 001 784
+     modèles écartés (inexistants) : embedding-001, gemini-2.5-flash-lite, gemini-3-flash, text-embedding-004
+     jetons Gemini : 821 entrée · 71 sortie
+     ⚠️ 17 appel(s) payés chez Claude (le gratuit n'a pas suffi)
