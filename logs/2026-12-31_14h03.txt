@@ -1,0 +1,290 @@
+
+[13:55] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  💾 Décryptage réutilisé (déjà généré aujourd'hui, 0 coût)
+  🖼️ 8 image(s) trouvée(s) mais aucune n'a pu être téléchargée
+  🖼️ pas de miniature RSS fournie par le flux
+  🖼️ Aucune vraie photo exploitable pour cet article
+  ⚠️ Décryptage reporté (aucune image) — le run continue.
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  ⚠️ gemini-2.5-flash-image indisponible (quota image épuisé)
+  ⚠️ gemini-3.1-flash-image indisponible (quota image épuisé)
+  🗓️ Aucun modèle d'image disponible → génération suspendue jusqu'à demain
+  ❌ Post X échoué : 402 Payment Required
+credits depleted
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  ❌ Sondage X échoué : 402 Payment Required
+credits depleted
+  ❌ Post Facebook échoué : HTTP Error 400: Bad Request | détail : {"error":{"message":"Error validating access token: Session has expired on Tuesday, 21-Jul-26 10:00:00 PDT. The current time is Thursday, 31-Dec-26 04:55:56 PST.","type":"OAuthException","code":190,"error_subcode":463,"fbtrace_id":"AyucBs6qSxISVwH5XVkV_DY"}}
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : #NHKç´ ç½, å¹´è¶ããã°, #EBiDAN, #ããããªã§ã«ã¦ã³ã³, #ã¤ã³ã©ãå¤¢ã®ç´ ç½ã¸
+  🌍 « å¹´è¶ããã° » : aucune reprise en français, source internationale retenue
+  🌍 « ããããªã§ã«ã¦ã³ã³ » : aucune reprise en français, source internationale retenue
+  🌍 « å¤ªä¸ãã » : aucune reprise en français, source internationale retenue
+  🌍 « ã¡ããã¿ãª » : aucune reprise en français, source internationale retenue
+  ⛔ text-embedding-004 n'existe pas sur ce compte — écarté pour la suite du run
+  ⚠️ Embedding indisponible (modèle introuvable (models/text-embedding-004 is not found for API ver) → comparaison par mots-clés
+  🕐 13h (Paris) — rythme journée (26-55 min · 0 publié(s), 16 restant(s) sur 11.0 h) : 26-55 min
+  ⚠️ fetch_article_text: HTTP Error 405: Not Allowed
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  📖 5/7 articles lus en 0.9s (26 déjà en cache)
+  📄 9/33 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Libération · Ouest-France · Sciences et Avenir · Journal du Geek · CoinDesk · Blockworks
+  ⛔ embedding-001 n'existe pas sur ce compte — écarté pour la suite du run
+  🧠 33 vecteurs calculés en 1 appel(s)
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  🧩 33 articles → 9 événement(s), dont 1 suivi(s) par 3 médias ou plus
+  🚨 Sujet chaud (breaking, 19 médias) : Administration fiscale : le site des impôts fermé 
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧠 20 article(s) sur un autre sujet, écartés du dossier : Al Jazeera, BBC Business, BFMTV, Blockworks, CNBC
+  🧮 Score 75.5/100 = gravité 7/10 → 32 + 19 médias +18 + frais 1.4h +8 + portée mondiale +18
+  ⚠️ Affirmations non analysables ('list' object has no attribute 'get')
+  🕒 Âge de l'article : 1.7h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✂️ Tweet resserré localement (181 → 128 car.)
+  🖼️ 8 image(s) trouvée(s) mais aucune n'a pu être téléchargée
+  🖼️ miniature RSS trop petite, écartée
+  👤 Photo de Sébastien Lecornu (Wikipedia)
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : tech:0
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 2 médias) : La France confrontée à une vague de cyberattaques 
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧠 1 article(s) sur un autre sujet, écartés du dossier : La Tribune
+  🧮 Score 48.0/100 = gravité 8/10 → 36 + 2 médias +4 + ancien 15h -12 + thème porteur +10 + portée internationale +10
+  🕒 Âge de l'article : 2.8h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✂️ Tweet resserré localement (213 → 154 car.)
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  ⚠️ Page article illisible pour vidéo (HTTP Error 405: Not Allowed)
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : tech:1
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 19 médias) : Trump préside une réunion consacrée à de nouvelles
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 89.0/100 = gravité 10/10 → 45 + 19 médias +18 + frais 1.5h +8 + portée mondiale +18
+  ⚠️ Affirmations non analysables ('list' object has no attribute 'get')
+  🕒 Âge de l'article : 0.6h (frais ✅)
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✂️ Tweet resserré localement (165 → 122 car.)
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ pas de miniature RSS fournie par le flux
+  👤 Photo de Donald Trump (Wikipedia)
+  ⚠️ Page article illisible pour vidéo (HTTP Error 403: Forbidden)
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : tension:1
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 1 médias) : Cyberattaque : Le site de traitement des permis de
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 55.5/100 = gravité 7/10 → 32 + frais 3.7h +4 + thème porteur +10 + portée internationale +10
+  🕒 Âge de l'article : 3.7h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 19 médias) : Frappes à Cuba : la "menace directe" brandie par D
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 75.5/100 = gravité 7/10 → 32 + 19 médias +18 + frais 1.5h +8 + portée mondiale +18
+  🧩 4 affirmation(s) : 3 partagée(s) · 0 divergente(s) · 1 exclusive(s)
+      [3m] Donald Trump envisage de nouvelles frappes militaires majeures contre l'Iran a
+      [3m] Le ministre iranien des Affaires étrangères, Abbas Araghchi, a déclaré que l'I
+      [2m] Les cours du pétrole ont fortement augmenté sur les marchés mondiaux suite aux
+      [1m] ⚡exclusif Les rendements des bons du Trésor américain ont fortement augmenté à la suite 
+  🕒 Âge de l'article : 2.1h (frais ✅)
+  ⚠️ Fetch image: HTTP Error 400: Bad Request
+  🖼️ 1 image(s) trouvée(s) mais aucune n'a pu être téléchargée
+  🖼️ miniature RSS trop petite, écartée
+  👤 Photo de Donald Trump (Wikipedia)
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : sobre:1
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 19 médias) : La Russie accuse l'Ukraine d'avoir violé la trêve 
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 75.5/100 = gravité 7/10 → 32 + 19 médias +18 + frais 1.5h +8 + portée mondiale +18
+  🧩 4 affirmation(s) : 3 partagée(s) · 0 divergente(s) · 1 exclusive(s)
+      [4m] L'administration américaine envisage de nouvelles frappes militaires contre l'
+      [3m] Le ministre des Affaires étrangères iranien, Abbas Araghchi, affirme que l'Ira
+      [2m] Les cours du pétrole ont nettement augmenté à la suite des informations concer
+      [1m] ⚡exclusif Les rendements des bons du Trésor américain ont également augmenté en raison d
+  🕒 Âge de l'article : 0.3h (frais ✅)
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : sobre:0
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 19 médias) : Trump signs legislation to ban Chinese cars from U
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 84.5/100 = gravité 9/10 → 40 + 19 médias +18 + frais 1.5h +8 + portée mondiale +18
+  ⚠️ Affirmations non analysables ('list' object has no attribute 'get')
+  🕒 Âge de l'article : 5.7h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 19 médias) : Frappes américaines sur La Havane : le président c
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 84.5/100 = gravité 9/10 → 40 + 19 médias +18 + frais 1.5h +8 + portée mondiale +18
+  ⚠️ Affirmations non analysables ('list' object has no attribute 'get')
+  🕒 Âge de l'article : 1.1h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✂️ Tweet resserré localement (204 → 156 car.)
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ pas de miniature RSS fournie par le flux
+  👤 Photo de Miguel Díaz-Canel (Wikipedia)
+  ⚠️ Page article illisible pour vidéo (HTTP Error 403: Forbidden)
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : tension:0
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 19 médias) : « Il ne savait pas nager… » : les confidences de l
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 75.5/100 = gravité 7/10 → 32 + 19 médias +18 + frais 1.5h +8 + portée mondiale +18
+  🧩 4 affirmation(s) : 3 partagée(s) · 0 divergente(s) · 1 exclusive(s)
+      [3m] Le gouvernement américain envisage de nouvelles frappes militaires contre l'Ir
+      [3m] L'Iran se déclare prêt à riposter face à toute nouvelle agression américaine o
+      [2m] Les cours du pétrole ont fortement augmenté sur les marchés mondiaux à la suit
+      [1m] ⚡exclusif Le rendement des obligations du Trésor américain à 10 ans a fortement grimpé p
+  🕒 Âge de l'article : 0.3h (frais ✅)
+  🕊️ Hommage REFUSÉ par le modèle — Mort accidentelle d'une personne anonyme · décès : mercredi 30 décembre
+  ↩️ Hommage non confirmé → actualité normale [world]
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ miniature RSS trop petite, écartée
+  🖼️ Aucune vraie photo exploitable pour cet article
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ miniature RSS trop petite, écartée
+  🖼️ Aucune vraie photo exploitable pour cet article
+  🚫 Aucune vraie photo → breaking SANS image (texte seul)
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 19 médias) : RÉTROSPECTIVE 2026 (1/5) Accident à 256 km/h, affa
+  🧮 Score 38.0/100 = gravité 2/10 → 9 + 19 médias +18 + frais 1.5h +8 + programmé 1/10 -15 + portée mondiale +18
+  🧩 5 affirmation(s) : 3 partagée(s) · 0 divergente(s) · 2 exclusive(s)
+      [3m] Le gouvernement américain envisage de nouvelles frappes militaires d'envergure
+      [2m] Les cours du pétrole ont fortement augmenté après les informations concernant 
+      [3m] Le ministre iranien des Affaires étrangères, Abbas Araghchi, a affirmé que les
+      [1m] ⚡exclusif Les rendements des bons du Trésor américain ont grimpé à la suite de la hausse
+      [1m] ⚡exclusif Un accord préliminaire pour mettre fin au conflit et rouvrir le détroit d'Horm
+  → Sujet chaud pas assez fort (score 38) → suivant
+  🚨 Sujet chaud (breaking, 1 médias) : Philomena Lee, militante irlandaise pour les droit
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 35.5/100 = gravité 7/10 → 32 + frais 3.8h +4
+  → Sujet chaud pas assez fort (score 36) → suivant
+  ⚽ API football-data : 0 match(s) sur 48h, dont France : 0
+  → 33 articles à analyser...
+  ♻️ 7/10 [tech] (déjà analysé, cache) : Administration fiscale : le site des impôts fermé 
+  ♻️ 10/10 [breaking] (déjà analysé, cache) : Trump préside une réunion consacrée à de nouvelles
+  ♻️ 9/10 [world] (déjà analysé, cache) : Frappes américaines sur La Havane : le président c
+  ♻️ 7/10 [world] (déjà analysé, cache) : Frappes à Cuba : la "menace directe" brandie par D
+  ♻️ 8/10 [world] (déjà analysé, cache) : "Rassembler les Français et ne jamais renoncer": É
+  ♻️ 7/10 [world] (déjà analysé, cache) : La Russie accuse l'Ukraine d'avoir violé la trêve 
+  ♻️ 6/10 [tech] (déjà analysé, cache) : Cyberattaques : « Un nouveau-né peut-être »… Reste
+  ♻️ 7/10 [tech] (déjà analysé, cache) : Cyberattaque : Le site de traitement des permis de
+  ♻️ 7/10 [sports] (déjà analysé, cache) : « Il ne savait pas nager… » : les confidences de l
+  ♻️ 6/10 [world] (déjà analysé, cache) : Paul Jorion, l’anthropologue qui avait vu venir le
+  ♻️ 7/10 [world] (déjà analysé, cache) : Menace russe : la Finlande va se doter d'un systèm
+  ♻️ 7/10 [ai] (déjà analysé, cache) : « Nous sommes désolés » : OpenAI parodie les excus
+  ♻️ 8/10 [tech] (déjà analysé, cache) : La France confrontée à une vague de cyberattaques 
+  ♻️ 7/10 [world] (déjà analysé, cache) : Philomena Lee, militante irlandaise pour les droit
+  ♻️ 7/10 [tech] (déjà analysé, cache) : Interdites aux États-Unis dès demain et jusqu’en 2
+  ♻️ 8/10 [world] (déjà analysé, cache) : Iran warns it is 'locked and loaded', as Trump rep
+  ♻️ 9/10 [world] (déjà analysé, cache) : Russia and Ukraine swap hundreds more prisoners as
+  ♻️ 9/10 [business] (déjà analysé, cache) : Trump signs legislation to ban Chinese cars from U
+  ♻️ 8/10 [world] (déjà analysé, cache) : Tehran says scientists assassinated: Israel’s hist
+  ♻️ 8/10 [markets] (déjà analysé, cache) : Oil prices jump 6% on report Trump is weighing maj
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : 'Rough consensus' in sight as Bitcoin developers u
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Bitcoin active addresses fall 11% in a week to low
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Cambodia detains North Korean man over fraud, mone
+  ♻️ 7/10 [ai] (déjà analysé, cache) : Meta’s AI Chief Apologizes After Leaked Audio Reve
+  ♻️ 6/10 [ai] (déjà analysé, cache) : An Anonymous GitHub User May Have Solved One of Ma
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Venezuela’s sanctions are stablecoins’ proof of co
+  🧠 Batch analyse de 6 articles...
+  📉 3/10: INFO OUEST-FRANCE. Légion d’honneur : pourquoi, cette a
+  🌍 7/10 sans portée internationale : Tempête Eric: 56 départements en vigilance orange 
+  📉 5/10: Stranger Than Heaven : date et heure de sortie, prix, d
+  📉 3/10: Turkish football fans set to unite at New Year’s march 
+  ✅ 7/10 [markets] large: Copper prices surge as Trump puts 15% tariff on 
+  ✅ 7/10 [markets] large: 10-year Treasury yield jumps above 5.1% as oil r
+  🏁 Classement final (score · médias · âge) :
+     10/10 · 3 média(s) · 0.5h — Iran warns it is 'locked and loaded', as Tru
+     10/10 · 4 média(s) · 0.6h — Trump préside une réunion consacrée à de nou
+     10/10 · 1 média(s) · 1.2h — Frappes américaines sur La Havane : le prési
+     10/10 · 1 média(s) · 1.6h — Russia and Ukraine swap hundreds more prison
+     10/10 · 3 média(s) · 2.5h — Oil prices jump 6% on report Trump is weighi
+  📜 Aucun événement assez connu — skip.
+  → 1 sélectionné(s) [world]
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✂️ Tweet resserré localement (162 → 126 car.)
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  🕒 Âge de l'article à la publication : 0.5h (frais ✅)
+  ❌ Post X échoué : 402 Payment Required
+credits depleted
+  ❌ Post Facebook échoué : HTTP Error 400: Bad Request | détail : {"error":{"message":"Error validating access token: Session has expired on Tuesday, 21-Jul-26 10:00:00 PDT. The current time is Thursday, 31-Dec-26 05:03:22 PST.","type":"OAuthException","code":190,"error_subcode":463,"fbtrace_id":"AUzGNBhks5D6UoICxPYnd2n"}}
+  ⏸️ Instagram en pause (anti-blocage : min 90 min entre posts)
+  ⚠️ Aucune plateforme n'a publié — sujet NON consommé, réessai au prochain run : Iran warns it is 'locked and loaded', as Trump reported
+
+  ── Bilan du cycle (491 s) ──
+     écartés : 1 hommage refusé · 1 sans portée internationale
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        ✅
+         3. clé 1 × gemini-3.1-flash-lite        ✅
+         4. clé 1 × gemini-embedding-001         🚫 quota
+         5. clé 1 × embedding-001                ⛔ inexistant
+         6. clé 2 × gemini-embedding-001         ✅
+         7. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         8. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         9. clé 1 × gemini-3.6-flash             🚫 quota
+        10. clé 1 × gemini-3-flash               ⛔ inexistant
+        11. clé 2 × gemini-3.5-flash-lite        ✅
+        12. clé 2 × gemini-3.5-flash-lite        ✅
+        13. clé 2 × gemini-3.5-flash-lite        ✅
+        14. clé 2 × gemini-3.5-flash-lite        ✅
+        15. clé 2 × gemini-3.5-flash-lite        ✅
+        16. clé 2 × gemini-3.5-flash-lite        ✅
+        17. clé 2 × gemini-3.5-flash-lite        ✅
+        18. clé 2 × gemini-3.5-flash-lite        ✅
+        19. clé 2 × gemini-3.5-flash-lite        ✅
+        20. clé 2 × gemini-3.5-flash-lite        ✅
+        21. clé 2 × gemini-3.5-flash-lite        ✅
+        22. clé 2 × gemini-3.5-flash-lite        ✅
+        23. clé 2 × gemini-3.5-flash-lite        ✅
+        24. clé 2 × gemini-3.5-flash-lite        ✅
+        25. clé 2 × gemini-3.5-flash-lite        ✅
+        26. clé 2 × gemini-3.5-flash-lite        ✅
+        27. clé 2 × gemini-3.5-flash-lite        ✅
+        28. clé 2 × gemini-3.5-flash-lite        ✅
+        29. clé 2 × gemini-3.5-flash-lite        ✅
+        30. clé 2 × gemini-3.5-flash-lite        ✅
+        31. clé 2 × gemini-3.5-flash-lite        ✅
+        32. clé 2 × gemini-3.5-flash-lite        ✅
+        33. clé 2 × gemini-3.5-flash-lite        ✅
+        34. clé 2 × gemini-3.5-flash-lite        ✅
+        35. clé 2 × gemini-3.5-flash-lite        ✅
+        36. clé 2 × gemini-3.5-flash-lite        ✅
+        37. clé 2 × gemini-3.5-flash-lite        ✅
+        38. clé 2 × gemini-3.5-flash-lite        ✅
+        39. clé 2 × gemini-3.5-flash-lite        ✅
+        40. clé 2 × gemini-3.5-flash-lite        ✅
+        … et 8 autres
+     jamais essayé ce cycle : clé 2 × gemini-3.1-flash-lite · clé 2 × gemini-2.5-flash-lite · clé 2 × gemini-3-flash · clé 2 × gemini-3.6-flash · clé 3 × gemini-3.1-flash-lite · clé 3 × gemini-3.5-flash-lite · clé 3 × gemini-embedding-001 · clé 3 × gemini-2.5-flash-lite (+14)
+     clés Gemini : 5/5 disponible(s)
+     texte : 12/15 couple(s) clé+modèle disponible(s)
+        prochain : clé 2 × gemini-3.5-flash-lite
+     vecteurs : 4/5 couple(s) clé+modèle disponible(s)
+        prochain : clé 2 × gemini-embedding-001
+     vecteurs restants : gemini 001 0
+     modèles écartés (inexistants) : embedding-001, gemini-2.5-flash-lite, gemini-3-flash, text-embedding-004
+     jetons Gemini : 129,611 entrée · 5,495 sortie
+     ✅ aucun appel payant
