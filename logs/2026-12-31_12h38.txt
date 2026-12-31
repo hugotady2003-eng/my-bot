@@ -1,0 +1,276 @@
+
+[12:28] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🧠 2 article(s) sur un autre sujet, écartés du dossier : Le Monde, Sud Ouest
+  🖼️ 8 image(s) trouvée(s) mais aucune n'a pu être téléchargée
+  🖼️ pas de miniature RSS fournie par le flux
+  🖼️ Aucune vraie photo exploitable pour cet article
+  🖼️ Décryptage illustré par 1 image(s) différente(s) sur 6 plans
+  ⛔ gemini-3.1-flash-tts n'existe pas sur ce compte — écarté pour la suite du run
+  ⚠️ Voix de synthèse indisponible (modèle introuvable (models/gemini-3.1-flash-tts is not found for API v) → vidéo sans voix
+  ⚠️ Voix de synthèse indisponible (modèle introuvable (gemini-3.1-flash-tts, déjà constaté)) → vidéo sans voix
+  ⚠️ Voix de synthèse indisponible (modèle introuvable (gemini-3.1-flash-tts, déjà constaté)) → vidéo sans voix
+  ⚠️ Voix de synthèse indisponible (modèle introuvable (gemini-3.1-flash-tts, déjà constaté)) → vidéo sans voix
+  ⚠️ Voix de synthèse indisponible (modèle introuvable (gemini-3.1-flash-tts, déjà constaté)) → vidéo sans voix
+  🎞️ Montage : 6 plans, 32.8s
+  🎬 Carrousel vidéo (55s, 6 slides, sans son)
+  🚦 Vidéo TikTok NON VALIDÉE — 1 défaut(s) :
+     • RÉPÉTITION entre les plans 1 et 2
+  🚫 Défauts éditoriaux → version TikTok abandonnée ce jour
+  📤 Upload vidéo sur X...
+  ✅ Vidéo uploadée
+  ❌ Post X échoué : 402 Payment Required
+credits depleted
+  ❌ Post Facebook échoué : HTTP Error 400: Bad Request | détail : {"error":{"message":"Error validating access token: Session has expired on Tuesday, 21-Jul-26 10:00:00 PDT. The current time is Thursday, 31-Dec-26 03:30:31 PST.","type":"OAuthException","code":190,"error_subcode":463,"fbtrace_id":"A5-Lnl4sO_vHHAyI8VRlHqL"}}
+  🛑 X n'a pas publié → le décryptage retentera au prochain run (contenu en cache)
+  ⏭️  Le Saviez-vous : « L'origine du mot OK » n'explique pas vraiment → on ne publie pas
+  ❌ Sondage X échoué : 402 Payment Required
+credits depleted
+  ❌ Post Facebook échoué : HTTP Error 400: Bad Request | détail : {"error":{"message":"Error validating access token: Session has expired on Tuesday, 21-Jul-26 10:00:00 PDT. The current time is Thursday, 31-Dec-26 03:31:01 PST.","type":"OAuthException","code":190,"error_subcode":463,"fbtrace_id":"A5N2dvJ3ML-QfNaaUkzaSH7"}}
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : #NHKç´ ç½, å¹´è¶ããã°, ãªã¼ããªã¼, #Aãåç´ ç½ã§ãã¼ãã©ã¤ã, ãã¬ãå ç
+  ⛔ text-embedding-004 n'existe pas sur ce compte — écarté pour la suite du run
+  ⚠️ Embedding indisponible (modèle introuvable (models/text-embedding-004 is not found for API ver) → comparaison par mots-clés
+  ⛔ embedding-001 n'existe pas sur ce compte — écarté pour la suite du run
+  ⚠️ Embedding indisponible (modèle introuvable (models/embedding-001 is not found for API version ) → comparaison par mots-clés
+  💰 2 sujets chauds analysés en UN seul appel (au lieu de 2)
+  🕐 12h (Paris) — rythme journée (29-60 min · 0 publié(s), 16 restant(s) sur 12.0 h) : 29-60 min
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  📖 9/11 articles lus en 2.3s (25 déjà en cache)
+  📄 6/37 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Libération · Sciences et Avenir · Journal du Geek · Blockworks
+  🧠 36 vecteurs calculés en 1 appel(s)
+  🧠 Même événement (jugé) : « Frappes à Cuba : la "menace directe" b… »
+  🧩 37 articles → 17 événement(s), dont 1 suivi(s) par 3 médias ou plus
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : Gouvernement : Maud Bregeon reprend ses fonctions de
+  🚨 Sujet chaud (breaking, 15 médias) : Cyberattaques : le site des impôts suspendu jusqu’
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧠 18 article(s) sur un autre sujet, écartés du dossier : 20 Minutes, BFMTV, Blockworks, Challenges, Dexerto
+  🧮 Score 80.0/100 = gravité 8/10 → 36 + 15 médias +18 + frais 1.2h +8 + portée mondiale +18
+  🕒 Âge de l'article : 0.4h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ pas de miniature RSS fournie par le flux
+  🖼️ Aucune vraie photo exploitable pour cet article
+  ⚠️ gemini-2.5-flash-image indisponible (quota image épuisé)
+  ⚠️ gemini-3.1-flash-image indisponible (quota image épuisé)
+  🗓️ Aucun modèle d'image disponible → génération suspendue jusqu'à demain
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ pas de miniature RSS fournie par le flux
+  🖼️ Aucune vraie photo exploitable pour cet article
+  🖼️🤝 Image récupérée chez un média jumeau (France Info) — même sujet
+  ⚠️ Page article illisible pour vidéo (HTTP Error 403: Forbidden)
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : tension:1
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 15 médias) : Le pirate du site de l’Assemblée nationale revendi
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 75.5/100 = gravité 7/10 → 32 + 15 médias +18 + frais 1.2h +8 + portée mondiale +18
+  🕒 Âge de l'article : 0.1h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✂️ Tweet resserré localement (198 → 148 car.)
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ pas de miniature RSS fournie par le flux
+  🖼️ Aucune vraie photo exploitable pour cet article
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ pas de miniature RSS fournie par le flux
+  🖼️ Aucune vraie photo exploitable pour cet article
+  🖼️🤝 Image récupérée chez un média jumeau (20 Minutes) — même sujet
+  ⚠️ Page article illisible pour vidéo (HTTP Error 403: Forbidden)
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : tech:1
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 2 médias) : Frappes à Cuba : la "menace directe" brandie par D
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 57.5/100 = gravité 7/10 → 32 + 2 médias +4 + frais 3.8h +4 + portée mondiale +18
+  🧩 8 affirmation(s) : 1 partagée(s) · 0 divergente(s) · 7 exclusive(s)
+      [2m] Les États-Unis ont mené des frappes aériennes contre des infrastructures milit
+      [1m] ⚡exclusif Donald Trump justifie les frappes par l'existence d'une menace directe liée au
+      [1m] ⚡exclusif La CIA estime que les drones cubains n'avaient pas la capacité d'atteindre le 
+      [1m] ⚡exclusif Des sources indiquent que Cuba privilégiait des drones de défense plutôt que d
+      [1m] ⚡exclusif L'attaque américaine a visé un chantier naval et des infrastructures abritant 
+      [1m] ⚡exclusif L'opération américaine n'a fait aucune victime humaine.
+      [1m] ⚡exclusif L'attaque s'inscrit dans un contexte de tensions historiques entre les États-U
+      [1m] ⚡exclusif L'opération survient un an après une intervention américaine au Venezuela.
+  🕒 Âge de l'article : 0.6h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ⚠️ Fetch image: HTTP Error 400: Bad Request
+  🖼️ 1 image(s) trouvée(s) mais aucune n'a pu être téléchargée
+  🖼️ miniature RSS trop petite, écartée
+  👤 Photo de Donald Trump (Wikipedia)
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : sobre:0
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 15 médias) : Incendie de Crans-Montana : un an après le drame, 
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 57.5/100 = gravité 3/10 → 14 + 15 médias +18 + frais 1.3h +8 + portée mondiale +18
+  🕒 Âge de l'article : 0.3h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  ⚠️ gemini-3.6-flash (clé 1) : Expecting value: line 3 column 17 (char 99) → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  ✂️ Tweet resserré localement (161 → 120 car.)
+  👁️ Image écartée : Nombre de victimes erroné
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 15 médias) : Cyberattaque : Le site de traitement des permis de
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 75.5/100 = gravité 7/10 → 32 + 15 médias +18 + frais 1.3h +8 + portée mondiale +18
+  🕒 Âge de l'article : 2.3h (frais ✅)
+  ⚠️ gemini-3.6-flash (clé 1) : Unterminated string starting at: line 3 column 18 (char 105) → couple suivant
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : Codes Drag Drive Simulator (Décembre 2026)
+  🚨 Sujet chaud (breaking, 1 médias) : Oil prices jump 6% on report Trump is weighing maj
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 67.0/100 = gravité 8/10 → 36 + frais 1.0h +8 + primeur +5 + portée mondiale +18
+  🕒 Âge de l'article : 1.0h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✂️ Tweet resserré localement (253 → 120 car.)
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : sobre:1
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 1 médias) : Philomena Lee, militante irlandaise pour les droit
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 35.5/100 = gravité 7/10 → 32 + frais 2.4h +4
+  → Sujet chaud pas assez fort (score 36) → suivant
+  ⚽ API football-data : 0 match(s) sur 48h, dont France : 0
+  → 37 articles à analyser...
+  ♻️ 9/10 [breaking] (déjà analysé, cache) : EN DIRECT, guerre en Ukraine : la Russie accuse Ki
+  ♻️ 9/10 [world] (déjà analysé, cache) : « L’attaque américaine contre Cuba est une parfait
+  ♻️ 7/10 [tech] (déjà analysé, cache) : Le pirate du site de l’Assemblée nationale revendi
+  ♻️ 8/10 [tech] (déjà analysé, cache) : Cyberattaques : le site des impôts suspendu jusqu’
+  ♻️ 7/10 [world] (déjà analysé, cache) : Frappes à Cuba : la "menace directe" brandie par D
+  ♻️ 8/10 [tech] (déjà analysé, cache) : Cyberattaques : le site des impôts suspendu à titr
+  ♻️ 6/10 [tech] (déjà analysé, cache) : Cyberattaques : « Un nouveau-né peut-être »… Reste
+  ♻️ 7/10 [tech] (déjà analysé, cache) : Cyberattaque : Le site de traitement des permis de
+  ♻️ 8/10 [markets] (déjà analysé, cache) : Trump impose 15 % de droits de douane sur le cuivr
+  ♻️ 6/10 [world] (déjà analysé, cache) : Paul Jorion, l’anthropologue qui avait vu venir le
+  ♻️ 7/10 [world] (déjà analysé, cache) : Menace russe : la Finlande va se doter d'un systèm
+  ♻️ 6/10 [tech] (déjà analysé, cache) : 8 millions d’utilisateurs en plus : la loi fait po
+  ♻️ 8/10 [tech] (déjà analysé, cache) : La France confrontée à une vague de cyberattaques 
+  ♻️ 7/10 [world] (déjà analysé, cache) : Philomena Lee, militante irlandaise pour les droit
+  ♻️ 7/10 [tech] (déjà analysé, cache) : Cyberattaques : même le site des permis de conduir
+  ♻️ 9/10 [world] (déjà analysé, cache) : Russia and Ukraine swap hundreds more prisoners as
+  ♻️ 9/10 [business] (déjà analysé, cache) : Trump signs legislation to ban Chinese cars from U
+  ♻️ 9/10 [business] (déjà analysé, cache) : Trump signs legislation to ban Chinese cars from U
+  ♻️ 8/10 [markets] (déjà analysé, cache) : Oil prices jump 6% on report Trump is weighing maj
+  ♻️ 6/10 [ai] (déjà analysé, cache) : Google says the Gemini hack was material. It hasn’
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Bitcoin active addresses fall 11% in a week to low
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Bitcoin ETFs draw $53M in inflows on penultimate t
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Cambodia detains North Korean man over fraud, mone
+  ♻️ 7/10 [ai] (déjà analysé, cache) : Meta’s AI Chief Apologizes After Leaked Audio Reve
+  ♻️ 6/10 [ai] (déjà analysé, cache) : An Anonymous GitHub User May Have Solved One of Ma
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Venezuela’s sanctions are stablecoins’ proof of co
+  ♻️ 8/10 [world] (déjà analysé, cache) : Trump signs ban on prediction market gambling invo
+  🧠 Batch analyse de 9 articles...
+  📉 4/10: Personnalités préférées des Français 2026 : les femmes 
+  📉 3/10: Comment rester compétitif à l’ère du digital ?
+  📉 5/10: Gouvernement : Maud Bregeon reprend ses fonctions de po
+  🌍 8/10 sans portée internationale : Clap de fin du marathon budgétaire : la France ter
+  ✅ 7/10 [ai] mondiale: « Nous sommes désolés » : OpenAI parodie les exc
+  📉 3/10: Aspiration XXL et séchage à 45 °C : le Roborock Qrevo S
+  📉 5/10: Fini les panneaux solaires bradés : la Chine prépare un
+  📉 3/10: Panneaux solaires, batterie, pompe à chaleur : votre fa
+  📉 2/10: Codes Drag Drive Simulator (Décembre 2026)
+  🏁 Classement final (score · médias · âge) :
+     10/10 · 4 média(s) · 0.5h — Cyberattaques : le site des impôts suspendu 
+     10/10 · 1 média(s) · 0.2h — Russia and Ukraine swap hundreds more prison
+     9/10 · 2 média(s) · 0.2h — Le pirate du site de l’Assemblée nationale r
+     10/10 · 1 média(s) · 1.3h — EN DIRECT, guerre en Ukraine : la Russie acc
+     10/10 · 4 média(s) · 2.2h — Cyberattaques : le site des impôts suspendu 
+  ✂️ Éphéméride resserré (217 → 200 car.)
+  ⚠️ Histoire échouée : 'histoire'
+  → 1 sélectionné(s) [tech]
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ pas de miniature RSS fournie par le flux
+  🖼️ Aucune vraie photo exploitable pour cet article
+  🖼️ aucune image trouvée dans la page (og:image/JSON-LD/<img> absents ou page bloquée)
+  🖼️ pas de miniature RSS fournie par le flux
+  🖼️ Aucune vraie photo exploitable pour cet article
+  🖼️🤝 Image récupérée chez un média jumeau (France Info) — même sujet
+  ⚠️ Page article illisible pour vidéo (HTTP Error 403: Forbidden)
+  ✨ Logo Pulse animé
+  🎵 Ambiance sonore : tech:1
+  🎬 Carte animée générée (7.0s, 16:9 1920×1080)
+  🕒 Âge de l'article à la publication : 0.5h (frais ✅)
+  📤 Upload vidéo sur X...
+  ✅ Vidéo uploadée
+  ❌ Post X échoué : 402 Payment Required
+credits depleted
+  ⚠️ Vidéo FB échouée : HTTP Error 400: Bad Request → fallback photo
+  ❌ Post Facebook échoué : HTTP Error 400: Bad Request | détail : {"error":{"message":"Error validating access token: Session has expired on Tuesday, 21-Jul-26 10:00:00 PDT. The current time is Thursday, 31-Dec-26 03:38:14 PST.","type":"OAuthException","code":190,"error_subcode":463,"fbtrace_id":"AXAbtENKzZxKcGUoWMmGJ50"}}
+  ⏸️ Instagram en pause (anti-blocage : min 90 min entre posts)
+  ⚠️ Aucune plateforme n'a publié — sujet NON consommé, réessai au prochain run : Cyberattaques : le site des impôts suspendu jusqu’au 4 
+
+  ── Bilan du cycle (605 s) ──
+     écartés : 2 sujet banal · 1 sans portée internationale
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        ✅
+         3. clé 1 × gemini-3.1-flash-lite        ✅
+         4. clé 1 × gemini-3.1-flash-lite        ✅
+         5. clé 1 × gemini-3.1-flash-lite        ✅
+         6. clé 1 × gemini-3.1-flash-lite        ✅
+         7. clé 1 × gemini-3.1-flash-lite        ✅
+         8. clé 1 × gemini-embedding-001         ✅
+         9. clé 1 × gemini-3.1-flash-lite        ✅
+        10. clé 1 × gemini-3.1-flash-lite        ✅
+        11. clé 1 × gemini-3.1-flash-lite        ✅
+        12. clé 1 × gemini-3.1-flash-lite        ✅
+        13. clé 1 × gemini-3.1-flash-lite        ✅
+        14. clé 1 × gemini-3.1-flash-lite        ✅
+        15. clé 1 × gemini-3.1-flash-lite        ✅
+        16. clé 1 × gemini-3.1-flash-lite        ✅
+        17. clé 1 × gemini-3.1-flash-lite        ✅
+        18. clé 1 × gemini-3.1-flash-lite        ✅
+        19. clé 1 × gemini-3.1-flash-lite        ✅
+        20. clé 1 × gemini-3.1-flash-lite        ✅
+        21. clé 1 × gemini-3.1-flash-lite        ✅
+        22. clé 1 × gemini-3.1-flash-lite        ✅
+        23. clé 1 × gemini-3.1-flash-lite        ✅
+        24. clé 1 × gemini-3.1-flash-lite        ✅
+        25. clé 1 × gemini-3.1-flash-lite        ✅
+        26. clé 1 × gemini-3.1-flash-lite        🚫 quota
+        27. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+        28. clé 1 × gemini-3.6-flash             ⚠️ Expecting value: line 
+        29. clé 1 × gemini-3-flash               ⛔ inexistant
+        30. clé 2 × gemini-3.5-flash-lite        🚫 quota
+        31. clé 2 × gemini-3.1-flash-lite        ✅
+        32. clé 1 × gemini-3.6-flash             ⚠️ Unterminated string st
+        33. clé 2 × gemini-3.1-flash-lite        ✅
+        34. clé 1 × gemini-3.6-flash             🚫 quota
+        35. clé 2 × gemini-3.1-flash-lite        ✅
+        36. clé 2 × gemini-3.1-flash-lite        ✅
+        37. clé 2 × gemini-3.1-flash-lite        ✅
+        38. clé 2 × gemini-3.1-flash-lite        ✅
+        39. clé 2 × gemini-3.1-flash-lite        ✅
+        40. clé 2 × gemini-3.1-flash-lite        ✅
+        … et 1 autres
+     jamais essayé ce cycle : clé 2 × gemini-embedding-001 · clé 2 × gemini-3-flash · clé 2 × gemini-2.5-flash-lite · clé 2 × gemini-3.6-flash · clé 3 × gemini-embedding-001 · clé 3 × gemini-3-flash · clé 3 × gemini-3.5-flash-lite · clé 3 × gemini-2.5-flash-lite (+14)
+     clés Gemini : 5/5 disponible(s)
+     texte : 11/15 couple(s) clé+modèle disponible(s)
+        prochain : clé 2 × gemini-3.1-flash-lite
+     vecteurs : 5/5 couple(s) clé+modèle disponible(s)
+     vecteurs restants : gemini 001 0
+     modèles écartés (inexistants) : embedding-001, gemini-2.5-flash-lite, gemini-3-flash, gemini-3.1-flash-tts, text-embedding-004
+     jetons Gemini : 121,429 entrée · 4,271 sortie
+     ✅ aucun appel payant
