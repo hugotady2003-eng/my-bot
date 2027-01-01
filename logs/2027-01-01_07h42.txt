@@ -1,0 +1,170 @@
+
+[07:40] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : Happy New Year, #æéãªã¾ã¼ãæ ã¿ãã, ééã®ã«ã®, æ°å¹´ã®éã ãã, æ°å¹´æ©ã
+  🔎 « Happy New Year » : 1 article(s) frais, le plus récent il y a 15.4 h (jds.fr)
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 3 → couple suivant
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 4 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 4 → couple suivant
+  ⏭️  « Happy New Year » écarté : Célébration récurrente sans nouveauté.
+  ⚠️ Embedding indisponible (quota texte épuisé) → comparaison par mots-clés
+  ⛔ text-embedding-004 n'existe pas sur ce compte — écarté pour la suite du run
+  ⚠️ Embedding indisponible (modèle introuvable (models/text-embedding-004 is not found for API ver) → comparaison par mots-clés
+  ⛔ embedding-001 n'existe pas sur ce compte — écarté pour la suite du run
+  ⚠️ Embedding indisponible (modèle introuvable (models/embedding-001 is not found for API version ) → comparaison par mots-clés
+  💰 3 sujets chauds analysés en UN seul appel (au lieu de 3)
+  🕐 7h (Paris) — rythme journée (41-86 min · 0 publié(s), 16 restant(s) sur 17.0 h) : 41-86 min
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  📖 7/8 articles lus en 1.9s (21 déjà en cache)
+  📄 7/30 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Libération · CoinDesk · Ouest-France · Sciences et Avenir · Blockworks
+  🛑 Aucun couple clé+modèle disponible pour les vecteurs (0 restant(s))
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 5 → couple suivant
+  🧩 30 articles → 30 événement(s)
+  🚨 Sujet chaud (breaking, 1 médias) : Tempête Eric : vents forts, pluies et inondations 
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 24.5/100 = gravité 7/10 → 32 + frais 1.2h +8 + primeur +5 + fait local -20 + sous la barre des faits locaux (66)
+  → Sujet chaud pas assez fort (score 24) → suivant
+  🕒 Sujet chaud mais article ancien (14h) → pas de breaking sur du réchauffé → suivant
+  🕒 Sujet chaud mais article ancien (7h) → pas de breaking sur du réchauffé → suivant
+  🕒 Sujet chaud mais article ancien (16h) → pas de breaking sur du réchauffé → suivant
+  🚨 Sujet chaud (breaking, 1 médias) : Donald Trump interdit la vente des voitures chinoi
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 78.0/100 = gravité 8/10 → 36 + frais 0.0h +16 + primeur absolue +8 + portée mondiale +18
+  🕒 Âge de l'article : 0.0h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  ✂️ Tweet resserré localement (280 → 123 car.)
+  ⚠️ Fetch image: HTTP Error 400: Bad Request
+  🖼️ 1 image(s) trouvée(s) mais aucune n'a pu être téléchargée
+  🖼️ miniature RSS trop petite, écartée
+  🖼️ Aucune vraie photo exploitable pour cet article
+  ⚠️ gemini-2.5-flash-image indisponible (quota image épuisé)
+  ⚠️ gemini-3.1-flash-image indisponible (quota image épuisé)
+  🗓️ Aucun modèle d'image disponible → génération suspendue jusqu'à demain
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 1 médias) : "Ça nous paraîtrait étrange d'aller en boîte de nu
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 65.5/100 = gravité 7/10 → 32 + frais 0.1h +16 + thème porteur +10 + primeur absolue +8
+  🕒 Âge de l'article : 0.1h (frais ✅)
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 5 → couple suivant
+  ⚠️ gemini-3.6-flash (clé 5) : Expecting value: line 1 column 1 (char 0) → couple suivant
+  ❌ Publication sujet chaud échouée : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CibEyTVvuE6JdmYRB31hz'}
+  🚨 Sujet chaud (breaking, 1 médias) : Plus de vingt personnes blessées, dont six grièvem
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 35.5/100 = gravité 7/10 → 32 + frais 0.4h +16 + primeur absolue +8 + fait local -20 + sous la barre des faits locaux (66)
+  → Sujet chaud pas assez fort (score 36) → suivant
+  🕒 Sujet chaud mais article ancien (14h) → pas de breaking sur du réchauffé → suivant
+  🚨 Sujet chaud (breaking, 1 médias) : Trump raises US auto tariffs on Canada in trade wa
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 45.5/100 = gravité 7/10 → 32 + frais 2.5h +4 + portée internationale +10
+  🕒 Âge de l'article : 2.5h (frais ✅)
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.6-flash épuisé sur la clé 5 → couple suivant
+  ❌ Publication sujet chaud échouée : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CibEzJgt8EmuUgLNKnU7B'}
+  🕒 Sujet chaud mais article ancien (7h) → pas de breaking sur du réchauffé → suivant
+  🕒 Sujet chaud mais article ancien (14h) → pas de breaking sur du réchauffé → suivant
+  🕒 Sujet chaud mais article ancien (14h) → pas de breaking sur du réchauffé → suivant
+  ⚽ API football-data : 13 match(s) sur 48h, dont France : 0
+  → 30 articles à analyser...
+  ♻️ 7/10 [world] (déjà analysé, cache) : Tempête Eric : vents forts, pluies et inondations 
+  ♻️ 7/10 [world] (déjà analysé, cache) : A l’occasion de ses derniers vœux, Emmanuel Macron
+  ♻️ 8/10 [world] (déjà analysé, cache) : «La cigarette a franchi la ligne culturelle qui sé
+  ♻️ 8/10 [world] (déjà analysé, cache) : Guerre en Iran : Téhéran se dit prêt à reprendre l
+  ♻️ 8/10 [world] (déjà analysé, cache) : Donald Trump interdit la vente des voitures chinoi
+  ♻️ 7/10 [world] (déjà analysé, cache) : "Ça nous paraîtrait étrange d'aller en boîte de nu
+  ♻️ 7/10 [world] (déjà analysé, cache) : Plus de vingt personnes blessées, dont six grièvem
+  ♻️ 6/10 [business] (déjà analysé, cache) : Prix des cigarettes, assurance habitation, soins d
+  ♻️ 8/10 [world] (déjà analysé, cache) : Calcul du DPE, thermostat, retraites, cadmium, pri
+  ♻️ 7/10 [ai] (déjà analysé, cache) : Les ingénieurs d’Elon Musk pris sur le fait : comm
+  ♻️ 7/10 [world] (déjà analysé, cache) : Galère en vue à la SNCF pour ce week-end de Nouvel
+  ♻️ 8/10 [tech] (déjà analysé, cache) : La France confrontée à une vague de cyberattaques 
+  ♻️ 7/10 [world] (déjà analysé, cache) : Philomena Lee, militante irlandaise pour les droit
+  ♻️ 7/10 [tech] (déjà analysé, cache) : La décision est prise : le site des impôts fermé j
+  ♻️ 7/10 [world] (déjà analysé, cache) : Trump raises US auto tariffs on Canada in trade wa
+  ♻️ 7/10 [world] (déjà analysé, cache) : Trump raises US auto tariffs on Canada in trade wa
+  ♻️ 7/10 [world] (déjà analysé, cache) : Putin hails war effort as Russians wish for peace
+  ♻️ 8/10 [world] (déjà analysé, cache) : Trump hikes Canada auto tariffs to 35%
+  ♻️ 9/10 [crypto] (déjà analysé, cache) : 'NYE day massacre': Bond market melts down, hittin
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Crypto's center of gravity moves to New York
+  ♻️ 7/10 [crypto] (déjà analysé, cache) : Bitcoin battles for $50K as US stocks fall in last
+  ♻️ 8/10 [crypto] (déjà analysé, cache) : Ethereum researcher urges privacy protocol withdra
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : How AI and Quantum Fears Crashed Bitcoin in 2026
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Venezuela’s sanctions are stablecoins’ proof of co
+  ♻️ 7/10 [space] (déjà analysé, cache) : NASA Applauds President Trump Signing Bipartisan 2
+  🧠 Batch analyse de 5 articles...
+  ❌ Batch analyse: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CibEzadqLxNeVpcJ2UKQr'}
+  🏁 Classement final (score · médias · âge) :
+     10/10 · 2 média(s) · 0.1h — Donald Trump interdit la vente des voitures 
+     10/10 · 2 média(s) · 0.3h — Calcul du DPE, thermostat, retraites, cadmiu
+     10/10 · 3 média(s) · 1.2h — Tempête Eric : vents forts, pluies et inonda
+     10/10 · 4 média(s) · 2.5h — Trump raises US auto tariffs on Canada in tr
+     10/10 · 4 média(s) · 2.5h — Trump raises US auto tariffs on Canada in tr
+  ⚠️ Histoire échouée : Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CibF144b14xqW1FMNt3qB'}
+  → 1 sélectionné(s) [world]
+  ❌ Envoi 'Donald Trump interdit la vente des voitu': Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CibF1HtYQL6jfcLqLEqy8'}
+
+  ── Bilan du cycle (103 s) ──
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         3. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         4. clé 1 × gemini-3.6-flash             🚫 quota
+         5. clé 1 × gemini-3-flash               ⛔ inexistant
+         6. clé 2 × gemini-3.5-flash-lite        🚫 quota
+         7. clé 2 × gemini-3.1-flash-lite        🚫 quota
+         8. clé 2 × gemini-2.5-flash-lite        ⛔ inexistant
+         9. clé 2 × gemini-3.6-flash             🚫 quota
+        10. clé 2 × gemini-3-flash               ⛔ inexistant
+        11. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        12. clé 3 × gemini-3.1-flash-lite        🚫 quota
+        13. clé 3 × gemini-2.5-flash-lite        ⛔ inexistant
+        14. clé 3 × gemini-3.6-flash             🚫 quota
+        15. clé 3 × gemini-3-flash               ⛔ inexistant
+        16. clé 4 × gemini-3.5-flash-lite        🚫 quota
+        17. clé 4 × gemini-3.1-flash-lite        🚫 quota
+        18. clé 4 × gemini-2.5-flash-lite        ⛔ inexistant
+        19. clé 4 × gemini-3.6-flash             🚫 quota
+        20. clé 4 × gemini-3-flash               ⛔ inexistant
+        21. clé 5 × gemini-3.5-flash-lite        ✅
+        22. clé 5 × gemini-3.5-flash-lite        ✅
+        23. clé 2 × gemini-embedding-001         🚫 quota
+        24. clé 3 × gemini-embedding-001         🚫 quota
+        25. clé 4 × gemini-embedding-001         🚫 quota
+        26. clé 5 × gemini-embedding-001         🚫 quota
+        27. clé 5 × gemini-3.5-flash-lite        ✅
+        28. clé 5 × gemini-3.5-flash-lite        ✅
+        29. clé 5 × gemini-3.5-flash-lite        🚫 quota
+        30. clé 5 × gemini-3.1-flash-lite        ✅
+        31. clé 5 × gemini-3.1-flash-lite        ✅
+        32. clé 5 × gemini-3.1-flash-lite        ✅
+        33. clé 5 × gemini-3.1-flash-lite        ✅
+        34. clé 5 × gemini-3.1-flash-lite        ✅
+        35. clé 5 × gemini-3.1-flash-lite        ✅
+        36. clé 5 × gemini-3.1-flash-lite        ✅
+        37. clé 5 × gemini-3.1-flash-lite        ✅
+        38. clé 5 × gemini-3.1-flash-lite        ✅
+        39. clé 5 × gemini-3.1-flash-lite        🚫 quota
+        40. clé 5 × gemini-3.6-flash             ⚠️ Expecting value: line 
+        … et 1 autres
+     jamais essayé ce cycle : clé 1 × gemini-embedding-001 · clé 5 × gemini-3-flash · clé 5 × gemini-2.5-flash-lite
+     clés Gemini : 5/5 disponible(s)
+     texte : 0/15 couple(s) clé+modèle disponible(s)
+     vecteurs : 0/5 couple(s) clé+modèle disponible(s)
+     vecteurs restants : gemini 001 792
+     modèles écartés (inexistants) : embedding-001, gemini-2.5-flash-lite, gemini-3-flash, text-embedding-004
+     jetons Gemini : 24,567 entrée · 671 sortie
+     ⚠️ 5 appel(s) payés chez Claude (le gratuit n'a pas suffi)
