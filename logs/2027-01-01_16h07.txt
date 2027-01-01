@@ -1,0 +1,174 @@
+
+[16:04] 🔍 Check Pulse — version 5.1.0
+  🔧 Moteur : analyse=gemini · rédaction=gemini · spéciaux=gemini (clé Gemini détectée ✅)
+  💾 Décryptage réutilisé (déjà généré aujourd'hui, 0 coût)
+  🖼️ 8 image(s) trouvée(s) mais aucune n'a pu être téléchargée
+  🖼️ pas de miniature RSS fournie par le flux
+  🖼️ Aucune vraie photo exploitable pour cet article
+  ⚠️ Décryptage reporté (aucune image) — le run continue.
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 1 → couple suivant
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-2.5-flash-lite n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.6-flash épuisé sur la clé 1 → couple suivant
+  ⛔ gemini-3-flash n'existe pas sur ce compte — écarté pour la suite du run
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 2 → couple suivant
+  ⏭️  Le Saviez-vous : « L'origine du mot OK » n'explique pas vraiment → on ne publie pas
+  ❌ Sondage X échoué : 402 Payment Required
+credits depleted
+  📵 Meta ignoré (réservé aux rendez-vous : decryptage, recap, saviez)
+  → Scan RSS...
+  📈 50 tendances lues sur trends24.in : #æ ¼ä»ããã§ãã¯, #ç¸æ£25, #ã¢ã¡ãªã«æ¨ªæ­ã¦ã«ãã©ã¯ã¤ãº, #Ø³Ø§Ø¹Ù_Ø§Ø³ØªØ¬Ø§Ø¨Ù, #ã·ã954
+  ⛔ text-embedding-004 n'existe pas sur ce compte — écarté pour la suite du run
+  ⚠️ Embedding indisponible (modèle introuvable (models/text-embedding-004 is not found for API ver) → comparaison par mots-clés
+  ⛔ embedding-001 n'existe pas sur ce compte — écarté pour la suite du run
+  ⚠️ Embedding indisponible (modèle introuvable (models/embedding-001 is not found for API version ) → comparaison par mots-clés
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 2 → couple suivant
+  🚫 gemini-3.6-flash épuisé sur la clé 2 → couple suivant
+  💰 2 sujets chauds analysés en UN seul appel (au lieu de 2)
+  🕐 16h (Paris) — rythme journée (25-45 min · 0 publié(s), 16 restant(s) sur 8.0 h) : 25-45 min
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  ⚠️ fetch_article_text: HTTP Error 403: Forbidden
+  📖 9/12 articles lus en 2.2s (20 déjà en cache)
+  📄 6/32 article(s) sans corps lisible → recoupement sur titre et résumé seuls : Ouest-France · CoinDesk · Blockworks
+  🧠 32 vecteurs calculés en 1 appel(s)
+  🧠 Même événement (jugé) : « Les départements des Landes et de la G… »
+  🧠 Même événement (jugé) : « Tempête Éric : la Gironde et les Lande… »
+  🧩 32 articles → 15 événement(s), dont 4 suivi(s) par 3 médias ou plus
+  ⚪ Écarté (0, aucun signal d'actualité majeure) : Les Etats-Unis interdisent la vente de voitures chin
+  🚨 Sujet chaud (breaking, 3 médias) : Les départements des Landes et de la Gironde placé
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 31.5/100 = gravité 7/10 → 32 + 3 médias +7 + frais 0.5h +13 + fait local -20 + sous la barre des faits locaux (66)
+  🔍 1 chiffre(s) confirmé(s) par plusieurs médias
+  ⚠️ Affirmations non analysables ('list' object has no attribute 'get')
+  → Sujet chaud pas assez fort (score 32) → suivant
+  ⚪ Écarté (-2, pénalisé par « comment  ») : « Kennedy », « Baron noir », « Off Campus », « The W
+  🚨 Sujet chaud (breaking, 8 médias) : Impôts, CAF, Assemblée nationale : pourquoi la Fra
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧠 8 article(s) sur un autre sujet, écartés du dossier : BFMTV, Begeek, CoinDesk, Cointelegraph, Decrypt
+  🧮 Score 78.0/100 = gravité 6/10 → 27 + 8 médias +15 + frais 0.1h +16 + thème porteur +10 + portée internationale +10
+  🕒 Âge de l'article : 0.1h (frais ✅)
+  ❌ Breaking échoué : cannot access local variable '_site_seul' where it is not associated with a value
+  🚨 Sujet chaud (breaking, 1 médias) : Raúl Castro says Cuba will 'overcome obstacles' as
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧮 Score 52.5/100 = gravité 9/10 → 40 + frais 4.4h +2 + portée internationale +10
+  🕒 Âge de l'article : 4.4h (frais ✅)
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  ❌ Publication sujet chaud échouée : cannot access local variable '_site_seul' where it is not associated with a value
+  🕒 Sujet chaud mais article ancien (10h) → pas de breaking sur du réchauffé → suivant
+  🕒 Sujet chaud mais article ancien (9h) → pas de breaking sur du réchauffé → suivant
+  🚨 Sujet chaud (breaking, 3 médias) : "On aurait dit une bombe" : dans l'Oise, les habit
+  💾 Analyse réutilisée (déjà vue à un run précédent, 0 coût)
+  🧠 2 article(s) sur un autre sujet, écartés du dossier : France Info, Ouest-France
+  🧮 Score 41.0/100 = gravité 4/10 → 18 + 3 médias +7 + frais 0.1h +16
+  → Sujet chaud pas assez fort (score 41) → suivant
+  🕒 Sujet chaud mais article ancien (23h) → pas de breaking sur du réchauffé → suivant
+  ⚽ API football-data : 13 match(s) sur 48h, dont France : 0
+  → 32 articles à analyser...
+  ♻️ 8/10 [world] (déjà analysé, cache) : EN DIRECT, tempête Eric : 30 000 foyers toujours p
+  ♻️ 6/10 [tech] (déjà analysé, cache) : Face aux drones, les Etats-Unis misent sur les las
+  ♻️ 8/10 [world] (déjà analysé, cache) : Les Etats-Unis interdisent la vente de voitures ch
+  ♻️ 8/10 [world] (déjà analysé, cache) : Crans-Montana: des gerbes de fleurs déposées devan
+  ♻️ 7/10 [world] (déjà analysé, cache) : Les départements des Landes et de la Gironde placé
+  ♻️ 7/10 [world] (déjà analysé, cache) : Tempête Éric : la Gironde et les Landes en vigilan
+  ♻️ 8/10 [world] (déjà analysé, cache) : Pékin prévoit « une riposte » après l'interdiction
+  ♻️ 6/10 [tech] (déjà analysé, cache) : Impôts, CAF, Assemblée nationale : pourquoi la Fra
+  ♻️ 7/10 [world] (déjà analysé, cache) : L'auteur de Metro riposte après que la Russie a qu
+  ♻️ 9/10 [world] (déjà analysé, cache) : Raúl Castro says Cuba will 'overcome obstacles' as
+  ♻️ 8/10 [world] (déjà analysé, cache) : Israeli strikes kill 13 Palestinians in Gaza, resc
+  ♻️ 7/10 [world] (déjà analysé, cache) : Trump raises US auto tariffs on Canada in trade wa
+  ♻️ 8/10 [world] (déjà analysé, cache) : Trump hikes Canada auto tariffs to 35%
+  ♻️ 7/10 [ai] (déjà analysé, cache) : OpenAI, Anthropic, Google, Meta and other AI compa
+  ♻️ 9/10 [crypto] (déjà analysé, cache) : 'NYE day massacre': Bond market melts down, hittin
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Crypto's center of gravity moves to New York
+  ♻️ 8/10 [crypto] (déjà analysé, cache) : US Bitcoin ETFs post first annual net outflows as 
+  ♻️ 8/10 [crypto] (déjà analysé, cache) : Bitcoin starts 2027 below $50K as economist warns 
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : How AI and Quantum Fears Crashed Bitcoin in 2026
+  ♻️ 6/10 [crypto] (déjà analysé, cache) : Venezuela’s sanctions are stablecoins’ proof of co
+  ♻️ 7/10 [space] (déjà analysé, cache) : NASA Applauds President Trump Signing Bipartisan 2
+  🧠 Batch analyse de 10 articles...
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.5-flash-lite épuisé sur la clé 3 → couple suivant
+  📉 2/10: Ces huit erreurs que nous commettons au travail sans mê
+  📉 1/10: Cette randonnée de 5 km au bord de la Sarthe vous plong
+  📉 3/10: « Kennedy », « Baron noir », « Off Campus », « The Whit
+  📉 3/10: Sa tante lui confie ses finances à la mort de son époux
+  📉 3/10: Le Porge : ces pins incendiés qui gâchent la forêt et p
+  📉 5/10: Après 170 ans d'activité, le BHV a fermé ses portes : I
+  📉 4/10: Sensuelle en bikini rouge bordeaux, Iris Mittenaere déb
+  📉 5/10: GTA 6 : ces zones supprimées alimentent les théories su
+  🌍 6/10 sans portée internationale : Doctors Without Borders calls out Israel’s UNICEF 
+  📉 5/10: Prediction market mania: Where do they go from here?
+  🏁 Classement final (score · médias · âge) :
+     10/10 · 3 média(s) · 0.5h — Les départements des Landes et de la Gironde
+     9/10 · 2 média(s) · 0.0h — Tempête Éric : la Gironde et les Landes en v
+     10/10 · 2 média(s) · 1.4h — EN DIRECT, tempête Eric : 30 000 foyers touj
+     10/10 · 2 média(s) · 1.4h — Pékin prévoit « une riposte » après l'interd
+     10/10 · 2 média(s) · 3.6h — Les Etats-Unis interdisent la vente de voitu
+  📜 Aucun événement assez connu — skip.
+  → 1 sélectionné(s) [world]
+  ⏱️ texte : API indisponible (503) → nouvelle tentative dans 8 s
+  🚫 gemini-3.1-flash-lite épuisé sur la clé 3 → couple suivant
+  ⚠️ gemini-3.6-flash (clé 3) : Unterminated string starting at: line 3 column 3 (char 86) → couple suivant
+  🔎 1 défaut(s) détecté(s) → une seule régénération
+     • LIGNE TROP LONGUE
+  🚫 gemini-3.6-flash épuisé sur la clé 3 → couple suivant
+  ✂️ Tweet resserré localement (226 → 175 car.)
+  👁️ Quota de vision presque épuisé → réservé aux sujets sensibles
+  🕒 Âge de l'article à la publication : 0.5h (frais ✅)
+  ❌ Post X échoué : 402 Payment Required
+credits depleted
+  📵 Meta ignoré (réservé aux rendez-vous : decryptage, recap, saviez)
+  ⏸️ Instagram en pause (anti-blocage : min 90 min entre posts)
+  ⚠️ Aucune plateforme n'a publié — sujet NON consommé, réessai au prochain run : Les départements des Landes et de la Gironde placés en 
+
+  ── Bilan du cycle (191 s) ──
+     écartés : 2 sujet banal · 1 sans portée internationale
+     plafonds : X 0/20 · site 0/60
+     ordre d'essai des couples clé+modèle :
+         1. clé 1 × gemini-3.5-flash-lite        🚫 quota
+         2. clé 1 × gemini-3.1-flash-lite        🚫 quota
+         3. clé 1 × gemini-2.5-flash-lite        ⛔ inexistant
+         4. clé 1 × gemini-3.6-flash             🚫 quota
+         5. clé 1 × gemini-3-flash               ⛔ inexistant
+         6. clé 2 × gemini-3.5-flash-lite        🚫 quota
+         7. clé 2 × gemini-3.1-flash-lite        ✅
+         8. clé 2 × gemini-3.1-flash-lite        ✅
+         9. clé 2 × gemini-3.1-flash-lite        🚫 quota
+        10. clé 2 × gemini-3.6-flash             🚫 quota
+        11. clé 3 × gemini-3.5-flash-lite        ✅
+        12. clé 1 × gemini-embedding-001         🚫 quota
+        13. clé 2 × gemini-embedding-001         🚫 quota
+        14. clé 3 × gemini-embedding-001         ✅
+        15. clé 3 × gemini-3.5-flash-lite        ✅
+        16. clé 3 × gemini-3.5-flash-lite        ✅
+        17. clé 3 × gemini-3.5-flash-lite        ✅
+        18. clé 3 × gemini-3.5-flash-lite        ✅
+        19. clé 3 × gemini-3.5-flash-lite        ✅
+        20. clé 3 × gemini-3.5-flash-lite        ✅
+        21. clé 3 × gemini-3.5-flash-lite        ✅
+        22. clé 3 × gemini-3.5-flash-lite        ✅
+        23. clé 3 × gemini-3.5-flash-lite        ✅
+        24. clé 3 × gemini-3.5-flash-lite        ✅
+        25. clé 3 × gemini-3.5-flash-lite        ✅
+        26. clé 3 × gemini-3.5-flash-lite        🚫 quota
+        27. clé 3 × gemini-3.1-flash-lite        ✅
+        28. clé 3 × gemini-3.1-flash-lite        ✅
+        29. clé 3 × gemini-3.1-flash-lite        🚫 quota
+        30. clé 3 × gemini-3.6-flash             ⚠️ Unterminated string st
+        31. clé 4 × gemini-3.5-flash-lite        ✅
+        32. clé 3 × gemini-3.6-flash             🚫 quota
+        33. clé 4 × gemini-3.5-flash-lite        ✅
+     jamais essayé ce cycle : clé 2 × gemini-3-flash · clé 2 × gemini-2.5-flash-lite · clé 3 × gemini-3-flash · clé 3 × gemini-2.5-flash-lite · clé 4 × gemini-embedding-001 · clé 4 × gemini-3-flash · clé 4 × gemini-3.1-flash-lite · clé 4 × gemini-2.5-flash-lite (+7)
+     clés Gemini : 5/5 disponible(s)
+     texte : 6/15 couple(s) clé+modèle disponible(s)
+        prochain : clé 4 × gemini-3.5-flash-lite
+     vecteurs : 3/5 couple(s) clé+modèle disponible(s)
+        prochain : clé 3 × gemini-embedding-001
+     vecteurs restants : gemini 001 0
+     modèles écartés (inexistants) : embedding-001, gemini-2.5-flash-lite, gemini-3-flash, text-embedding-004
+     jetons Gemini : 53,077 entrée · 1,773 sortie
+     ✅ aucun appel payant
